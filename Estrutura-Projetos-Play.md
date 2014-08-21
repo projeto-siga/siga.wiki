@@ -17,11 +17,11 @@ Porém, uma classe de mesmo nome e caminho que o ObjetoBase do siga-base preciso
 
 Essa manobra foi necessária por não ser possível, no Java, que a classe SrConfiguracao, por exemplo, seja herdeira de CpConfiguracao e, ao mesmo tempo, de GenericModel. Então, pelo esquema utilizado, o projeto siga-play-module bem como os que dele dependem passam a enxergar, de modo simplificado, da seguinte maneira:
 
-{{{java.lang.Object -> GenericModel -> ObjetoBase -> Objeto -> Classe do corporativo -> Classe filha do Corporativo}}}
+`java.lang.Object -> GenericModel -> ObjetoBase -> Objeto -> Classe do corporativo -> Classe filha do Corporativo`
 
 Enquanto, fora do siga-play-module, a visão continua a tradicional:
 
-{{{java.lang.Object -> ObjetoBase -> Objeto -> Classe do corporativo -> Classe filha do Corporativo}}}
+`java.lang.Object -> ObjetoBase -> Objeto -> Classe do corporativo -> Classe filha do Corporativo`
 
 Assim foi superada a proibição da herança múltipla.
 
@@ -29,7 +29,7 @@ Assim foi superada a proibição da herança múltipla.
 
 Para um projeto Play ser baseado no siga-play-module, não basta ter siga-play-module como dependência configurada no Eclipse ou outro ambiente de desenvolvimento. O Play Framework não conhece essa configuração. É necessário que o arquivo application.conf do projeto declare a dependência entre si mesmo e o módulo. Isso é feito por meio da seguinte linha:
 
-{{{module.siga-play=../siga-play-module}}}
+`module.siga-play=../siga-play-module`
 
 Essa linha indica ao Play que, no diretório de mesmo nível que o do projeto (../) e de nome siga-play-module, está um projeto que vai funcionar como módulo do principal e será chamado de siga-play.
 
@@ -41,7 +41,7 @@ Quando se declara um módulo da aplicação, conforme explicado acima, o Play pa
 
 Isso leva a uma questão: já que classes do projeto Play (SrConfiguracao, por exemplo) herdam do Corporativo, como fazer com que o Play faça o necessário enhancement do Corporativo, já que o siga-play-module não contém os fontes do Corporativo? A solução foi declarar o projeto siga-cp também como um módulo do projeto:
 
-{{{module.siga-cp=../siga-cp}}}
+`module.siga-cp=../siga-cp`
 
 E o diretório src do siga-cp foi renomeado para app. Essa foi a única alteração que precisou extrapolar o domínio do siga-play-module e dos projetos Play. 
 

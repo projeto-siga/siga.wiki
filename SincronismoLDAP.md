@@ -9,10 +9,10 @@ O SIGA contém um módulo de extensão (siga-cp-sinc-ext-ldap) que possibilita a
 
 O SIGA-GI possui seguintes funcionalidades que dizem respeito às listas de e-mail:
 
-1. Quando um usuário for lotado em um setor, este automaticamente será membro do grupo ts{{{<nome_do_setor>}}}{{{@<NOME_DO_DOMINIO>}}};
-1. Quando um usuário deixar de ser lotado em um setor, este automaticamente deixará de ser membro do grupo ts{{{<nome_do_setor>}}}{{{@<NOME_DO_DOMINIO>}}};
-1. Quando uma nova lotação for criada, uma nova lista de e-mail com o nome ts{{{<nome_do_setor>}}}{{{@<NOME_DO_DOMINIO>}}} será criada;
-1. Quando uma nova lotação for excluída, a lista de e-mail com o nome ts{{{<nome_do_setor>}}}{{{@<NOME_DO_DOMINIO>}}} será marcada para exclusão e deverá ser excluída manualmente;
+1. Quando um usuário for lotado em um setor, este automaticamente será membro do grupo ts`<nome_do_setor>``@<NOME_DO_DOMINIO>`;
+1. Quando um usuário deixar de ser lotado em um setor, este automaticamente deixará de ser membro do grupo ts`<nome_do_setor>``@<NOME_DO_DOMINIO>`;
+1. Quando uma nova lotação for criada, uma nova lista de e-mail com o nome ts`<nome_do_setor>``@<NOME_DO_DOMINIO>` será criada;
+1. Quando uma nova lotação for excluída, a lista de e-mail com o nome ts`<nome_do_setor>``@<NOME_DO_DOMINIO>` será marcada para exclusão e deverá ser excluída manualmente;
 1. Haverá a possibilidade de criar listas de e-mail específicas (sem o prefixo "ts") e seus membros poderão serão compostos por qualquer combinação de itens a seguir:
 - pessoas selecionadas
 - todas as pessoas de lotações selecionadas
@@ -28,9 +28,9 @@ Por exemplo, poderá ser criada uma lista com nome "inventario2011" contendo:
 - os e-mails fulano1@cjf.jus.br e fulano2@gmail.com
 - todas as pessoas que atenderem à fórmula "p.getNome().startWiths ("She")" que significa "todas as pessoas que tem o nome iniciado por 'She'"
 
-Quando alguém enviasse um e-mail para inventario2011{{{@<NOME_DO_DOMINIO>}}}, todas as pessoas que se enquadrarem nos itens acima receberiam o e-mail. Se alguém deixar de ocupar um cargo/função ou mudar de lotação, elas deixariam de receber o e-mail automaticamente.
+Quando alguém enviasse um e-mail para inventario2011`@<NOME_DO_DOMINIO>`, todas as pessoas que se enquadrarem nos itens acima receberiam o e-mail. Se alguém deixar de ocupar um cargo/função ou mudar de lotação, elas deixariam de receber o e-mail automaticamente.
  
-1. Se for criada uma lista de e-mail específica (conforme descrita no item 5) com o mesmo nome de uma lotação (ex: csis), esta sobrescreverá a configuração padrão da lista "ts<nome_da_lotação>{{{@<NOME_DO_DOMINIO>}}}". Isso é útil para as pessoas que queiram acrescentar pessoas à lista de e-mails de seu setor ou, então, quando desejarem retirar alguém da lista do setor.
+1. Se for criada uma lista de e-mail específica (conforme descrita no item 5) com o mesmo nome de uma lotação (ex: csis), esta sobrescreverá a configuração padrão da lista "ts<nome_da_lotação>`@<NOME_DO_DOMINIO>`". Isso é útil para as pessoas que queiram acrescentar pessoas à lista de e-mails de seu setor ou, então, quando desejarem retirar alguém da lista do setor.
 
 Todas as configurações serão feitas pela própria interface do SIGA (via web browser). 
 As alterações de lotação, cargo, etc. serão feitas "automaticamente", não quer dizer que elas serão feitas "instantaneamente". As alterações só valerão após o RH atualizar os dados das pessoas e/ou lotação, estes dados serem importados no banco de dados CORPORATIVO  e a rotina de sincronismo com o AD for executada.

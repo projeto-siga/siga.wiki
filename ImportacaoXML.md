@@ -69,7 +69,7 @@ ou
 Exemplo 2 (Arquivo no file system)
     java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -desenv -url file:///arquivo.xml
 
-Configure o cron (através do comando {{{crontab -e}}} no linux) para executar periodicamente o importarxml.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
+Configure o cron (através do comando `crontab -e` no linux) para executar periodicamente o importarxml.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
 
 
 Exemplo de cron:

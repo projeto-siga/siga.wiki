@@ -11,7 +11,7 @@ Para definir um processo de trabalho padrão para a atualização de código fon
 
 1. Verifique se existe uma solicitação existente para a alteração de código a ser realizada. Caso não exista, abra uma nova solicitação.
 1. Faça um fetch para atualizar a referência remota;
-1. Crie um branch com o nome {{{"branch_<Número da Solicitação>"}}};
+1. Crie um branch com o nome `"branch_<Número da Solicitação>"`;
 1. Faça o checkout do branch criado;
 1. Realize as alterações de código necessárias;
 1. Faça o commit das alterações no seu repositório local;
@@ -23,7 +23,7 @@ Para definir um processo de trabalho padrão para a atualização de código fon
 
 1. Faça um clone do repositório, caso ainda não tenha feito.
 1. Verifique se existe uma solicitação existente para a alteração de código a ser realizada. Caso não exista, abra uma nova solicitação.
-1. Crie um branch com o nome {{{"branch_<Número da Solicitação>"}}};
+1. Crie um branch com o nome `"branch_<Número da Solicitação>"`;
 1. Realize as alterações de código necessárias;
 1. Faça o commit das alterações no seu repositório local;
 1. Faça um push na referência remota para disponibilizar seu branch alterações aos mantenedores do repositório principal;

@@ -14,7 +14,7 @@ Para clonar o repositório do projeto SIGA de modo que você consiga submeter c�
 
 1. Clique na aba [Source/Checkout](http://code.google.com/p/projeto-siga/source/checkout)
 1. Clique no botão "Create a clone";
-1. Substitua o texto {{{"<description>"}}} por um identificador que seja significativo para você;
+1. Substitua o texto `"<description>"` por um identificador que seja significativo para você;
 1. Preencha o "Clone summary" e "Clone description"
 1. Clique em "Create repository clone"
 1. Clique na aba "Source"

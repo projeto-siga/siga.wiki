@@ -16,9 +16,9 @@ Este documento reúne os passos necessários para realizar o deploy no âmbito d
 
 - Para cada ambiente (desenv, homolo, treina e prod) faça os passos abaixo
 
-- Crie o diretório {{{c:\deploy\por data\[- Copie os projetos, siga.propeties e freemarker.xml para {{{c:\deploy\por data\[ambiente](ambiente]\[ano.mes.dia]\bkp}}})\[## Faça o deploy
+- Crie o diretório `c:\deploy\por data\[- Copie os projetos, siga.propeties e freemarker.xml para `c:\deploy\por data\[ambiente](ambiente]\[ano.mes.dia]\bkp`)\[## Faça o deploy
 
-- Copie os projetos exportados do diretório {{{c:\deploy}}} para {{{c:\deploy\por data\[ambiente](ano.mes.dia]\bkp}}})\[- Pare um nó do cluster por vez
+- Copie os projetos exportados do diretório `c:\deploy` para `c:\deploy\por data\[ambiente](ano.mes.dia]\bkp`)\[- Pare um nó do cluster por vez
 - Faça o deploy dos projetos
 - Levante o nó do cluster
 - Teste diretamente a versão do nó do cluster
@@ -27,7 +27,7 @@ Este documento reúne os passos necessários para realizar o deploy no âmbito d
 ## Marque a versão
 
 - Defina o número da versão
-- Renomeie o diretório {{{[ano.mes.dia](ano.mes.dia]}}})}}} dos ambientes para {{{v[- Crie uma tag com o {{{[num_versao](num_versao][ano.mes.dia]}}})}}} no repositório
+- Renomeie o diretório `[ano.mes.dia](ano.mes.dia]`)` dos ambientes para `v[- Crie uma tag com o `[num_versao](num_versao][ano.mes.dia]`)` no repositório
 - Faça o push da tag
 
 ## Atualize a documentação da versão

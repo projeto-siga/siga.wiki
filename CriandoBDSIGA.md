@@ -9,7 +9,7 @@ Este documento explica como preparar o banco de dados para executar o SIGA. **É
 
 ## Preparando o flyway
 
-- Faça o download da [versão de linha do comando](http://code.google.com/p/flyway/downloads/detail?name=flyway-commandline-1.5-dist.zip) do [Flyway](http://code.google.com/p/flyway/). *Obs.: Baixar essa versão do link (flyway-commandline-1.5) para evitar* {{{FlywayException: Wrong migration name format}}}
+- Faça o download da [versão de linha do comando](http://code.google.com/p/flyway/downloads/detail?name=flyway-commandline-1.5-dist.zip) do [Flyway](http://code.google.com/p/flyway/). *Obs.: Baixar essa versão do link (flyway-commandline-1.5) para evitar* `FlywayException: Wrong migration name format`
 - Descompacte o Flyway
 - Coloque o [ojdbc14.jar](http://code.google.com/p/projeto-siga/downloads/detail?name=ojdbc14.jar&can=2&q=) na pasta "jars" do Flyway
 - Coloque os seguintes arquivos no diretório CONF do Flyway
@@ -22,23 +22,23 @@ Este documento explica como preparar o banco de dados para executar o SIGA. **É
     flyway.schemas=corporativo
     flyway.sqlMigrationPrefix=CORPORATIVO_UTF8_V	
 	- flyway.siga.properties
-{{{	
+`	
 flyway.driver=oracle.jdbc.driver.OracleDriver
 flyway.url=jdbc:oracle:thin:@localhost:1521:xe
 flyway.user=system
 flyway.password=Password1
 flyway.schemas=siga
 flyway.sqlMigrationPrefix=SIGA_UTF8_V
-}}}	
+`	
 	- flyway.sigawf.properties	
-{{{	
+`	
 flyway.driver=oracle.jdbc.driver.OracleDriver
 flyway.url=jdbc:oracle:thin:@localhost:1521:xe
 flyway.user=system
 flyway.password=Password1
 flyway.schemas=sigawf
 flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
-}}}
+`
 
 - Baixe do repositório os projetos do SIGA que contém os scripts ou atualize-os (com um PULL) caso você já tenha baixado.
 
@@ -84,7 +84,7 @@ flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
     	flyway -configFile=conf/flyway.corporativo.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
     	flyway -configFile=conf/flyway.siga.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
     	flyway -configFile=conf/flyway.sigawf.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 	
-OBS: o nome da primeira versão da SJRJ é {{{1.criacao.do.banco}}}
+OBS: o nome da primeira versão da SJRJ é `1.criacao.do.banco`
 
 Mais informações:
     	flyway -configFile=conf/flyway.[NOME_DO_SCHEMA].properties [COMANDO_FLYWAY]

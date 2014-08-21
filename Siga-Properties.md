@@ -15,13 +15,13 @@ O arquivo siga.properties é lido no momento de inicialização do JBOSS. Para i
 
 - O arquivo siga.properties deve estar localizado no caminho :
 
-{{{<JBOSS_HOME>/server/default/conf/siga.properties}}}
+`<JBOSS_HOME>/server/default/conf/siga.properties`
 
-onde, {{{<JBOSS_HOME>}}} é o caminho do servidor de aplicações (No caso, o caminho do JBOSS).
+onde, `<JBOSS_HOME>` é o caminho do servidor de aplicações (No caso, o caminho do JBOSS).
 
 - Configure o arquivo:
 
-{{{<JBOSS_HOME>/server/default/deploy/properties-service.xml}}}
+`<JBOSS_HOME>/server/default/deploy/properties-service.xml`
 
 com o seguinte conteúdo:
 
@@ -43,7 +43,7 @@ Por padrão, os nomes das propriedade são iniciadas com o prefixo do módulo do
 
 O esquema é similar a :
 
-{{{[= valor}}}
+`[= valor`
 
 Ex:
     siga.sjrj.desenv.siga.integracao.ldap	=	true
@@ -52,17 +52,17 @@ Ex:
  
 OBS: A propriedade siga.properties.versao é obrigatória.
 
-O {{{[PREFIXO_DO_MODULO_SIGA](PREFIXO_DO_MODULO_SIGA].[SIGLA_DO_ORGAO].[AMBIENTE].nome_da_propriedade)}}} indica em qual módulo do siga a propriedade é válida. 
+O `[PREFIXO_DO_MODULO_SIGA](PREFIXO_DO_MODULO_SIGA].[SIGLA_DO_ORGAO].[AMBIENTE].nome_da_propriedade)` indica em qual módulo do siga a propriedade é válida. 
 
-Se as partes opcionais da propriedade ({{{[[SIGLA_DO_ORGAO](PREFIXO_DO_MODULO_SIGA],) e [AMBIENTE]}}}) não forem informadas ou alguma for omitida, o siga tenta resolver o nome da propriedade eliminando as partes opcionais, da esquerda para a direita, até chegar no nome da propriedade.
+Se as partes opcionais da propriedade (`[[SIGLA_DO_ORGAO](PREFIXO_DO_MODULO_SIGA],) e [AMBIENTE]`) não forem informadas ou alguma for omitida, o siga tenta resolver o nome da propriedade eliminando as partes opcionais, da esquerda para a direita, até chegar no nome da propriedade.
 
 Ex: Se o siga solicitar a propriedade 
 
-{{{siga.integracao.ldap}}}
+`siga.integracao.ldap`
 
 e estiver a seguinte propriedade definida no arquivo siga.properties:
 
-{{{siga.sjrj.desenv.siga.integracao.ldap	=	true}}}
+`siga.sjrj.desenv.siga.integracao.ldap	=	true`
 
 O siga tentará:
 
@@ -73,7 +73,7 @@ O siga tentará:
 
 Se a propriedade solicitada pelo siga fosse:
 
-{{{desenv.siga.integracao.ldap}}}
+`desenv.siga.integracao.ldap`
 
 O siga tentará:
 
@@ -83,7 +83,7 @@ O siga tentará:
 
 Agora, se o siga solicitar:
 
-{{{producao.siga.integracao.ldap}}} - Valor específico para o ambiente de produção
+`producao.siga.integracao.ldap` - Valor específico para o ambiente de produção
 
 O siga tentará:
 
@@ -93,7 +93,7 @@ O siga tentará:
                      siga.integracao.ldap
                           integracao.ldap
                                      ldap 
-    (nenhuma propriedade definida bate com a propriedade {{producao.siga.integracao.ldap}}}
+    (nenhuma propriedade definida bate com a propriedade {{producao.siga.integracao.ldap`
 
 O siga não conseguirá ler a propriedade.
 

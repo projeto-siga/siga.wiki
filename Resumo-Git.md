@@ -50,7 +50,7 @@ O Git pode ser utilizado pelo prompt de comando ou diretamente da IDE Eclipse.
   ===Via prompt de comando===
 - Você deve fazer o [download](http://git-scm.com/download) e instalar o git
 - Digite *git* no prompt de comando para ver a lista de comandos
-- Digite _git help {{{<NOME_DO_COMANDO>}}}_ para ver o help de um comando.
+- Digite _git help `<NOME_DO_COMANDO>`_ para ver o help de um comando.
 
   ===Via Eclipse===
 - Clique no menu Window>Show View>Other...
@@ -91,7 +91,7 @@ O Git pode ser utilizado pelo prompt de comando ou diretamente da IDE Eclipse.
 - Para criar um branch clique com o botão direito do mouse em cima do projeto
 - Clique em "Team>Switch to>New Branch..."
 - Em "Source ref" selecione "refs/heads/master" para que o branch inicie com uma cópia de dados do branch MASTER
-- Em "Branch name:" digite o nome do branch *Ex: seu nome, {{{bug0001}}}, etc.*
+- Em "Branch name:" digite o nome do branch *Ex: seu nome, `bug0001`, etc.*
 - Em "Pull strategy" selecione "None"
 - Marque "Checkout new branch" para que você comece a trabalhar imediatamente no branch criado.
 - Clique em Finish.
@@ -104,7 +104,7 @@ O Git pode ser utilizado pelo prompt de comando ou diretamente da IDE Eclipse.
 - Clique em "Team>Switch to>"
 - Clique no nome do branch desejado.
 
-OBS: Isso equivale a executar o comando _git checkout {{{<nome_do_branch>}}}*
+OBS: Isso equivale a executar o comando _git checkout `<nome_do_branch>`*
 
     ====Fetch (buscar código de um repositório remoto)====
 
@@ -113,7 +113,7 @@ Para buscar dados de um repositório remoto:
 - Clique com o botão direito do mouse sobre um projeto
 - Clique em "Team>Remote>Fetch From..."
 - Selecione um repositório configurado
-- Em "Source ref:" selecione o branch que você deseja buscar. *{{{master [- Em "Destination ref:" selecione onde serão depositados os dados buscados. _{{{refs/remotes/_nome_do_repositorio/master}}}_
+- Em "Source ref:" selecione o branch que você deseja buscar. *`master [- Em "Destination ref:" selecione onde serão depositados os dados buscados. _`refs/remotes/_nome_do_repositorio/master`_
 - Clique em "Add spec"
 - Clique em 'Finish"
 
@@ -129,8 +129,8 @@ Para enviar o código do seu repositório para um repositório remoto:
 - Clique com o botão direito do mouse sobre um projeto
 - Clique em "Team>Remote>Push..."
 - Selecione um repositório configurado
-- Em "Source ref:" selecione o branch que você deseja enviar. _{{{master [branch](branch]}}}_)}}}*
-- Em "Destination ref:" selecione onde serão depositados os dados no repositório remoto. *{{{refs/remotes/_nome_do_repositorio/master}}}_
+- Em "Source ref:" selecione o branch que você deseja enviar. _`master [branch](branch]`_)`*
+- Em "Destination ref:" selecione onde serão depositados os dados no repositório remoto. *`refs/remotes/_nome_do_repositorio/master`_
 - Clique em "Add spec"
 - Clique em 'Finish"
 

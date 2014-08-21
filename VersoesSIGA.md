@@ -539,7 +539,7 @@ Alteração no siga.properties (classificação documental)
     #siga.ex.classificacao.mascara.javascript 	= 	99.999.99
 
 - Na exibição em html, coloca em vermelho o nome do subscritor que ainda não assinou o documento. Para esta funcionalidade ser executada o texto com o nome do subscritor precisa estar entre os comentários
-{{{<!-- INICIO SUBSCRITOR ${doc.subscritor.id} --> e <!-- FIM SUBSCRITOR ${doc.subscritor.id} -->.}}}
+`<!-- INICIO SUBSCRITOR ${doc.subscritor.id} --> e <!-- FIM SUBSCRITOR ${doc.subscritor.id} -->.`
 
 - Permite excluir substituição através do menu
 - Juntada só pode ser desfeita quando a movimentação for a última documento de referência.
@@ -628,7 +628,7 @@ Alteração no siga.properties:
 - Exibição da hierarquia de itens e serviços passa a ser pela coluna Título
 - Retirada do label "aa" inserido para teste na página de listagem de designações
 - Alterações do siga.properties
-  {{{
+  `
 
 
   siga.sr.desenv.play.db.url= #endereço do banco
@@ -650,7 +650,7 @@ Alteração no siga.properties:
   
   siga.sr.desenv.url=#endereço do Siga-Serviços para o usuário.
   siga.sr.desenv.url.interna=#endereço do Siga-Serviços para o sistema.
-  }}}
+  `
 
 
 
@@ -665,10 +665,10 @@ Alteração no siga.properties:
 - Renomeação do diretório src, do siga-cp, para app, de modo a poder esse projeto ser definido como módulo do Siga Serviços, o que possibilita o enhancement das classes do Corporativo pelo Play! Framework, impedindo conflitos. Apenas algumas classes continuaram no diretório src.
 - Alterações do siga.properties
   Caso se esteja executando o Siga Serviços, deve ser incluída a referência, como no exemplo abaixo:
-  {{{
+  `
   siga.sr.desenv.url=http://localhost:9000/sigasr
   siga.sr.prod.url=http://servidor:8080/sigasr
-  }}}
+  `
 - Inclusão de link para Download da assinatura e do documento original na tela de autenticação de documento por usuário externo.
 <h3>v2.6.2 (05/03/2013)</h3>  (Sem alterações no siga.properties )
 - altera o nível de log de info para debug
@@ -945,7 +945,7 @@ lotações com a mesma sigla em órgãos diferentes.
 - correção de bug no método getPadraoReferenciaInvertido()
 
 <h3>v2.4 (22/11/2012)</h3>  (siga.properties inalterado)
-- Inserção de nova macro no modelo geral (freemarker) {{{[complementoHEAD](#macro)[<h3>v2.3.2 (14/11/2012)</h3> (siga.properties inalterado)
+- Inserção de nova macro no modelo geral (freemarker) `[complementoHEAD](#macro)[<h3>v2.3.2 (14/11/2012)</h3> (siga.properties inalterado)
 - Correção de nullpointer
 - Ajuste no hibernate
 
@@ -957,7 +957,7 @@ lotações com a mesma sigla em órgãos diferentes.
 - Visualização da última anotação na página de lista de documentos
 - Alteração no projeto siga-ext.jar
 
-<h3>v2.2 (08/11/2012)</h3>([http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.2.0&can=2&q= siga.properties.template](/#macro]}}}))<font color="red">alteração</font>
+<h3>v2.2 (08/11/2012)</h3>([http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.2.0&can=2&q= siga.properties.template](/#macro]`))<font color="red">alteração</font>
 - Alteração de property. A property "jfrj.ambiente" deve ser renomeada para "ambiente"
     #--- Define o ambiente em que o sistema está sendo executado
     #--- Os valores possíveis são: desenv, homolo, treina e prod para os 
@@ -982,7 +982,7 @@ lotações com a mesma sigla em órgãos diferentes.
 
 <h3>v2.1.5 (30/10/2012)</h3> (siga.properties inalterado)
 
-- inclusão da tag {{{<distributable/>}}} no descritor web.xml
+- inclusão da tag `<distributable/>` no descritor web.xml
 - preparação dos modelos para habilitação definitiva da extensão PD4ML na SJRJ
 - exige autenticação na url do applet
 
@@ -1244,8 +1244,8 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Inclusão do Jar do sigalog4j responsavel por formatar o layout do csv gerado para registrar o tempo de cada request.
 - Altera os métodos de GET para POST na troca de senha
 - Desativas todas as contagens de tamanho de PDF tanto para documentos físicos quanto digitais
-- Retorna para versão antiga o método getNumeroDePaginasParaInsercaoEmDossie() da classe {{{ExArquivo}}}
-- Alteração de {{{BeanUtils}}} para {{{PropertyUtils}}}
+- Retorna para versão antiga o método getNumeroDePaginasParaInsercaoEmDossie() da classe `ExArquivo`
+- Alteração de `BeanUtils` para `PropertyUtils`
 - Alteração do nome do botão para Assinar Despacho para Assinar Transferir, quando a movimentação for Despacho com Tranferência.
 - Inibição da configuração "Somente Leitura" para serviços de diretório.
 - Remoção de arquivo do projeto extinto "importarXML"
@@ -1283,7 +1283,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Senhas não são mais gravadas no BD
 - Substituição de getPessoaAtual() por getDpPessoa() em atualizarLDAP
 - Métodos de geração de senha retorna a senha gerada
-- Ultimas Alterações referentes a adicionar o log.error nos {{{ThreadFilters}}}
+- Ultimas Alterações referentes a adicionar o log.error nos `ThreadFilters`
 
 <h3>v1.2.4</h3>
 - Evita duplo clique na tela de transferência de documento.
@@ -1292,7 +1292,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Ajuste de parâmetros para integracao com AD
 - Acrescentar a palavra Conferência na marca Anexo pendente de assinatura.
 - Inclusão da chamada do método podeCancelarAnexo no método podeCancelarMovimentacao para não aparecer o link Desafazer Anexação indevidamente no exibe.jsp.
-- Alteração do método {{{escreverForm()/ExDocumentoAction}}}, para preservar o cadastrante do ambiente.
+- Alteração do método `escreverForm()/ExDocumentoAction`, para preservar o cadastrante do ambiente.
 
 <h3>v1.2.3</h3>
 - Buscar dp_pessoa atual para enviar email em caso de movimentações.
@@ -1300,7 +1300,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Alteração do método duplicar para permitir a duplicação de processos administrativos que não têm o subscritor.
 - Inclusão de sets protected para que subclasses possam definir os parâmetros servidor e url
 - Alteração de caminho properties ldap
-- Alteração do método lerForm(), em {{{ExDocumentoAction.java}}}, para que este método não altere a lotação do cadastrante.
+- Alteração do método lerForm(), em `ExDocumentoAction.java`, para que este método não altere a lotação do cadastrante.
 - Adequação para refletir exclusão de movimentação
 
 <h3>v1.2.2</h3>
@@ -1323,7 +1323,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Ajuste de parâmetos no siga.properties
 - Alteração para pemitir o cancelamento do perfil de uma lotação no documento (gestora,interessada).
 - Alteração para permitir excluir interessado.
-- Inclusão do método isAssinada() em {{{ExMovimentação}}}
+- Inclusão do método isAssinada() em `ExMovimentação`
 - Inclusão do marcador Anexo_pendente_de_assinatura
 - Alterados de protect para public os métodos getPrefixo módulo
 
@@ -1364,7 +1364,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Correção de falhas geradoras de inconsistência
 - Pequenas correções
 - Ajuste cherset UTF-8
-- Correção de {{{NullPointerException}}}
+- Correção de `NullPointerException`
 - Inclusão de CP_ORGAO_USUARIO que tenham possibilidade de algum código referenciado diretamente no código-fonte
 - Divisão do script por schema
 - Inibição do cache, pois ao trocar a senha as identidades são lidas de modo inconsistente.

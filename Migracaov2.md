@@ -31,7 +31,7 @@ Este documento reúne os passos necessários para migrar para a versão 2 do SIG
 
 		*CÓDIGO:*
 		
-		{{{
+		`
 [[/@entrevista](@entrevista])
 
 [[@primeiroCabecalho](@documento])
@@ -92,7 +92,7 @@ Este documento reúne os passos necessários para migrar para a versão 2 do SIG
 
     [[@rodapeNumeracaoADireita/](@rodape])
     [[/@documento](/@rodape])
-		}}}
+		`
 		
 		<b>*OBS:*</b> 
 

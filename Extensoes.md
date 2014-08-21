@@ -32,9 +32,9 @@ Para criar uma extensão de conversão de html:
 - No arquivo siga.properties, defina a propriedade
     	siga.ex.conversor.html.ext	=	<Nome qualificado da classe que implementa a interface ConversorHTML>	
 	exemplo:
-{{{	
+`	
 	siga.ex.conversor.html.ext	=	br.gov.jfrj.itextpdf.MyPD4ML
-}}}
+`
 	
 - No banco de dados, configure os modelos que podem utilizar a extensão (TIPO_CONFIG_UTILIZAR_EXTENSAO_CONVERSOR_HTML). No banco de dados, o tipo de configuração está em CORPORATIVO.CP_TIPO_CONFIGURCAO, ID_TP_CONFIGURACAO=33 (Utilizar Extensão de Conversor HTML). (Vide [[Cp Ex Configuracao|como inserir permissões]] para maiores detalhes)
 
@@ -62,10 +62,10 @@ Para criar uma extensão de conversão de busca textual:
     	siga.ex.montador.query	=	<Nome qualificado da classe que implementa a interface IMontadorQuery>
             siga.lucene.ativo = false	
 	exemplo:
-{{{	
+`	
 	siga.ex.montador.query	=	br.gov.jfrj.siga.hibernate.ext.MontadorQuerySJRJ
         siga.lucene.ativo = false
-}}}
+`
 	
 - Coloque a definição da macro "extensaoBuscaTextual" do freemarker para o seu órgão. De modo que este campo esteja disponível quando a extensão estiver ativada.
 
@@ -161,7 +161,7 @@ A macro "editor" faz uma verificação se o modelo especificado deve usar a exte
                                 <iframe id="${var}___Frame" src="/fckeditor/editor/fckeditor.html?InstanceName=${var}" width="100%" height="300" frameborder="no" scrolling="no" FCK="true"></iframe>
                                                     [/#if]
 
-Se a função "podeUtilizarExtensaoEditor" retornar {{{true}}}, a macro de extensão do editor é chamada. Se o retorno for {{{false}}} o FCKEditor é chamado. 
+Se a função "podeUtilizarExtensaoEditor" retornar `true`, a macro de extensão do editor é chamada. Se o retorno for `false` o FCKEditor é chamado. 
 
 ## Configuração
 
@@ -171,7 +171,7 @@ Se a função "podeUtilizarExtensaoEditor" retornar {{{true}}}, a macro de exten
 
 Para habilitar a extensão do editor, é necessário 
 
-- redefinir a macro {{{ [nomeExtensao=var conteudoExtensao=v/](@extensaoEditor)}}} com o código referente ao seu editor.
+- redefinir a macro ` [nomeExtensao=var conteudoExtensao=v/](@extensaoEditor)` com o código referente ao seu editor.
 
 - No banco de dados, configure os modelos que podem utilizar a extensão (TIPO_CONFIG_UTILIZAR_EXTENSAO_EDITOR). No banco de dados, o tipo de configuração está em CORPORATIVO.CP_TIPO_CONFIGURCAO, ID_TP_CONFIGURACAO=32 (Utilizar Extensão Editor). (Vide [[Cp Ex Configuracao|como inserir permissões]] para maiores detalhes)
 
@@ -312,7 +312,7 @@ Se você adiquiriu o Editor XStandard, para utilizá-lo siga esses passos:
     [/@documento]
     
 
-**Informação adicional**: Se você estiver com erros no XStandard, experimente desativar o XStandard diretamente nos complementos do Internet Explorer ou excluir os arquivos abaixo localizados em  {{{C:\Windows\Downloaded Program Files}}}.
+**Informação adicional**: Se você estiver com erros no XStandard, experimente desativar o XStandard diretamente nos complementos do Internet Explorer ou excluir os arquivos abaixo localizados em  `C:\Windows\Downloaded Program Files`.
 
     XStandard.inf
     XStandard.ocx
@@ -326,8 +326,8 @@ A extensão da assinatura digital do SIGA-DOC é feita através da interface IDe
 Para ativar a extensão do assinador é necessário:
 
 - Criar uma classe que implemente a interface IDecodificadorAssinatura
-- Definir para o seu órgão, via macro "botoesExtensaoAssinador" ({{{[botoesExtensaoAssinador](#macro)[do freemarker, os botões que chamarão a extensão do assinador na interface gráfica.
-- Definir para o seu órgão, via macro "extensaoAssinador" do freemarker ({{{[#macro extensaoAssinador](/#macro]}}}))[/#macro]}}}),  os códigos que devem estar dispíveis na página para o correto funcionamento da extensão do assinador.
+- Definir para o seu órgão, via macro "botoesExtensaoAssinador" (`[botoesExtensaoAssinador](#macro)[do freemarker, os botões que chamarão a extensão do assinador na interface gráfica.
+- Definir para o seu órgão, via macro "extensaoAssinador" do freemarker (`[#macro extensaoAssinador](/#macro]`))[/#macro]`),  os códigos que devem estar dispíveis na página para o correto funcionamento da extensão do assinador.
 
 ## Extensão Assinador da Certisign
 
@@ -354,10 +354,10 @@ Se você adquiriu o assinador da Certisign siga os seguintes passos para disponi
 
 - Coloque no diretório WEB-INF/lib do projeto:
 
-{{{ 
+` 
 sdk-web.jar - applet fornecido pela Certsign 
 CertDigitalLib.jar - biliotecas de certificado digital fornecido pela Certisign
-}}}
+`
 
 - Defina a macro do freeemarker "botoesExtensaoAssinador" para o seu órgão:
 

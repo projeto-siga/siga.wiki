@@ -16,7 +16,7 @@ Provavelmente as configurações de “Locale” do servidor de aplicações, ou
 
 **Solução**
 
-Tente modificar o script de inicialização do servidor de aplicações colocando as opções *-Duser.language=pt -Duser.region=BR* na variável _JAVA_OPTS_. No JBoss 4.2.2 o script fica no arquivo o run.bat para sistemas Windows ou run.sh para sistemas {{{*nix}}}.
+Tente modificar o script de inicialização do servidor de aplicações colocando as opções *-Duser.language=pt -Duser.region=BR* na variável _JAVA_OPTS_. No JBoss 4.2.2 o script fica no arquivo o run.bat para sistemas Windows ou run.sh para sistemas `*nix`.
 
 ## Erro nos acentos e cedilhas ao exibir um documento
 
@@ -30,7 +30,7 @@ Tente modificar o script de inicialização do servidor de aplicações colocand
 
 **Solução**
 
-- Para evitar erro na exibição dos acentos e cedilhas (codepage) nas páginas do SIGA,  para as distribuições do Linux RedHat e similares, devemos editar o arquivo {{{$HOME/.bashrc}}} e acrescentar as linhas
+- Para evitar erro na exibição dos acentos e cedilhas (codepage) nas páginas do SIGA,  para as distribuições do Linux RedHat e similares, devemos editar o arquivo `$HOME/.bashrc` e acrescentar as linhas
 
     LANG="pt_BR"
     LC_CTYPE="pt_BR"
@@ -49,7 +49,7 @@ Tente modificar o script de inicialização do servidor de aplicações colocand
     
     export LANG LC_CTYPE LC_NUMERIC LC_TIME  LC_COLLATE LC_MONETARY LC_MESSAGES LC_PAPER LC_NAME LC_ADDRESS LC_TELEPHONE LC_MEASUREMENT LC_IDENTIFICATION LC_ALL
 
-onde {{{$HOME}}} é o diretório do usuário que executa o jboss.
+onde `$HOME` é o diretório do usuário que executa o jboss.
 
 Obs: estas linhas surtem efeito apenas para o usuário, mas se for necessário para todos os usuários então o arquivo a ser editado é 
-{{{/etc/sysconfig/i18n}}} devem ser inseridas as linhas acima sem a do export.
+`/etc/sysconfig/i18n` devem ser inseridas as linhas acima sem a do export.

@@ -34,17 +34,17 @@ O plugin do eclipse para o git é um pouco instável, podendo ocorrer erros impr
 
 
 - Para usar o git, vá até o diretório do seu repositório (via linha de comando)
-     Ex: {{{cd C:\Trabalhos\Repositorios\_git_google}}}
+     Ex: `cd C:\Trabalhos\Repositorios\_git_google`
 	 
 - Para ver o status do projeto (se há conflitos, etc) digite:
-        {{{ git status}}}
-- Para ver os branches {{{(o branch com * é o atual)}}}
-        {{{ git branch}}}
+        ` git status`
+- Para ver os branches `(o branch com * é o atual)`
+        ` git branch`
 - Para mudar de branch
-        {{{ git checkout <nome_do_branch> }}}
+        ` git checkout <nome_do_branch> `
 - Para fazer um merge
-        {{{git merge <nome_do_branch>}}} (traz o conteúdo para o branch atual)
+        `git merge <nome_do_branch>` (traz o conteúdo para o branch atual)
 - Para fazer um merge do Google para seu branch local
-        {{{git merge origin/master}}}
+        `git merge origin/master`
 - Para ver os comando do git
-        {{{git help ou git <nome_do_comando> help}}}
+        `git help ou git <nome_do_comando> help`

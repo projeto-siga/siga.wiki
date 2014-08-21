@@ -17,59 +17,59 @@ Fonte: [Não faz parte do escopo deste documento descrever o processo de instala
 
 Para informações sobre como instalar o Apache visite a página [http://httpd.apache.org/download.cgi](http://pt.wikipedia.org/wiki/Servidor_Apache])
 
-# O arquivo {{{httpd.conf}}}
+# O arquivo `httpd.conf`
 
-Basicamente, toda a configuração do Apache gira em torno do arquivo **{{{httpd.conf}}}**. Este arquivo fica localizado na pasta de instalação do apache dentro do diretório conf. 
+Basicamente, toda a configuração do Apache gira em torno do arquivo **`httpd.conf`**. Este arquivo fica localizado na pasta de instalação do apache dentro do diretório conf. 
 
-Ex: {{{/etc/httpd/conf/httpd.conf}}}
+Ex: `/etc/httpd/conf/httpd.conf`
 
-# O diretório {{{/etc/httpd/conf.d}}}
+# O diretório `/etc/httpd/conf.d`
 
-Todo arquivo de configuração ({{{.conf}}}) do apache quando inserido no diretório {{{/etc/httpd/conf.d/}}} é carregado automaticamente.
+Todo arquivo de configuração (`.conf`) do apache quando inserido no diretório `/etc/httpd/conf.d/` é carregado automaticamente.
 
 # Apache no projeto Siga
 
 No momento da criação deste documento, os módulos do Apache utilizados para o projeto Siga são:
 
-- {{{mod_cache}}}
-- {{{mod_cluster}}}
-- {{{mod_deflate}}}
-- {{{mod_expires}}}
-- {{{mod_snmp}}}
-- {{{mod_ssl}}}
+- `mod_cache`
+- `mod_cluster`
+- `mod_deflate`
+- `mod_expires`
+- `mod_snmp`
+- `mod_ssl`
 
 Toda a configuração poderia ter sido feita diretamente no arquivo httpd.conf, mas esta abordagem não seria a melhor opção na hora de manter as configurações dos módulos. Também decidimos separar a configuração de cada múdulo em um arquivo específico.
 Por uma questão de organização, também decidimos criar um diretório específico para armazenar os arquivos de configuração dos múdulos utilizados no projeto Siga.
 
 # Mãos à obra
 
-Para facilitar o entendimento, o diretório de instalação do apache será referenciado como {{{[Ex: {{{[APACHE_HOME](APACHE_HOME]}}}.)=/etc/httpd/}}}
+Para facilitar o entendimento, o diretório de instalação do apache será referenciado como `[Ex: `[APACHE_HOME](APACHE_HOME]`.)=/etc/httpd/`
 
 ## Criando o diretório de configurações dos módulos do JBoss
 
-1. Mova-se para o diretório de instalação do apache ({{{APACHE_HOME}}}):
+1. Mova-se para o diretório de instalação do apache (`APACHE_HOME`):
 
-- {{{cd /etc/httpd/}}}
+- `cd /etc/httpd/`
 
 2. Crie o diretório onde serão arazenados os arquivos de configuração dos módulos do projeto:
 
-- {{{mkdir conf.d/jboss}}}
+- `mkdir conf.d/jboss`
 
 3. Mova-se para o diretório de configuração dos módulos do projeto
   
-- {{{cd conf.d/jboss}}}
+- `cd conf.d/jboss`
 
 # Configurando os módulos do projeto
 
-# {{{mod_cache}}}
+# `mod_cache`
 
 ### Overview
 
-Esta configuração habilita o cache do conteúdo estático (imagens, css, js, etc) no lado do servidor Apache. Dessa maneira esse tipo de conteúdo é servido direto do cache sem onerar o servidor de aplicação com requisições de conteúdos estáticos. Os arquivos serão gravados (cacheados) no diretório {{{/var/cache/httpd/mod_cache}}}.
+Esta configuração habilita o cache do conteúdo estático (imagens, css, js, etc) no lado do servidor Apache. Dessa maneira esse tipo de conteúdo é servido direto do cache sem onerar o servidor de aplicação com requisições de conteúdos estáticos. Os arquivos serão gravados (cacheados) no diretório `/var/cache/httpd/mod_cache`.
 
-### Configurando o {{{mod_cache}}}
+### Configurando o `mod_cache`
 
-1. Antes de configurar o mod_cache_disk é necessário montar o diretório de cache como tmpfs para que o acesso ao cache seja feito em memória. Para isso acrescente a seguinte linha no arquivo '{{{/etc/fstab}}}' como usuário root:
+1. Antes de configurar o mod_cache_disk é necessário montar o diretório de cache como tmpfs para que o acesso ao cache seja feito em memória. Para isso acrescente a seguinte linha no arquivo '`/etc/fstab`' como usuário root:
 
 <code language="conf">
 tmpfs	/var/cache/httpd/mod_cache tmpfs size=256m,noexec,nodev,mode=700,uid=apache	 0 0
@@ -77,9 +77,9 @@ tmpfs	/var/cache/httpd/mod_cache tmpfs size=256m,noexec,nodev,mode=700,uid=apach
 
 2. Ainda como root digite o comando abaixo para montar o novo ponto de montagem
 
-- {{{mount -a}}}
+- `mount -a`
 
-3. Crie o arquivo de configuração do módulo mod_cache dentro do diretório de configurações dos módulos do projeto {{{[- {{{vim mod_cache.conf}}}
+3. Crie o arquivo de configuração do módulo mod_cache dentro do diretório de configurações dos módulos do projeto `[- `vim mod_cache.conf`
 
 3. adicione a configuração abaixo:
 
@@ -127,7 +127,7 @@ tmpfs	/var/cache/httpd/mod_cache tmpfs size=256m,noexec,nodev,mode=700,uid=apach
 
 1. Setup logging so we can see cache hits, misses, and revalidate cache items
         SetEnv CACHE_MISS 1
-        LogFormat '"%h %l %u %t "%r " %>s %b JSESSIONID:[%{JSESSIONID}C](APACHE_HOME]/conf.d/jboss}}}) Set-Cookie req/res:[/ %{Set-Cookie}o](%{Set-Cookie}i) CACHE_MISS[cache
+        LogFormat '"%h %l %u %t "%r " %>s %b JSESSIONID:[%{JSESSIONID}C](APACHE_HOME]/conf.d/jboss`) Set-Cookie req/res:[/ %{Set-Cookie}o](%{Set-Cookie}i) CACHE_MISS[cache
         #LogLevel debug
         CustomLog /var/log/jboss/siga-cached.log cache
     </IfModule>
@@ -136,9 +136,9 @@ tmpfs	/var/cache/httpd/mod_cache tmpfs size=256m,noexec,nodev,mode=700,uid=apach
 
 4. Salve e feche o arquivo.
 
-5. Configure o daemon {{{htcacheclean}}} para limitar o cache em 250MB de forma a não estourar o espaço em disco.
+5. Configure o daemon `htcacheclean` para limitar o cache em 250MB de forma a não estourar o espaço em disco.
 
-- {{{vim htcacheclean}}}
+- `vim htcacheclean`
 
 
 Adicione o conteúdo abaixo ao arquivo.
@@ -161,20 +161,20 @@ htcacheclean -d30 -n -t -p /var/cache/httpd/mod_cache -l 250M -i
 
 6. Após criar o script de inicialização do Daemon htcacheclean é necessário adicioná-lo ao sistema de inicialização do SO. Execute o seguinte comando como root:
 
-- {{{chkconfig –add htcacheclean}}}
-- {{{chkconfig htcacheclean on}}}
+- `chkconfig –add htcacheclean`
+- `chkconfig htcacheclean on`
 
-Este Daemon é responsável pela verificação periódica do diretório de cache usado pelo Apache Httpd. Conforme configurado no scritpt ({{{/etc/init.d/htcacheclean}}}) o cache será verificado a cada 30min e quando atingir uma utilização de 500MB ele será esvaziado automaticamente. 
+Este Daemon é responsável pela verificação periódica do diretório de cache usado pelo Apache Httpd. Conforme configurado no scritpt (`/etc/init.d/htcacheclean`) o cache será verificado a cada 30min e quando atingir uma utilização de 500MB ele será esvaziado automaticamente. 
 
 Caso queira forçar a limpeza do cache manualmente, basta parar o serviço Httpd e em seguida remover o conteúdo do cache com os comandos abaixo:
 
-- {{{service httpd stop}}}
-- {{{rm -rf /var/cache/httpd/mod_cache}}}
-- {{{service httpd start}}}
+- `service httpd stop`
+- `rm -rf /var/cache/httpd/mod_cache`
+- `service httpd start`
 
 Para mais detalhes sobre a configuração do mod_cache no Apache Httpd consulte a referência oficial em [http://httpd.apache.org/docs/2.2/mod/mod_cache.html.](%{CACHE_MISS}e]"')
 
-# {{{mod_cluster}}}
+# `mod_cluster`
 
 ### Overview
 
@@ -186,7 +186,7 @@ Dentro do httpd, o mod_cluster é implementado como um conjunto de módulos para
 
 1. Crie o arquivo de configuração do mod_cluster no diretório de configurações dos módulos do projeto.
 
-- {{{vim mod_cluster_ajp.conf}}}
+- `vim mod_cluster_ajp.conf`
 
 2. Adicione a configuração abaixo ao arquivo.
 
@@ -248,7 +248,7 @@ ProxyTimeout 120
 
 3. Salve e feche o arquivo
 
-Para mais detalhes sobre a configuração do mod_cluster no Apache Httpd consulte a referência oficial em [# {{{mod_deflate}}}
+Para mais detalhes sobre a configuração do mod_cluster no Apache Httpd consulte a referência oficial em [# `mod_deflate`
 
 ### Overview
 
@@ -259,7 +259,7 @@ A compressão de conteúdo é uma operação relativamente custosa, então apena
 
 1. Crie o arquivo de configuração do mod_deflate no diretório de configurações dos módulos do projeto.
 
-- {{{vim mod_deflate.conf}}}
+- `vim mod_deflate.conf`
 
 2. Adicione a configuração abaixo ao arquivo.
 
@@ -315,17 +315,17 @@ A compressão de conteúdo é uma operação relativamente custosa, então apena
 
 Para mais detalhes sobre a configuração do mod_deflate no Apache Httpd consulte a referência oficial em [http://httpd.apache.org/docs/2.2/mod/mod_deflate.html](678])
 
-# {{{mod_expires}}}
+# `mod_expires`
 
 ### Overview
 
 Esta configuração força inclusão dos HTTP Headers necessários para que o navegador (browser) armazene o conteúdo estático (imagens, css, js, etc) das páginas da aplicação no cache local da máquina cliente. Dessa maneira quando o cliente enviar uma nova requisição ao servidor terá que aguardar apenas pelo conteúdo dinâmico, pois o conteúdo estático já estará disponível localmente.
 
-### Configuração do {{{mod_expires}}}
+### Configuração do `mod_expires`
 
 1. Crie o arquivo de configuração do mod_deflate no diretório de configurações dos módulos do projeto.
 
-- {{{vim mod_expires.conf}}}
+- `vim mod_expires.conf`
 
 2. Adicione a configuração abaixo ao arquivo.
 
@@ -388,27 +388,27 @@ O módulo mod_snmp habilita a descoberta e monitoramento dos servidores Apache p
 
 2. Descompacte o arquivo em um diretório acessível ao agente do JON
 
-- {{{unzip connector-apache.zip}}}
+- `unzip connector-apache.zip`
 
 **Obs:** O diretório onde você descompactou o arquivo será referenciado como [Ex:[APACHE_MODULE_ROOT](APACHE_MODULE_ROOT].)=/opt/apache-connector
 
 3. Navegue até o diretório de armazenamento dos binários dos módulos do conector
 
-- {{{cd [4. Descompacte os binários referente ao seu Sistema Operacionsl /  Versão do Apache (No caso do siga snmp_module-x64-linux-apache2.2.zip)
+- `cd [4. Descompacte os binários referente ao seu Sistema Operacionsl /  Versão do Apache (No caso do siga snmp_module-x64-linux-apache2.2.zip)
 
-- {{{unzip snmp_module-x64-linux-apache2.2.zip}}}
+- `unzip snmp_module-x64-linux-apache2.2.zip`
 
 5. Instale os módulos no Apache
 
-- {{{cd APACHE_MODULE_ROOT/apache-snmp/binaries/snmp_module-x64-linux-apache2.2\snmp_module_2.2\conf
+- `cd APACHE_MODULE_ROOT/apache-snmp/binaries/snmp_module-x64-linux-apache2.2\snmp_module_2.2\conf
 
-- {{{cp module/* [APACHE_HOME](APACHE_MODULE_ROOT]/apache-snmp/binaries/)/modules}}}
-- {{{cp conf/* [- {{{mkdir [APACHE_HOME](APACHE_HOME]/conf}}})/var}}}
+- `cp module/* [APACHE_HOME](APACHE_MODULE_ROOT]/apache-snmp/binaries/)/modules`
+- `cp conf/* [- `mkdir [APACHE_HOME](APACHE_HOME]/conf`)/var`
 
 6. Crie o arquivo de configuração do mod_snmp no diretório de configurações do projeto.
 
-- {{{cd /etc/httpd/conf.d/jboss}}}
-- {{{vim mod_snmp.conf}}}
+- `cd /etc/httpd/conf.d/jboss`
+- `vim mod_snmp.conf`
 
 7. Adicione o conteúdo abaixo ao arquivo
 
@@ -425,17 +425,17 @@ SNMPVar  var
 
 8. Salve e feche o arquivo
 
-Para mais detalhes sobre a configuração do mod_snmp no Apache Httpd consulte a referência em [# {{{mod_ssl}}}
+Para mais detalhes sobre a configuração do mod_snmp no Apache Httpd consulte a referência em [# `mod_ssl`
 
 ### Overview
 
 O módulo mod_ssl é um módulo que fornece forte criptografia para o Servidor Apache v1.3 e v2  através dos protocolos criptográficos Secure Sockets Layer (SSL v2/v3) e Transport Layer Security (TLS v1) com a ajuda do Open Source SSL / TLS kit de ferramentas OpenSSL.
 
-=== Cinfigurações do {{{mod_ssl}}}
+=== Cinfigurações do `mod_ssl`
 
 1. Crie o arquivo de configuração do mod_ssl no diretório de configurações dos módulos do projeto.
 
-- {{{vim mod_ssl.conf}}}
+- `vim mod_ssl.conf`
 
 2. Adicione a configuração abaixo ao arquivo.
 
@@ -503,17 +503,17 @@ SSLRandomSeed connect file:/dev/urandom 1024
 
 Para obter informações sobre como gerar um certificado auto assinado e sobre Autenticação via certificado digital consulte [http://www.impetus.us/~rjmooney/projects/misc/clientcertauth.html](http://docs.redhat.com/docs/en-US/JBoss_Operations_Network/2.4/html-single/Resource_Monitoring_and_Operations_Reference/index.html#Apache_SNMP_Configuration])
 
-Para mais detalhes sobre a configuração do mod_ssl no Apache Httpd consulte a referência oficial em [# {{{mod_rewrite}}}
+Para mais detalhes sobre a configuração do mod_ssl no Apache Httpd consulte a referência oficial em [# `mod_rewrite`
 
 ### Overview
 
 O módulo mod_rewrite é um módulo que usa uma engine de resscrita de URLs baseada em regras para reescrever as URLs requisitadas pelo cliente em tempo real. No escopo do projeto Siga, faz-se necessária a utilização do mod_rewrite para transformar as requisições feitas em HTTP para HTTPS.
 
-### Cinfigurações do {{{mod_rewrite}}}
+### Cinfigurações do `mod_rewrite`
 
 1. Crie o arquivo de configuração do mod_rewrite no diretório de configurações dos módulos do projeto.
 
-- {{{vim mod_rewrite.conf}}}
+- `vim mod_rewrite.conf`
 
 2. Adicione a configuração abaixo ao arquivo.
 
@@ -534,12 +534,12 @@ Para mais detalhes sobre a configuração do mod_rewrite no Apache Httpd consult
 
 Basicamente está tudo pronto, basta fazer os includes dos arquivos de configurações criados no arquivo httpd.conf para que os mesmos sejam lidos e seus módulos carregados durante a inicialização do Apache.
 
-### Incluindo os arquivos de configuração dos módulos no arquivo de inicialização do apache {{{httd.conf}}}
+### Incluindo os arquivos de configuração dos módulos no arquivo de inicialização do apache `httd.conf`
 
-1. Abra o arquivo {{{httpd.conf}}}
+1. Abra o arquivo `httpd.conf`
 
-- {{{cd /etc/httpd/conf}}}
-- {{{vim httpd.conf}}}
+- `cd /etc/httpd/conf`
+- `vim httpd.conf`
 
 2. Adicione a configuração abaixo ao final do arquivo.
 
@@ -623,24 +623,24 @@ Include conf.d/jboss/mod_rewrite.conf
 
 4. Reinicie o Apache com o comando abaixo
 
-- {{{sudo service httpd restart}}}
+- `sudo service httpd restart`
 
 ### Comandos básicos do Apache
 
 Comando para parar o Apache
 
-- {{{sudo service httpd stop}}}
+- `sudo service httpd stop`
 
 Comando para inicializar o Apache
 
-- {{{sudo service httpd start}}}
+- `sudo service httpd start`
 
 Comando para reinicializar o Apache
 
-- {{{sudo service httpd restart}}}
+- `sudo service httpd restart`
 
 Comando para verificar se as configurações possuem erros de sintaxe
 
-- {{{sudo service httpd configtest}}}
+- `sudo service httpd configtest`
 
 Para maiores informações acesse a documentação do Apache em [http://httpd.apache.org/docs/]

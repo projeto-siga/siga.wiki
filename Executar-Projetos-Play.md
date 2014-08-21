@@ -78,9 +78,9 @@ Normalmente, a aplicação Play é acessada por meio da porta 9000 (podendo essa
 
 Para isso, configure a aplicação para que suas URL's façam parte do padrão do Siga (http://servidor/<nome da aplicação>/<ação>), incluindo a seguinte propriedade no arquivo application.conf:
 
-{{{ 
+` 
 http.path=/<nome da aplicação> 
-}}}
+`
 
 Baixe [a versão 2.2.22](http://ftp.unicamp.br/pub/apache//httpd/binaries/win32/httpd-2.2.22-win32-x86-no_ssl.msi) do Apache e inclua, no arquivo http.conf, do Apache, abaixo da linha *listen 80*, as seguintes informações:
 

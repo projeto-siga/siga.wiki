@@ -26,7 +26,7 @@ Quando o sistema executar a linha com o breakpoint o eclipse interromperá a exe
 
 **OBS:** Par ao debug remoto funcionar, o JBoss deve ser configurado para isso. Verifique se a linha seguinte (ou semelhante não está comentada no arquivo run.bat ou run.sh do JBoss)
 
-_{{{set JAVA_OPTS=-Xdebug -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n %JAVA_OPTS%}}}_
+_`set JAVA_OPTS=-Xdebug -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n %JAVA_OPTS%`_
 
 
 
@@ -47,7 +47,7 @@ C:\Desenvolvimento\Jboss-4.2.2.GA\client\hibernate-annotations.jar
 
 C:\Desenvolvimento\Jboss-4.2.2.GA\client\jbossall-client.jar
 
-Por exemplo: {{{_hibernate-annotations.jarx}}} e {{{_jbossall-client.jarx}}}
+Por exemplo: `_hibernate-annotations.jarx` e `_jbossall-client.jarx`
 
 
 ## java.lang.ClassNotFoundException: com.opensymphony.webwork.dispatcher.FilterDispatcher
@@ -169,7 +169,7 @@ Caso a versão utilizada do Windows seja Vista ou Seven, a pasta sdk-web estará
   Para todas as versões do java instalados na máquina:
 
 
-1. Copie o arquivo [MFC71.dll](http://code.google.com/p/projeto-siga/downloads/detail?name=MFC71.dll&can=2&q=) para a pasta {{{%JDK_HOME%/%JRE_HOME%/bin}}}
+1. Copie o arquivo [MFC71.dll](http://code.google.com/p/projeto-siga/downloads/detail?name=MFC71.dll&can=2&q=) para a pasta `%JDK_HOME%/%JRE_HOME%/bin`
 
 ## Erros de exibição de caracteres
 
@@ -188,9 +188,9 @@ Veja a página [[Erros Locale]]
 
 **Solução**
 
- No arquivo {{{%JBOSS_HOME%\server\%NOME_INSTANCIA%\deploy\jboss-web.deployer\server.xml}}}, localize e descomente a seguinte linha:
+ No arquivo `%JBOSS_HOME%\server\%NOME_INSTANCIA%\deploy\jboss-web.deployer\server.xml`, localize e descomente a seguinte linha:
 
-{{{<Valve className="org.apache.catalina.authenticator.SingleSignOn" />}}}
+`<Valve className="org.apache.catalina.authenticator.SingleSignOn" />`
 
 
 ## Erro no envio de e-mail
@@ -390,7 +390,7 @@ https://drive.google.com/uc?id=0B_WTuFAmL6ZEcHNva3VUcUo3QkU&export=download&ext=
 - Clique no botão "Editar Lista de Sites..."
 - Clique no botão adicionar
 https://drive.google.com/uc?id=0B_WTuFAmL6ZEZmZTU0FZNlp1TUE&export=download&ext=img.png
-- Digite {{{http://<NOME_DO_SERVIDOR_WEB>}}}
+- Digite `http://<NOME_DO_SERVIDOR_WEB>`
 - Clique em OK
  
 
@@ -430,7 +430,7 @@ https://drive.google.com/uc?id=0B_WTuFAmL6ZEeWFQVEtqMGtkM2c&export=download&ext=
 
 **Solução**
 
- No apache, abra o arquivo {{{/etc/httpd/conf.d/jboss/ssl_siga.conf}}} e acrescente a configuração abaixo.
+ No apache, abra o arquivo `/etc/httpd/conf.d/jboss/ssl_siga.conf` e acrescente a configuração abaixo.
 
     #Buffer com 15MB
     <Location ~ "sigaex/expediente/mov/anexar_gravar.action">
@@ -445,9 +445,9 @@ https://drive.google.com/uc?id=0B_WTuFAmL6ZEeWFQVEtqMGtkM2c&export=download&ext=
 
 - Nos logs dos servidores aparecem mensagem do tipo:
 
-  {{{org.jboss.cache.lock.TimeoutException: Unable to acquire lock on Fqn [after [15000](/SSO/B5C83EADCA907B4908EAEF86E151F8E6/sessions]) milliseconds for requestor}}}
+  `org.jboss.cache.lock.TimeoutException: Unable to acquire lock on Fqn [after [15000](/SSO/B5C83EADCA907B4908EAEF86E151F8E6/sessions]) milliseconds for requestor`
 
-  {{{org.jboss.cache.lock.TimeoutException: Replication timeout for 192.168.2.120:55300}}}
+  `org.jboss.cache.lock.TimeoutException: Replication timeout for 192.168.2.120:55300`
 
 **Causa**
 
@@ -457,21 +457,21 @@ https://drive.google.com/uc?id=0B_WTuFAmL6ZEeWFQVEtqMGtkM2c&export=download&ext=
 
 - Altere o arquivo
 
-{{{deploy/cluster/jboss-cache-manager.sar/META-INF/jboss-cache-manager-jboss-beans.xml}}}
+`deploy/cluster/jboss-cache-manager.sar/META-INF/jboss-cache-manager-jboss-beans.xml`
 
 - Localize a configuração referente ao
 
-{{{ha-partition}}}
+`ha-partition`
 
 - Altere os seguintes valores
 
 **nodeLockingScheme**
 
-**de:** {{{PESSIMISTIC}}} **para:** {{{MVCC}}}
+**de:** `PESSIMISTIC` **para:** `MVCC`
 
 **cacheModeString**
 
-**de:** {{{REPL_SYNC}}} **para:** {{{REPL_ASYNC}}}
+**de:** `REPL_SYNC` **para:** `REPL_ASYNC`
 
 **Referências**
 

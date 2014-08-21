@@ -29,19 +29,19 @@ Os seguintes passos devem ser realizados para executar o SIGA no ambiente de des
 
 ## Git do repositório de código aberto
 
-1. Inicie um novo workspace no eclipse _{{{(C:\Trabalhos\Workspaces\<nome_do_workspace>)}}}_.
+1. Inicie um novo workspace no eclipse _`(C:\Trabalhos\Workspaces\<nome_do_workspace>)`_.
 1. Clique no menu "File>Import..."
 1. Localize e selecione "Projects from Git"
 1. Clique em "Next"
 1. Selecione URI e clique em "Next"
-1. Digite em URI: {{{https://code.google.com/p/projeto-siga/}}}
-1. Digite em User: {{{o seu e-mail do gmail}}}
-1. Digite em Password: {{{sua senha do gmail}}}
+1. Digite em URI: `https://code.google.com/p/projeto-siga/`
+1. Digite em User: `o seu e-mail do gmail`
+1. Digite em Password: `sua senha do gmail`
 1. Clique em Next
 1. Marque o branch "master" e clique em "Next"
-1. Em "Directory" digite C:\Trabalhos\Repositorios\{{{_git_google}}}
+1. Em "Directory" digite C:\Trabalhos\Repositorios\`_git_google`
 1. Defina o "Initial branch:" como "master"
-1. Em "Remote name:" digite {{{origin}}}
+1. Em "Remote name:" digite `origin`
 1. Clique em Next
 1. Clique em "Finish"
 1. Aguarde o repositório ser clonado
@@ -49,7 +49,7 @@ Os seguintes passos devem ser realizados para executar o SIGA no ambiente de des
 1. Deixe marcada a opção "Import existing projects" e clique em "Next"
 1. Marque todos os projetos e clique em "Finish"
   
-  Pronto! Você tem uma cópia do repositório do SIGA na sua máquina e esta cópia fica no diretório C:\Trabalhos\Repositorios\{{{_git_google}}}
+  Pronto! Você tem uma cópia do repositório do SIGA na sua máquina e esta cópia fica no diretório C:\Trabalhos\Repositorios\`_git_google`
   
 **Observação:** Não é recomendável você fazer o clone do repositório do GIT para o mesmo diretório onde fica armazenado o workspace do eclipse. Se você fizer isso, você poderá acidentalmente enviar para o repositório informações que são específicas do ambiente de desenvolvimento e não do sistema.
 

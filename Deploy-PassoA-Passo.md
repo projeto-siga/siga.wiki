@@ -14,25 +14,25 @@ Este documento explica como fazer o deploy passo a passo de modo que possa verif
 1. sigawf.war
 1. Verifique se o jboss-console está funcionado (ou outro sistema qualquer que esteja rodando no Jboss)
 1. Faça o deploy do siga.war
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/siga}}}
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/siga`
 1. Verifique se a página de login do siga aparece
 1. Tente fazer login com o usuário de teste
 1. Se estiver tudo certo, aparecerá o menu do siga, porém com a parte central em branco
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/siga/servicos/GiService?wsdl}}} para testar o webservice
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/siga/servicos/GiService?wsdl` para testar o webservice
 1. Faça o deploy do sigacd.war
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/sigacd/servicos/CdService?wsdl}}} para testar o webservice
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/sigacd/servicos/CdService?wsdl` para testar o webservice
 1. Faça o deploy do sigaex.war
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/sigaex/expediente/doc/listar.action?primeiraVez=sim}}}
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/sigaex/expediente/doc/listar.action?primeiraVez=sim`
 1. Verifique se aparece a tela de pesquisa de documentos
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/siga}}}
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/siga`
 1. Verifique se aparecem os quadros de documentos na página inicial (lado esquerdo da página)
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/sigaex/servicos/ExService?wsdl}}} para testar o webservice
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/sigaex/servicos/ExService?wsdl` para testar o webservice
 1. Faça o deploy do sigawf.war
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/sigawf/inbox.action}}}
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/sigawf/inbox.action`
 1. Verifique a aparece o quadro de tarefas
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/siga}}}
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/siga`
 1. Verifique se aparecem os quadros de tarefas na página inicial (lado direito da página)
-1. Acesse o endereço {{{http://<endereço_do_servidor>:<porta>/sigawf/servicos/WfService?wsdl}}} para testar o webservice
+1. Acesse o endereço `http://<endereço_do_servidor>:<porta>/sigawf/servicos/WfService?wsdl` para testar o webservice
 
  
  
