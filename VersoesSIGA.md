@@ -1,0 +1,1379 @@
+# Descreve as versões do siga.
+
+# Introdução
+
+Esta página lista as principais características das versões do SIGA.
+
+Para obter as versões já compiladas clique [aqui](https://drive.google.com/folderview?id=0B_WTuFAmL6ZEempvcjlWUjlHRU0)
+
+# Versões
+
+## Versão seguinte (release-3.9.1)
+
+## Versão 3.9.0 (19/08/2014)
+
+- SIGA-DOC: Inclusão de nova funcionalidade de transferência com data de retorno programada. Ao realizar transferência, tem-se a possibilidade de informar um data para a devolução do documento. Quando uma lotação transferir um documento com data de retorno, serão adiconadas duas marcas ao documento: "Aguardando devolução" para a lotação que transferiu e "A devolver" para a lotação que vai receber o documento. Caso o documento não seja devolvido na data programada, a marca "Aguardando devolução" irá mudar para "Aguardando devolução (Fora do prazo)" e "A devolver" irá mudar para "A devolver (Fora do prazo)". (Comitê Gestor)
+- SIGA-DOC: Mudança na ordem em que a situação dos expedientes e dos procesos é exibida na página inicial do Siga-doc.
+- SIGA-DOC: Criação de nova coluna (ORD_MARCADOR) na tabela CP_MARCADOR e inserção de valores para este campo.
+- SIGA-DOC: No quadro resumo da tela do documento exibe o número do boletim interno que o documento foi publicado e no caso do boletim interno exibe os documentos que foram publicados.
+- SIGA-GI: Inclui configurações para definir quem pode inserir e-mails ou fórmulas nos grupos de distribuição manual (para evitar erros na geração de contatos)
+- SIGA-DOC: Define um nível mínimo de enquadramento para o plano de classificação documental
+
+    # -- Nivel minimo de enquadramento (opcional) --
+    siga.ex.classificacao.nivel.minimo.de.enquadramento = 4
+    
+
+
+## Versão 3.8.1 (12/08/2014)
+
+- SIGA-GC: substituição do editor de texto por um editor html
+- SIGA-DOC: Cria descrição do documento automaticamente, quando configurado no modelo
+
+## Versão 3.8.0 (05/08/2014)
+
+- SIGA-WF: Acerta layout da tela de administração do SIGA-WF para IE9
+- SIGA-DOC: Inclusão do atributo "lazy=false" nas propriedades ExFormaDocumento
+- SIGA-DOC: Tela para consulta e cadastro de Tipo Documental (ExFormaDocumento)
+- SIGA-DOC: Método que formata CNPJ
+- SIGA-DOC: Corrige problema na tela de cadastro de modelo quando o idMod era null
+- SIGA-GI: alteração para que o nome do serviço seja customizado na página de acesso a serviços. Acrescentando script do banco para criação das labels dos serviços sincronizáveis. E desabilitando colunas para novos serviços (alterações estruturais não visíveis para o usuário).
+- SIGA-DOC: Alteração no método podeAcessarDocumento() para incluir configuração de acessar qualquer documento.
+
+## Versão 3.7.1 (29/07/2014)
+
+- SIGA-GI: verificação de lotação gestora não informada
+- SIGA-DOC: disponibilizada página que exibe informações sobre pessoas ou lotações (Comitê Gestor).
+- SIGA-DOC: possibilidade de fazer busca "rápida" (localizada no topo do lado direito) para encontrar uma lotação ou pessoa. Para localizar uma pessoa ou lotação do mesmo órgão do usuário logado, basta digitar a sigla da lotação (Ex.: SESIA) ou a matrícula do magistrado/servidor. Caso a lotação ou pessoa seja de outro órgão é necessário digitar a sigla do órgão junto (Ex: CFSTI, T2STI para usuário logados pela JFRJ).
+
+
+## Versão 3.7.0.1 (23/07/2014)
+
+- SIGA-DOC: Corrige Método que não estava permitindo finalizar documentos externos pois os documentos externos não tem subscritor.
+
+
+## Versão 3.7.0 (22/07/2014)
+
+- SIGA-DOC: Possibilitar que pessoas externas à JF assinem anexos (Comitê Gestor)
+
+- Demandas ISSX (alterações estruturais não visíveis para o usuário)
+  
+- Correção erro: Cannot append null value
+
+- Correção erro relatório Despachos e Transferências (SIGADOC)
+
+## Versão 3.6.3 (15/07/2014)
+
+- SIGA-DOC: Correção método de acesso de documento para subscritor, cossignatários e perfis vinculados quando o nível de acesso é restrito.
+
+- SIGA-WF: Novo design de mapa de processos e webservices de integração com o SIGA-DOC.
+
+
+## Versão 3.6.2 (09/07/2014)
+
+- SIGA-DOC: Resolução do problema do nome do cadastrante no resumo do documento.
+
+- SIGA-DOC: Resolução da solicitação TRF2-SR-2014/00066 (Tela de arquivamento corrente em lote exibe a parte Geral do processo, ao invés de exibir os volumes.)
+
+
+## Versão 3.6.1 (01/07/2014)
+
+- SIGA: Ao despachar, abrir uma nova tela, mantendo a principal aberta. (Comitê Gestor)
+  
+- SIGA: Abrir anexo em janela separada por default.  (Comitê Gestor)
+
+## Versão 3.6.0 (20/06/2014)
+
+- Funcionalidades para destinação de documentos (arquivamento permanente, eliminação, etc)
+
+  _ Visto que, a partir desta versão, os arquivamentos de processo passam a se dar no Geral, em vez de no volume, é necessário corrigir os arquivamentos anteriores usando a action **sigaex/expediente/doc/corrigir_arquivamentos_volume**, passando pela URL os parâmetros **de** (ID do documento onde se iniciará a varredura, padrão 1), **ate** (ID de documento para terminar a varredura, padrão  99999999) e **efetivar** (true ou false, ou seja, com ou sem commit, padrão  false) _
+
+## Versão 3.5.1 (13/06/2014)
+
+- SIGA: Limpa status das threads para reduzir erros de conexões do datasource
+
+<h3>Versão 3.5.0 (11/06/2014) </h3>([siga.properties.3.5.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEb0JjVnRXMDExeWs))
+
+
+- Configuração dos datasources para aplicações play.
+ 
+- Alteração de properties: permitir uso de datasources para aplicações play.
+  
+- Alteração de atributo --papel-- para tipo (XML JFRJ)
+
+- Corrige opção de eletrônico Default quando a página é alterada.
+
+- Corrige opção de eletrônico Default no primeiro carregamento da página.
+
+## Versão 3.4.0 (03/06/2014)
+
+- SIGA-CP-SINC: Nova rotina de importação dos terceirizados.
+  
+- SIGA-CP-SINC: Criação de view na base de produção
+
+- SIGA-DOC: Correção modelo SGP:Manutenção de vantagens pessoais
+
+- SIGA: No link "Sou um novo usuário", definição imediata da senha no AD.
+
+- SIGA: No link "Sou um novo usuário", correção de exibição mensagem em caso de falha ou sucesso na operação
+
+- SIGA: No link "Sou um novo usuário", exibição de mensagem caso o usuário ainda não possa realizar o procedimento por falta de sincronização entre os sistemas RH/CORPORATIVO/AD.
+
+- SIGA-DOC: Melhoria de performance na exibição da lista de documentos na tela transferência em lote
+
+- SIGA-CP-SINC-LDAP: Inclusão de parâmetro para indicar quem pode ter e-mail criado no AD
+
+- SIGA-CP-SINC-LDAP: Remoção de acentos nos objetos do AD durante o sincronismo
+
+- SIGA-CP-SINC-LDAP: Alteração de properties:
+
+    #Define quem tera e-mail durante a criacao do usuario no AD
+    siga.cp.sinc.ldap.jfrj.prod.expressao.usuarios.criar.email = pessoa.tipoServidor != null && !pessoa.tipoServidor.equals(4)
+
+<h3>v3.3.9 (29/05/2014)</h3> (sem alterações no siga.properties)
+  
+- SIGA-DOC: Exibe o nome e a lotação do cadastrante na parte de resumo do documento na tela exibe.jsp
+- SIGA-DOC: Corrige notifacação de emails quando a movimentação de despacho com transferência for assinada.
+
+<h3>v3.3.8 (27/05/2014)</h3> (sem alterações no siga.properties)
+  
+- SIGA-SR: ajuste menu Serviços (JFRJ-SR-2013/00079)
+- SIGA-DOC: Permite ao gestor do documento finalizar
+- SIGA-DOC: Corrige nullpointer em esqueci minha senha quando a matrícula e o cpf não são informados.
+- SIGA-DOC: Corrige erro na tela de anexação que estava dando mensagem que o documento não pôde ser anexado por causa do volume ter sido encerrado automaticamente.
+- SIGA-DOC: Retira exigência de que processo interno importado tem que ter o número do sistema antigo
+- SIGA-DOC: Inclui verificação do tipo de movimentação ao enviar e-mail
+- SIGA-DOC: Substitui o envio de e-mail pelo Notificador.java ao assinar a movimentação
+- SIGA-DOC: Remove do código o endereço do siga-doc que é informado nos email e passa a utilizar a propriedade
+
+<h3>v3.3.7 (21/05/2014)</h3> (sem alterações no siga.properties)
+
+- SIGA-DOC: Correção da rotina de geração de RTF
+
+
+<h3>v3.3.6 (21/05/2014)</h3> (sem alterações no siga.properties)
+
+- SIGA-DOC: Correção da rotina de transferência de e-mail ao notificador
+
+<h3>v3.3.5 (20/05/2014)</h3> (sem alterações no siga.properties)
+
+- SIGA-DOC: Adaptação da rotina de transferência de e-mail ao notificador
+- SIGA-PP: Alteração do nome do menu de "Perícias INSS" para "Perícias Médicas"
+- SIGA-TP: Inclusão do datasource do SIGA-TP
+  
+<h3>v3.3.4 (14/05/2014)</h3> ([siga.properties.3.3.4.template](https://docs.google.com/file/d/0B_WTuFAmL6ZETGh5Tk00UlJHVWM))
+
+- SIGA-GI: Corrige lentidão na página de acesso a serviços (self-service)
+- SIGA-WF: Correção de nullpointer exception quando uma lotação deixa de existir
+- SIGA-DOC: Cria propriedade para o cabeçalho superior esquerdo.
+- SIGA-DOC: Cria propriedade para o Título e Subtítulo dos modelos.
+- SIGA-DOC: Atualiza a trigger de proteção do siga-doc.
+
+Alterações no siga.properties:
+    siga.cabecalho.titulo=Poder Judiciário
+    siga.ex.modelos.cabecalho.titulo=PODER JUDICIÁRIO
+    siga.ex.modelos.cabecalho.subtitulo=JUSTIÇA FEDERAL
+
+<h3>v3.3.3 (10/05/2014)</h3> 
+- SIGA-DOC (CORREÇÃO): Corrige o problema que impede a anexação de documentos (não-PDFs, gerado pelo próprio siga) se o documento não está assinado
+  
+<h3>v3.3.2 (09/05/2014)</h3> 
+- SIGA-DOC (CORREÇÃO): Corrige o problema de não exibir o link de anexar arquivo se o documento não está assinado.
+
+<h3>v3.3.1 (08/05/2014)</h3> 
+- SIGA: Não considera pessoas que estão sem cargos como servidores. Esse método foi alterado para corrigir o modelo 'SGP: Comunicações de Alterações de Frequência' que estava incluindo terceirizados na lista de servidores.
+- SIGA-DOC: Não permite exibir informações completas de documentos temporários
+- SIGA-DOC: Não permite criar anexo em documento que está juntado
+- SIGA-DOC: Não permite autuar documento que esta arquivado ou sobrestado
+- SIGA-DOC: Não permite algumas movimentações quando o documento eletrônico ainda não foi assinado por todos os subscritores.
+- SIGA-DOC: Não permite cancelar disponibilização no DJE.
+- SIGA-DOC: Documentos para o DJE tem que ter o nível de acesso público.
+- SIGA-DOC: Só é possível redefinir nível de acesso de documento publicados no BIE e DJE para servidores que tem permissão de gerenciar publicações no BIE ou DJE.
+- SIGA-DOC: Corrige o método para verificar se um documento foi publicado no BIE.
+
+  
+
+<h3>v3.3.0 (29/04/2014)</h3> ([siga.properties.3.3.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEUkVrM3ktYzdpOGc))
+
+### Alterações de Funcionalidades
+
+- SIGA-WF: Inclusão de médias de grupos no relatório detalhado
+
+### Alterações Técnicas
+
+- Adequação do formato XML ao manual.
+- CORRECAO: Remove nullpointer exception dos logs ao acessar via ajp
+
+Alterações no siga.properties:
+    # -- CARIMBO PROCESSO --
+    siga.ex.textoSuperiorCarimbo = Justiça Federal
+    
+
+
+
+<h3>v3.2.0 (24/04/2014)</h3> ([siga.properties.3.2.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEYzFmdmFIYlJwQVk))
+### Alterações de Funcionalidades
+
+- SIGA-DOC: Envia e-mail para o setor de publicações informando quando um documento foi publicado no boletim interno ou DJE.
+
+### Alterações Técnicas
+
+- CORRECAO: Corrige busca de modelo ativo.
+- CORREÇÃO: Corrige aspas duplas no conteúdo do documento
+- Alteração no siga.properties
+
+    # Configuracao publicacao BIE e DJE
+    siga.ex.dje.lista.destinatario.publicacao=email@email.com.br
+    siga.ex.bie.lista.destinatario.publicacao=email@email.com.br
+    
+
+<h3>v3.1.1 (10/04/2014)</h3> (sem alteração no siga.properties)
+### Alterações de Funcionalidades
+
+- Adaptações menores no formulário de capacitação.
+
+### Alterações Técnicas
+
+- CORREÇÃO: Permite função colar (CTRL+V) no Internet Explorer 11
+- CORREÇÃO: Alteração para corrigir adaptação da rotina de email de transferência para a nova estrutura da classe ExEmailNotificao
+
+<h3>v3.1.0 (08/04/2014)</h3> (sem alteração no siga.properties)
+### Alterações de Funcionalidades
+
+- Inclusão da Tela de Cadastro de Email de Notificação, podendo incluir email ou email de pessoa ou email de lotação para uma pessoa ou uma lotação.
+- Alteração do layout de email de notificação de movimentação do    documento
+
+### Alterações Técnicas
+
+- Alterações no banco de dados referentes à tabela Ex_Email_Notificacao:
+- Inclusão das colunas id_pessoa, pessoa_email, lotacao_email.
+- Retirada da constraint que impede que id_lotacao seja nulo.
+- Criação da respectiva sequence.
+- Alteração dos dados do campo id_lotacao para os id's iniciais de cada lotação.
+
+Alteração no siga.properties:
+    
+
+<h3>v3.0.8 (01/04/2014)</h3> (sem alteração no siga.properties)
+
+- CORREÇÃO: correção do modelo de ofício quando o tipo de autoridade for membro do Tribunal Regional Federal.
+- MELHORIA: alterações para possibilitar uso do navegador Internet Explorer 11 futuramente.
+
+
+<h3>v3.0.7 (27/03/2014)</h3> (sem alteração no siga.properties)
+- FIX: Correção no mapeamento de DpPessoa
+- SIGA-GC: permissão de visualização se o usuário tiver que tomar ciência de um conhecimento.
+- SIGAGC: Alteração na funcionalidade "Limpar" (dados) na pesquisa de conhecimentos.
+
+<h3>v3.0.6 (25/03/2014)</h3> (sem alteração no siga.properties)
+- FIX: Correção na finalização de documentos físicos do siga-doc
+
+<h3>v3.0.5 (20/03/2014)</h3> (sem alteração no siga.properties)
+
+- SIGA-DOC: Na movimentação de juntada ou vínculo, exibir a descrição do documento, além de seu número.
+- SIGA-DOC: "Gestor" tenha permissão para editar, ou seja, apareça para ele o comando "EDITAR" (independentemente de se tratar de TMP ou documento finalizado).
+- SIGA-DOC: Movimentação de "SOBRESTAR"  liberada para os documentos PENDENTES DE ASSINATURA.
+- SIGA-DOC: Visualizar no quadro inicial o número de documentos no arquivo corrente.
+ 
+
+<h3>v3.0.4 (18/03/2014)</h3> (sem alteração no siga.properties)
+  
+- SIGA-DOC: Exibe Arquivo Corrente no quadro inicial.
+- SIGA-DOC: Exibe a descrição do documento alvo nas movimentações de juntada e vinculação.
+- SIGA-DOC: Não permite cancelar a última via de um documento pois estava gerando erros nas marcas do mobil geral.
+- SIGA-DOC: Permite Sobrestar um documento antes de assinar.
+- SIGA-DOC: Proteção contra NullPointerException no ExMobil.compare
+- SIGA-DOC: Diminuindo delay do salvamento automático para 2 minutos
+ 
+- SIGA-WF: Acerta exibicao de relatorios do workflow
+- SIGA-WF: Inclusao do metodo de download utilizado no deploy do fluxo
+- SIGA-WF: Acerta dependencia para relatorios
+ 
+- SIGA-PP: 2014.0.2
+ 
+- SIGA-RI: Alterado de url para uri a referência armazenada.
+ 
+- SIGA-GC: Acertado o pessoaLotaSelecao pois a url absoluta passada para o método proxy era localhost. Acertado tambÃ:
+ 
+- SIGA-SR: Gerar relatorio de solicitacoes por localidade para varios atendentes
+- SIGA-SR: Corrigindo detalhes oriundos do ultimo commit do Sigasr
+- SIGA-SR: Inclusao classe Corporativo
+- SIGA-SR: Pequenas mudancas no codigo referentes aos ultimos commits
+- SIGA-SR: Pequeno acerto no TestUtil
+- SIGA-SR: Configuracao de permissao sobre lista de prioridade; outras pequenas alteracoes
+- SIGA-SR: Acertos nos relatorios - Classes para importar dados do corporativo e importar para xml - Ajustes na rotina
+- SIGA-SR: Deixar pendente passa a possibilitar agendamento
+- SIGA-SR: Exclusao do tempo de pendencia das solicitacoes - Criacao da marca Agendado - Rotina para exibir pesquisa
+- SIGA-SR: Relatorio solicitacoes agendadas
+ 
+<h3>v3.0.3 (07/03/2014)</h3> (sem alteração no siga.properties)
+
+- SIGA-DOC: Corrige parametro modulo das caixas de selecoes
+- SIGA-DOC: Inclui verificacao de classificacao documental ativa
+	 
+<h3>v3.0.2 (07/03/2014)</h3> (sem alteração no siga.properties)
+
+- SIGA-GC: retirado o anexar arquivo de dentro do editar temporariamente, pois gera um erro quando o conhecimento aind
+	
+<h3>v3.0.1 (07/03/2014)</h3> (sem alteração no siga.properties)
+
+- SIGA-DOC: Corrige modulo para caixa de selecao de documentos na tela de juntada
+	
+<h3>v3.0.0 (06/03/2014)</h3> (sem alteração no siga.properties)
+- Versão maven
+
+<h3>v2.11.11 (18/02/2014)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Corrige erro "Erro ao copiar as propriedades do modelo anterior"
+- SIGA-DOC: Alteração para corrigir Desobrestamento
+- SIGA-CP-SINC: Preparativos para importacoes de tipos de lotacao
+- SIGA-DOC: Verifica se um documento já foi publicado em algum boletim interno para evitar que o mesmo documento entre em dois boletins.
+- SIGA-DOC: Muda o link Ver/Assinar para somente Ver quando o despacho curto já está assinado.
+
+<h3>v2.11.10 (11/02/2014)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Não permite criar anexo se o volume está sobrestado.
+- SIGA-DOC: Não permite encerrar volume se o volume está arquivado.
+- SIGA-DOC: Não permite criar anexo em volume que está arquivado.
+- SIGA-DOC: Melhora mensagem quando o sistema depois de uma assinatura não consegue fazer a juntada automática.
+
+<h3>v2.11.9 (04/02/2014)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Não permite juntar um documento a um volume sobrestado.
+- SIGA-DOC: Não permite Abrir novo volume quando o último volume está sobrestado.
+- SIGA-DOC: Não permite encerrar volume quando este está Sobrestado.
+- SIGA-DOC: Corrige mensagem de redefinição de nível de acesso de documento.
+- SIGA-DOC: Solicita motivo quando o documento pai do cancelamento de juntada for eletrônico.
+- SIGA-DOC: Não permite juntar um documento físico a um documento eletrônico.
+- SIGA-DOC: Não pode abrir novo volume se o processo não está assinado.
+- SIGA-DOC: Não permite encerrar volume quando o processo não está assinado.
+- SIGA-DOC: Inclusão de trigger de movimentações.
+- SIGA-DOC: Não exibe o link de cancelar movimentação do tipo despacho quando esta movimentação for a última.
+
+<h3>v2.11.8 (07/01/2014)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Correções no formulário de Serviço Extraordinário.
+
+<h3>v2.11.7 (19/12/2013)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Corrige erro na publicação do BIE.
+
+<h3>v2.11.6 (16/12/2013)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Corrige método que remove do dossiê folhas de desentramento que não fazem parte do processo.
+
+<h3>v2.11.5 (05/12/2013)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Cria tela para cadastro de Feriados
+- SIGA-DOC: Corrige método que estava deixando apensar volumes que não estavam na mesma lotação.
+- SIGA-DOC: Impede desapensação de volume de processo eletrônico quando o volume está apensado ao próximo.
+
+<h3>v2.11.4 (28/11/2013)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Remove tabelas dos documentos RTF que são enviados para o DJE
+- SIGA-DOC: Corrige erro na funcionalidade de inclusão automática de Cosignatário
+
+<h3>v2.11.3 (26/11/2013)</h3> (sem alteração no siga.properties)
+- SIGA-DOC: Criação automatica de cosignatário quando o modelo possui um atributo cosignatário
+- SIGA-DOC: Corrige folha de desentramento que estava aparecendo em processo errado
+- SIGASR: Permite anexação de arquivo para solicitações pendentes
+
+
+<h3>v2.11.2 (21/11/2013)</h3> (sem alteração no siga.properties)
+- Tela de cadastro de feriados
+
+<h3>v2.11.1 (13/11/2013)</h3> (sem alteração no siga.properties)
+- Tamanho do botão "Visualizar Publicação" do DJE aumentado
+
+<h3>v2.11.0 (12/11/2013)</h3>([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.11.0))
+
+- Rotina que impede que vários cliques sejam realizadas por impaciência do usuário em esperar a resposta do sistema. Isso é necessário para não sobrecarregar os servidores.
+- Melhorias de desempenho na visualização de movimentações e do dossiê.
+
+- Inclusao de propeties do sigawf (limites da média no relatório)
+    ###################
+    ###   siga.wf   ###
+    ###################
+    
+    siga.wf.rel.estatisticas.gerais.media.truncada.min	=	5
+    siga.wf.rel.estatisticas.gerais.media.truncada.max	=	25
+    
+    #Propriedades referentes à aplicação sigapp
+    sigapp.desenv.play.db.user=#usuário
+    sigapp.desenv.play.db.pass=#senha
+    
+
+
+<h3>v2.10.20 (24/10/2013)</h3>(Sem alterações no siga.properties)
+- Alterado o modo de retorno dos arquivos PDFs
+
+<h3>v2.10.19 (24/10/2013)</h3>(Sem alterações no siga.properties)
+- Correção nos links de arquivos para DJE
+- Alterado o método de leitura do blob, visando reduzir o uso de heap.
+
+<h3>v2.10.18 (18/10/2013)</h3>(Sem alterações no siga.properties)
+- Corrige horário de verão para DJE
+
+<h3>v2.10.17 (17/10/2013)</h3>(Sem alterações no siga.properties)
+- Alteração para consultar Orgãos Externos ordenados por nome
+
+<h3>v2.10.16 (16/10/2013)</h3>(Sem alterações no siga.properties)
+- Inclui tratamento de PDFs com rotação de 180 graus
+
+
+<h3>v2.10.15 (15/10/2013)</h3>(Sem alterações no siga.properties)
+- Corrige url do visualizar impressão do despacho curto
+
+
+<h3>v2.10.13 (08/10/2013)</h3>(Sem alterações no siga.properties)
+- Interface de cadastro de órgãos externos
+- Inclusão de cache de pdfs
+
+<h3>v2.10.12 (04/10/2013)</h3>(Sem alterações no siga.properties)
+- Salvamento automático do documento durante a edição.
+
+<h3>v2.10.11 (01/10/2013)</h3>(Sem alterações no siga.properties)
+- Melhorias de performance
+- Ajustes para exibir cedidos lotados na lotação no self-service
+
+<h3>v2.10.10 (24/09/2013)</h3>(Sem alterações no siga.properties)
+- Inclui script bytecode instrumentation do hibernate (a versão de produção está ainda funcionando sem bytecode instrumentation)
+- pequenas correções
+
+<h3>v2.10.9 (17/09/2013)</h3>(Sem alterações no siga.properties)
+- Melhoria de performance na tela de listagem de documentos.
+- Alteração do texto na página de self-service nos serviços FS-*
+
+<h3>v2.10.8 (12/09/2013)</h3>(Sem alterações no siga.properties)
+- Opção de alteração da lotação de publicação na tela de agendamento/solicitação de publicação.
+
+- Opção de alteração da descrição do documento para publicação (respeitando a limitação de 256 caracteres) na tela de agendamento/solicitação de publicação.
+
+- Liberação de descrição acima de 256 caracteres no ato da criação do documento.
+
+- Correção de marcações duplicadas de publicação (BI, DJE) quando o usuário copia um documento publicado e cola na tela de criação de outro documento.
+
+- Identificação de problemas no arquivo RTF ou de tamanho do arquivo RTF acima do suportado, avisando o usuário e bloqueando o agendamento de publicação.
+
+
+<h3>v2.10.7 (10/09/2013)</h3>(Sem alterações no siga.properties)
+- Altera query de pesquisa de documentos para utilizar parâmetros.
+- Correção no despacho único na transferência em lote
+- Correção da exclusão de substituição
+
+<h3>v2.10.6 (03/09/2013)</h3>(Sem alterações no siga.properties)
+- Verifica na movimentação de transferência se a lotação de destino possui permissão de receber documento.
+- Corrige verificação se uma pessoa pode cadastrar qualquer substituição.
+- Não exibe a marca "Sem Efeito" na folha de desentranhamento.
+- Permite o cadastrante de uma Anotação excluir essa anotação de qualquer lotação que ele estiver.
+
+<h3>v2.10.5 (30/08/2013)</h3>(Sem alterações no siga.properties)
+- Corrige assinatua CAPICOM que não estava retornando para a tela do documento depois da assinatura.
+
+<h3>v2.10.4 (29/08/2013)</h3>(Sem alterações no siga.properties)
+- Uma movimentação só é considerada rascunho se o documento for eletrônico.
+
+<h3>v2.10.3 (27/08/2013)</h3>(Sem alterações no siga.properties)
+- Permite excluir anexos não assinados.
+- Aplica a mesma regra de visualização de documentos "Cancelados" para os documentos "Sem Efeito".
+
+<h3>v2.10.2 (13/08/2013)</h3>(Sem alterações no siga.properties)
+ - Corrige bug em permissões atribuídas a perfis
+
+<h3>v2.10.1 (08/08/2013)</h3>(Sem alterações no siga.properties)
+ - Corrige envio de e-mails para utilizar sempre o mais atual
+
+<h3>v2.10.0 (06/08/2013)</h3>(Sem alterações no siga.properties)
+ - Inclui assinatura em lote utilizando a capicom
+
+<h3>v2.9.2 (05/07/2013)</h3>([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.9.2))
+
+- Correção na funcionalidade de colocar em vermelho o nome do subscritor que ainda não assinou o documento.
+
+<h3>v2.9.1 (02/07/2013)</h3> 
+
+- Corrige problema no cancelar Transferência Externa quando o documento está apensado.
+- Corrige problema que estava deixando autuar e criar anexo quando um documento está transferido para órgão externo.
+- Corrige erro que recebia documento transferido para órgão externo quando o usuário fazia uma anotação.
+- Inclui tela para solicitar motivo ao tornar um documento sem efeito
+- Corrige erro quando se cria documento interno importado sem informar o modelo.
+- Corrige título da página de atendimento de pedidos de publicação no DJE.
+- Corrige problema de documentos interno importado sem modelo.
+- Não permitir Assinar/Conf. cópia em anexos enquanto o mobil está em
+transito.
+- Só permite juntada de documento eletrônico quando o documento está
+assinado por todos os subscritores.
+- Ao tornar um documento sem efeito, encerra tarefas do siga-wf associadas
+
+
+
+<h3>v2.9.0 (18/06/2013)</h3> 
+
+Alterações no siga.properties:
+    siga.sgp.cst.[ambiente].url =       /SigaRHDadosCadastrais
+
+- Inclui menu do módulo de consulta do RH
+- Inclui gestor do grupo de distribuição
+
+<h3>v2.8.1 (14/06/2013)</h3> 
+
+- Correção do link nos e-mails de notificação
+
+<h3>v2.8.0 (13/06/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.8.0))
+
+Alteração no siga.properties (classificação documental)
+    # #################################### 
+    # ##    Classificação Documental    ## 
+    # #################################### 
+    
+    #mascara classificacao documental
+    siga.ex.classificacao.mascara.entrada		=	([0-9]{0,2})\\.?([0-9]{0,2})?\\.?([0-9]{0,2})?\\.?([0-9]{0,2})?([A-Z])?
+    siga.ex.classificacao.mascara.saida			= 	%1$02d.%2$02d.%3$02d.%4$02d
+    siga.ex.classificacao.mascara.javascript 	= 	99.99.99.99
+    
+    #/------Nome dos níveis da máscara-----------------	/
+    #/	Nome significativo para cada nível da máscara. 	/
+    #/	O primeiro (nivel zero) deve sempre ser NULL. 	/
+    #/	Impacta na interface do usuário					/
+    #/------------------------------------------------	/
+    siga.ex.classificacao.mascara.nomeNivel.0	= 	NULL
+    siga.ex.classificacao.mascara.nomeNivel.1	= 	Assunto
+    siga.ex.classificacao.mascara.nomeNivel.2	= 	Classe
+    siga.ex.classificacao.mascara.nomeNivel.3	= 	Subclasse
+    siga.ex.classificacao.mascara.nomeNivel.4	= 	Atividade
+    
+    #---mascara antiga
+    #siga.ex.classificacao.mascara.entrada		=	([0-9]{0,2})\\.?([0-9]{3})?\\.?([0-9]{2})?
+    #siga.ex.classificacao.mascara.saida		= 	%1$02d.%2$03d.%3$02d
+    #siga.ex.classificacao.mascara.javascript 	= 	99.999.99
+
+- Na exibição em html, coloca em vermelho o nome do subscritor que ainda não assinou o documento. Para esta funcionalidade ser executada o texto com o nome do subscritor precisa estar entre os comentários
+{{{<!-- INICIO SUBSCRITOR ${doc.subscritor.id} --> e <!-- FIM SUBSCRITOR ${doc.subscritor.id} -->.}}}
+
+- Permite excluir substituição através do menu
+- Juntada só pode ser desfeita quando a movimentação for a última documento de referência.
+
+<h3>v2.7.0 (06/06/2013)</h3> 
+
+- Correção na tela de Erro.
+- Não considera na contagem de páginas de um volume para encerramento automático os anexos da parte geral do processo.
+
+<h3>v2.6.9 (28/05/2013)</h3> 
+
+- Não permite cancelar juntada de documento quando o documento principal for um processo que possui numeração automática. Neste caso será necessário Desentranhar o documento.
+- Corrige a certidão de encerramento de volume.
+
+<h3>v2.6.8 (24/05/2013)</h3> 
+
+- Apenas correções
+
+<h3>v2.6.7 (23/05/2013)</h3> 
+
+- Apenas correções
+
+<h3>v2.6.6 (20/05/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.6.6))
+
+- Encerra volume de processos eletrônico automaticamente quando o volume atinge 200 páginas
+
+Alteração no siga.properties:
+    #Data de início de obrigação de assinatura de anexos e despachos em documentos eletrônicos.
+    siga.ex.dataInicioObrigacaoDeAssinarAnexoEDespacho = 01/01/2013
+
+<h3>v2.6.5 (15/04/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.6.5))
+
+- Melhorias na Tela de Cadastrar Possíveis Substitutos
+- Adaptação para utilizar os módulos Play com o Apache (instruções [aqui](https://code.google.com/p/projeto-siga/wiki/ExecutarProjetosPlay))
+- Eliminação do método aAjaxProxy da Play Action e do xwork, visto não ser mais necessário
+- Alterações para não ser mais necessário montar URL's completas
+- Eliminação do comando setInstanceFollowRedirects, do ConexaoHttp
+- Transferência do código da classe SigaSrPlugin para a classe SigaPlugin, no siga-play-module, copiando agora para Play.configuration as propriedades do siga.properties necessárias ao Play
+- Criação da classe SigaApplication para conter trechos reutilizáveis por outras aplicações além do sigasr
+- Inclusão do currentTimeMillis nos gadgets do sigasr e do sigagc
+- Alterações necessárias no CpConfiguracao e Abstract para criação do método getConfigAtual
+
+Alterações específicas do sigasr:
+- Inclusão de chamadas a assertAcesso() nas actions de administração do sigasr
+- Ao editar designação ou associação, passa a buscar antes o objeto atual, pra impedir alteração do histórico
+- Correção do método criarFilha(), na Application
+- Página de associação de tpAtributo passa a listar também inativas. Botão Reativar na pág de edição.
+- eliminação dos caches de atendente, pré-atendente e pós, devido a já estar funcionando a limpeza apenas condicional do cache de configuração.
+- Integração do SIGAGC com o SIGASR e correção do selecao.tag para
+funcionar com o apache no ambiente de desenvolvimento
+
+Alteração no siga.properties:
+    # *Substituir* as propriedades incluídas na versão 2.6.4 pelo trecho a seguir:
+    
+    ###############
+    ### Play Framework ###
+    ###############
+    
+    sigasr.desenv.play.db.user=#usuario
+    sigasr.desenv.play.db.pass=#senha
+    
+    sigagc.desenv.play.db.user=#usuario
+    sigagc.desenv.play.db.pass=#senha
+    
+    desenv.play.db.url=#url
+    desenv.play.db.driver=#caminho da classe. Ex.: oracle.jdbc.OracleDriver
+    desenv.play.jpa.dialect=#caminho da classe. Ex.: org.hibernate.dialect.Oracle9Dialect
+    desenv.play.jpa.debugSQL=#true ou false
+    
+    desenv.play.mail.smtp.host=#host
+    desenv.play.mail.smtp.user=#usuario
+    desenv.play.mail.smtp.pass=#senha
+    desenv.play.mail.debug=#true ou false
+    desenv.play.mail.smtp.port=#porta
+    desenv.servidor.principal=#servidor. Ex: localhost
+
+
+<h3>v2.6.4 (05/04/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.6.4))
+- Funcionalidade de Autuar Expedientes
+- Melhorias na tela de Gerenciar Substitutos
+- Ajustes na classe ModeloPropriedade, com inclusão de método para trazer todas as propriedades cuja chave contenha certo texto
+- Inclusão do schema na definição das tabelas por anotação
+- Alterações necessárias para inclusão das propriedades url e url.interna, que visa corrigir erros referentes a chamadas a URL's
+- Alterações necessárias para extrair do arquivo application.conf configurações que devem estar fora da aplicação (configurações de banco, e-mail e URL's)
+- Fim da variável ${serverAndPort} para chamar os links do próprio Siga. SigaSR agora faz esse trabalho pelo método replaceBarraSigas
+- Exibição da hierarquia de itens e serviços passa a ser pela coluna Título
+- Retirada do label "aa" inserido para teste na página de listagem de designações
+- Alterações do siga.properties
+  {{{
+
+
+  siga.sr.desenv.play.db.url= #endereço do banco
+  siga.sr.desenv.play.db.driver= #driver
+  siga.sr.desenv.play.db.user= #usuário
+  siga.sr.desenv.play.db.pass= #senha
+  siga.sr.desenv.play.jpa.debugSQL= #true ou false
+  siga.sr.desenv.play.mail.smtp.host= #servidor de e-mail
+  siga.sr.desenv.play.mail.smtp.user= #usuário
+  siga.sr.desenv.play.mail.smtp.pass= #senha
+  siga.sr.desenv.play.mail.debug= #true ou false
+  siga.sr.desenv.play.mail.smtp.port= #porta
+  
+  siga.base.desenv.url= #endereço do Siga para o usuário. Ex.: http://siga/siga
+  siga.base.desenv.url.interna= #endereço do Siga para o sistema. Ex.: http://servidor:8080/siga
+  
+  siga.ex.desenv.url=#endereço do Siga-Doc para o usuário.
+  siga.ex.desenv.url.interna=#endereço do Siga-Doc para o sistema.
+  
+  siga.sr.desenv.url=#endereço do Siga-Serviços para o usuário.
+  siga.sr.desenv.url.interna=#endereço do Siga-Serviços para o sistema.
+  }}}
+
+
+
+<h3>v2.6.3 (20/03/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.6.3))
+- Inclusão do módulo Siga Serviços, que envolve os projetos sigasr e siga-play-module, oriundos do branch sigasr.
+- Alterações necessárias nos projetos já existentes para adequação ao novo módulo. As *principais* dessas mudanças são as seguintes:
+- Inclusão da chamada na página inicial, no menu e no campo de busca do cabeçalho, que agora faz request para um Selecao genérico (em vez de chamar diretamente o Siga-Doc). Esse, por sua vez, repassa o texto digitado no campo de busca para o Siga-Doc ou para o Siga Serviços.
+- Diversos ajustes nas anotações das classes do Corporativo, usadas pelo Siga Serviços em vez dos arquivos XML.
+- Modificação no CpConfiguracao.hbm.xml para, assim como nas anotações, referenciar as novas colunas HIS_DT_INI e HIS_DT_FIM (seguindo o padrão HistoricoSuporte), em vez das agora inutilizadas DT_INI_VIG_CONFIGURACAO e DT_FIM_VIG_CONFIGURACAO.
+- Criação da PlayAction, acessada pelo Siga Serviços para obter o usuário logado e as informações do cabeçalho.
+- Adição da classe ConexaoHTTP, que facilita chamadas nesse protocolo e está sendo usada para comunicação entre o Siga e o Siga Serviços.
+- Renomeação do diretório src, do siga-cp, para app, de modo a poder esse projeto ser definido como módulo do Siga Serviços, o que possibilita o enhancement das classes do Corporativo pelo Play! Framework, impedindo conflitos. Apenas algumas classes continuaram no diretório src.
+- Alterações do siga.properties
+  Caso se esteja executando o Siga Serviços, deve ser incluída a referência, como no exemplo abaixo:
+  {{{
+  siga.sr.desenv.url=http://localhost:9000/sigasr
+  siga.sr.prod.url=http://servidor:8080/sigasr
+  }}}
+- Inclusão de link para Download da assinatura e do documento original na tela de autenticação de documento por usuário externo.
+<h3>v2.6.2 (05/03/2013)</h3>  (Sem alterações no siga.properties )
+- altera o nível de log de info para debug
+
+<h3>v2.6.1 (28/02/2013)</h3>  (Sem alterações no siga.properties )
+- Correção de bug: Stream Closed
+
+<h3>v2.6 (27/02/2013)</h3> ([siga.properties.template](https://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.6)) <font color="red">alteração</font>
+
+- Tornar documento sem efeito.
+- Criação de novos relatórios.
+- Inclusão de link para abrir PDF no SIGA-DOC
+- Código de barras for afastado para a direita para não cobrir a numeração de página.
+- Incluída página de resumo do procedimentos ativos no SIGA-WF
+- Pequenas correções
+
+- Novo formato para grupos de segurança automáticos no siga.properties
+
+- Seguintes alterações no siga.properties:
+
+Devem ser removidos
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].prefixo.grupo.seg.auto.secretaria		=	
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].sufixo.grupo.seg.auto.secretaria		=	_sec_gs
+    
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].prefixo.grupo.seg.auto.gabinete		=	
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].sufixo.grupo.seg.auto.gabinete		=	_gab_gs
+    
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].prefixo.grupo.seg.auto.juiz		=	
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].sufixo.grupo.seg.auto.juiz		=	_juiz_gs
+    
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].prefixo.grupo.seg.auto.pub		=	
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].sufixo.grupo.seg.auto.pub		=	_pub_gs
+Devem ser inseridos
+    #----- Define servicos sincronizaveis --------------------------/ 
+    # Formato: svc:NOME-SVC,condensado:[true/false],pfx:[_prefixo],sfx:[_sufixo]
+    # svc - sigla do CP_SERVICO sincronizavel que vai para o AD
+    # condensado - true/false. [Determina se deve ser criado um único grupo ou um para cada lotação].
+    # pfx - prefixo a ser utilizado pelo grupo 
+    # sfx - sufixo a ser utilizado pelo grupo
+    #---------------------------------------------------------------/
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.0		= 	svc:FS-RAIZ,condensado:false,pfx:,sfx:_gs
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.1		= 	svc:FS-SEC,condensado:false,pfx:,sfx:_sec_gs
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.2		= 	svc:FS-GAB,condensado:false,pfx:,sfx:_gab_gs
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.3		= 	svc:FS-JUIZ,condensado:false,pfx:,sfx:_juiz_gs
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.4		= 	svc:FS-PUB,condensado:false,pfx:,sfx:_pub_gs
+    siga.cp.sinc.ldap.[LOCALIDADE].[AMBIENTE].servicosSincronizaveis.5		= 	svc:GOGLOBAL,condensado:true,pfx:,sfx:_svc_gs
+
+<h3>v2.5.2 (31/01/2013)</h3> (siga.properties sem alterações)
+- Correção no processamento dos PDFs
+- Pequenas correções
+
+<h3>v2.5.1 (17/01/2013)</h3> (siga.properties sem alterações)
+- Corrige erro de cancelar pedido de publicação no DJE
+- Melhora o redimensionamento de pdfs estampados
+- Altera as Siglas JFRJ e JFES para SJRJ e SJES quando enviar para o DJE.
+- Correção no relatório para buscar a lotação correta no caso de existir
+lotações com a mesma sigla em órgãos diferentes. 
+
+
+
+<h3>v2.5 (21/12/2012)</h3> (siga.properties terá alterações)
+
+- Assinatura com política
+- Documentos com mais de 2 letras na sigla do documento (a partir de
+2013)
+- Configuração de manter a numeração através dos anos
+
+- Alterações do siga.properties
+    #-------------------------------------------------------------/
+    # Configuracoes Assinatura Digital
+    #-------------------------------------------------------------/
+      
+    # Indica a classe responsável por processar as assinaturas digitais
+    siga.cd.assinatura.digital = br.gov.jfrj.siga.cd.ext.CdAssinaturaDigitalExt
+      
+    siga.cd.ext.politica.crl
+    siga.cd.ext.politica.ocsp
+    siga.cd.ext.politica.signer
+    siga.cd.ext.politica.crl=/home/jboss/sigadoc_resource/policy/repository/crl
+    siga.cd.ext.politica.ocsp=/home/jboss/sigadoc_resource/policy/repository/ocsp
+    siga.cd.ext.politica.signer=/home/jboss/sigadoc_resource/policy/repository/signer
+    siga.cd.ext.politica.folder=/home/jboss/sigadoc_resource/policy/icp-brasil
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.1.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v1/cades/PA_AD_RB.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v1/cades/PA_AD_RT.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.3.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v1/cades/PA_AD_RV.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.4.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v1/cades/PA_AD_RC.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.5.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v1/cades/PA_AD_RA.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.1.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v2_1/cades/PA_AD_RB_v2_1.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.2.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v2_1/cades/PA_AD_RT_v2_1.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.3.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v2_1/cades/PA_AD_RV_v2_1.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.4.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v2_1/cades/PA_AD_RC_v2_1.der
+    siga.cd.ext.politica.oid.2.16.76.1.7.1.5.2.1=/home/jboss/sigadoc_resource/policy/icp-brasil/v2_1/cades/PA_AD_RA_v2_1.der
+    siga.cd.ext.act.cert=policy-signature/tsp/Autoridade Certificadora do Tempo de Teste.crt
+    siga.cd.ext.act.url=http://localhost:8081/actcs/request
+    siga.cd.ext.proxy.endereco=
+    siga.cd.ext.proxy.porta=
+    siga.cd.ext.proxy.user=
+    siga.cd.ext.proxy.senha=
+    siga.cd.ext.ORGANIZATION_NAME=Tribunal Regional Federal da 2a Regiao
+    siga.cd.ext.ORGANIZATION_LICENSE=
+    siga.cd.ext.cadeia.confianca=/home/jboss/sigadoc_resource/trusted
+    siga.cd.ext.cache.LCR=/home/jboss/sigadoc_resource/cache-crl
+    
+    #-----------------------------------------/
+    # Configuração de nova sigla de documentos/
+    #-----------------------------------------/
+    
+    siga.ex.anoInicioAcronimoNoCodigoDoDocumento = 2013
+
+
+- Alterações na macro de extensão de assinatura
+
+    [#assign ext_assinatura_com_politica = false /] 
+    [#assign ext_assinatura_config_remoto = true /]
+    [#macro extensaoAssinador]    
+    
+           [#if lote == 'true']
+              [#assign emLote = "em Lote" /]  
+           [#else]
+              [#assign emLote = "(Java)" /]
+           [/#if]
+    
+           [#if botao == 'ambos']
+              <input type="button" name="cmdConfCopia" id="cmdConfCopia" onClick="javascript: incluiApplet(true,false)" value="Conferir Cópia ${emLote!""}" class="gt-btn-large gt-btn-left">
+              <input type="button" name="cmdAssinar" id="cmdAssinar" onClick="javascript: incluiApplet(false,false)" value="Assinar ${emLote!""}" class="gt-btn-large gt-btn-left">       
+           [#else]
+              <input type="button" name="cmdAssinar" id="cmdAssinar" onClick="javascript: incluiApplet(false)" value="Assinar ${emLote!""}" class="gt-btn-large gt-btn-left">
+           [/#if]
+           [#if !ext_assinatura_config_remoto]
+            <input type="button" name="cmdConfigurar" id="cmdConfigurar" onClick="javascript: incluiApplet(false,true)" value="Configurar Assinador" class="gt-btn-large gt-btn-left">
+           [/#if]
+    
+    
+    
+            <div id="applet"></div>
+            
+            <script type="text/javascript">                
+    
+    
+    		function checkAppletStarted(configurar) {
+                      
+                      var started = false;
+                      if (document.applets['oApplet']) {
+    			try {
+    				started = document.applets['oApplet'].isStarted();
+    			} catch (err) {}
+                      }
+    		
+                      if (!started){
+    			window.setTimeout("checkAppletStarted()", 1000);
+                      }else{
+                        if (configurar) {
+    			document.applets['oApplet'].showConfiguration();
+                        } else {
+                        	document.applets['oApplet'].markAllDocuments();
+                        	document.applets['oApplet'].signAndSendMarkedDocuments();
+                        }
+                      }
+    
+    		} 
+    
+    		function incluiApplet(copia,configurar){
+    
+                      
+                      var urlbase= "${request_scheme}://${request_serverName}:${request_localPort}" ;
+                      var codebase= urlbase + "/siga-ext-assinatura/applet";
+                      var code= "br/com/esec/signapplet/DefaultSignApplet.class";  
+                      var nextURL= "${nextURL}";
+                      var urlPath= "${urlPath}";
+                      var arquivos = "";
+                      var action= "${jspServer}";
+                      
+                      var urlHash;
+                      if (${ext_assinatura_com_politica?string('true','false')})
+                        urlHash = "/semmarcas/hash/";
+                      else
+                        urlHash = "/semmarcas/hashSHA1/";
+                      
+                      if (copia)
+                          action= "${jspServer}" + "?copia=" + copia; 
+                      
+       
+                      
+                      if (${lote!""} == true) {
+                      
+                          if($("input[name^='chk']:checked").length == 0){
+                               alert('Nenhum arquivo selecionado');
+                          }else{    
+                                                
+                               jQuery("input[name^='chk']:checked").each(function(index) {
+                                    arquivos = arquivos + '<param name="Arquivo.'+index+'" value="'+
+                                               $('input[name="pdf'+this.name+'"]').val()+'"><param name="url.'+
+                                               index+'" value="'+ urlbase + urlPath + urlHash +
+                                               $('input[name="url'+this.name+'"]').val()+'"/>'});
+    		      }
+                       }else{                  
+                          arquivos = '<param name="Arquivo.0" value="'+
+                                           $('input[name^="pdfchk"]').val()+'"><param name="url.0" value="'+  urlbase + 
+                                      urlPath + urlHash + $('input[name^="urlchk"]').val()+'"/>';
+                       }  
+                      
+                      var parametrosPolitica;
+                      if (${ext_assinatura_com_politica?string('true','false')}) {
+                           parametrosPolitica = 
+                             ' <param name="addCertificatePath" value="true"/>'
+                             + ' <param name="policyAlias" value="ad-rb" />'
+                             + ' <param name="policyAliasField" value="POLICY" />'
+                             + ' <param name="certificateField" value="CERTIFICATE" />'
+                             + ' <param name="policyListURL" value="${request_scheme}://${request_serverName}:${request_localPort}/siga-ext-assinatura/selecionarPolitica" />'
+                             + ' <param name="hashAlgorithmField" value="HASH_ALGORITHM" />'
+                             + ' <param name="envelopeType" value="cades" />'
+                      } else {
+                           parametrosPolitica = 
+                               ' <param name="digestAlgorithm" value="SHA1"/>'
+                             + ' <param name="signingAlgorithm" value="SHA1withRSA"/>';
+                      }
+    
+                      var parametrosConfig;
+                      if (${ext_assinatura_config_remoto?string('true','false')}) {
+                           parametrosConfig = 
+                               ' <param name="config.type" value="remote"/>'
+                             + ' <param name="config.field" value="sdk-web-config.properties"/>'
+                             + ' <param name="config.download" value="'+codebase+'/sdk-web-config.properties"/>';
+                      } else {
+                           parametrosConfig = 
+                               ' <param name="config.type" value="local"/>';
+                      }
+                       var strApplet='<applet id="oApplet" codebase="'+codebase+'" code="'+code+'" archive="sdk-web.jar" width="1" height="1">'  
+                               + ' <param name="cache_archive" value="sdk-web.jar"/>'
+                               + ' <param name="cache_version" value="1.11.0.1"/>' 
+                               + ' <param name="sdk-base-version" value="1.11.0.1"/>'
+                               + ' <param name="userid" value="sdk-web"/>'
+                               + ' <param name="mode" value="1"/>'
+                               + ' <param name="autoCommit" value="true" />'
+                               + ' <param name="signFunction" value="true" />'
+                               + ' <param name="encryptFunction" value="false" />'
+                           
+                               + ' <param name="checkLibs" value="true"/>' 
+                               + ' <param name="encodedFileCount" value="QTYDATA"/>'
+                               + ' <param name="encodedFileId" value="IDDATA"/>'
+                               + ' <param name="encodedFileParam" value="ENCDATA"/>'
+                               + ' <param name="jspServer" value="'+action+'"/>'
+                               + ' <param name="nextURL" value="${nextURL}"/>'
+                  
+                               + ' <param name="allowAddFiles" value="false"/>'
+                               + ' <param name="allowViewFiles" value="true"/>'
+                               + ' <param name="viewGui" value="false"/>'
+                  
+                               + ' <param name="detachedSignature" value="true"/>'
+    
+                               + ' <param name="useHashOnly" value="true"/>'
+                           
+                               + parametrosConfig
+                               + parametrosPolitica
+    
+                               + ' <param name="colCount" value="1"/>'
+                               + ' <param name="colName.0" value="Arquivo" />'
+                               + ' <param name="colAlias.0" value="#arquivo" />'+arquivos+'</applet>';
+                     
+                     
+                         try {
+    			jQuery('#applet').html(strApplet);
+    		     } catch (err) {}    
+    
+                         checkAppletStarted(configurar);
+                 }
+            </script>
+    [/#macro]
+
+<h3>v2.4.1.1 (12/12/2012)</h3> (siga.properties inalterado)
+- ajustes em modelos .jsp
+
+<h3>v2.4.1 (27/11/2012)</h3> (siga.properties inalterado)
+- correção de bug no método getPadraoReferenciaInvertido()
+
+<h3>v2.4 (22/11/2012)</h3>  (siga.properties inalterado)
+- Inserção de nova macro no modelo geral (freemarker) {{{[complementoHEAD](#macro)[<h3>v2.3.2 (14/11/2012)</h3> (siga.properties inalterado)
+- Correção de nullpointer
+- Ajuste no hibernate
+
+<h3>v2.3.1 (13/11/2012)</h3> (siga.properties inalterado)
+- Inclusão de permissões no sigawf
+- Alteração de modelos
+
+<h3>v2.3 (12/11/2012)</h3> (siga.properties inalterado)
+- Visualização da última anotação na página de lista de documentos
+- Alteração no projeto siga-ext.jar
+
+<h3>v2.2 (08/11/2012)</h3>([http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.2.0&can=2&q= siga.properties.template](/#macro]}}}))<font color="red">alteração</font>
+- Alteração de property. A property "jfrj.ambiente" deve ser renomeada para "ambiente"
+    #--- Define o ambiente em que o sistema está sendo executado
+    #--- Os valores possíveis são: desenv, homolo, treina e prod para os 
+    #--- ambientes de desenvolvimento, homologação, treinamento e produção, respectivamente
+    ambiente=desenv
+- Inclusão do da cadeia do certificado AC_SERASA_JUS_V1 (Contribuição do TJBA)
+- Ajuste no design dos botões "Assinar"
+
+<h3>v2.1.6.3 (05/11/2012)</h3> (siga.properties inalterado)
+- Correção de modelo de atesto
+
+<h3>v2.1.6.2 (31/10/2012)</h3> (siga.properties inalterado)
+- Correção de menus
+
+<h3>v2.1.6.1 (31/10/2012)</h3> (siga.properties inalterado)
+- Correção de charset no ExBL
+
+<h3>v2.1.6 (31/10/2012)</h3> (siga.properties inalterado)
+
+- Assinatura de documentos em lote
+- Correção de modelos com cabeçalho cortado
+
+<h3>v2.1.5 (30/10/2012)</h3> (siga.properties inalterado)
+
+- inclusão da tag {{{<distributable/>}}} no descritor web.xml
+- preparação dos modelos para habilitação definitiva da extensão PD4ML na SJRJ
+- exige autenticação na url do applet
+
+<h3>v2.1.4 (19/10/2012)</h3> (siga.properties inalterado)
+
+- Alteração de cor de fundo para documentos físicos
+- correções de pequenos bugs
+- alterações no xstandard (vide  [commit](http://code.google.com/p/projeto-siga/source/detail?r=e73644bb4f43b24c1bb37069c753bf83f886d19b&name=2.1.4))
+- ckeditor chamado via javascript e não mais por tag
+- Alteração no oracle-ds.xml para reconectar com o banco de dados em caso de queda
+
+    <autoReconnect>true</autoReconnect>
+    <failOverReadOnly>false</failOverReadOnly>
+    <maxReconnects>50</maxReconnects>
+    <initialTimeout>5</initialTimeout>
+
+
+<h3>v2.1.3 (15/10/2012)</h3> (siga.properties inalterado)
+
+- Atualização da versão do editor de texto (ckeditor).
+- Necessário fazer o deploy do arquivo [ckeditor.war](http://code.google.com/p/projeto-siga/downloads/detail?name=ckeditor.war) e undeploy do fckeditor.war
+- Necessária a substituição da macro "editor" (das macros gerais) pelo seguinte código
+    [#macro editor var titulo]
+        [#if .vars[var]??]
+            [#local v = .vars[var]/]
+        [#else]
+            [#local v = ""/]
+        [/#if]
+        [#if v != ""]
+            [#local v = exbl.canonicalizarHtml(v, false, true, false, true)/]
+        [#else]
+            [#local v = '<p style="text-indent:2cm; text-align: justify">&nbsp;</p>'/]
+        [/#if]
+    
+            <div>
+            [#if titulo != ""]
+                            <b>${titulo}</b>
+            [/#if]
+    
+            [#if !gerar_formulario!false]
+    
+                <input type="hidden" name="vars" value="${var}" />
+                <input type="hidden" id="desconsiderarExtensao" name="desconsiderarExtensao" value="${desconsiderarExtensao!'false'}" />
+    
+                            [#if ( (func.podeUtilizarExtensaoEditor(lotaTitular, doc.exModelo.idMod?number)!false)
+                               && (!((desconsiderarExtensao == 'true')!false)) )]
+    [#else]
+                <textarea id="${var}" name="${var}">${v?html}</textarea>
+    [/#if]
+                <table class="entrevista" width="100%">
+                    <tr>
+                        <td></td>
+                        <td colspan="3">
+    
+                            
+                             
+                            [#if ( (func.podeUtilizarExtensaoEditor(lotaTitular, doc.exModelo.idMod?number)!false)
+                               && (!((desconsiderarExtensao == 'true')!false)) )]
+                                 <input type="hidden" id="${var}" name="${var}" value="${v?html}">
+                                [@extensaoEditor nomeExtensao=var conteudoExtensao=v/]
+                            [#else]
+                                
+                                <script type="text/javascript">
+    
+    CKEDITOR.config.scayt_autoStartup = true;
+    CKEDITOR.config.scayt_sLang = 'pt_BR';
+    
+    CKEDITOR.config.stylesSet = 'siga_ckeditor_styles';
+    
+    
+    
+    CKEDITOR.stylesSet.add('siga_ckeditor_styles',[
+                                                   {
+                                                	   name:'Título',
+                                                	   element:'h1',
+                                                	   styles:{
+                                                		   'text-align':'justify',
+                                                		   'text-indent':'2cm'
+                                                			   }
+                                                   },
+                                                   {
+                                                	   name:'Subtítulo',
+                                                	   element:'h2',
+                                                	   styles:{
+                                                		   'text-align':'justify',
+                                                		   'text-indent':'2cm'
+                                                			   }
+                                                   },
+                                                   {
+                                                	   name:'Com recuo',
+                                                	   element:'p',
+                                                	   styles:{
+                                                		   'text-align':'justify',
+                                                		   'text-indent':'2cm'
+                                                			   }
+                                                   }]);
+    	CKEDITOR.config.toolbar = 'SigaToolbar';
+     
+    	CKEDITOR.config.toolbar_SigaToolbar =
+    	[
+    		{ name: 'styles', items : [ 'Styles' ] },
+    		{ name: 'clipboard', items : [ 'Cut','Copy','Paste','PasteText','PasteFromWord','-','Undo','Redo' ] },
+    		{ name: 'editing', items : [ 'Find','Replace','-','SelectAll','-','Scayt' ] },
+    		'/',
+    		{ name: 'basicstyles', items : [ 'Bold','Italic','Strike','-','RemoveFormat' ] },
+    		{ name: 'paragraph', items : [ 'NumberedList','BulletedList','-','Outdent','Indent','-','JustifyLeft','JustifyBlock','JustifyRight' ] },
+    		{ name: 'insert', items : [ 'Table','-','SpecialChar','-','PageBreak' ] },
+    		{ name: 'document', items : [ 'Source' ] }
+    	];
+    
+    
+    CKEDITOR.replace( '${var}',
+    	{
+    		toolbar : 'SigaToolbar'
+    	});
+                                </script>
+                                
+                            [/#if]
+    
+                        </td>
+                    </tr>
+                </table>
+            [#else]
+                <br>${v}<br><br>
+            [/#if]
+        </div>
+    [/#macro]
+
+<h3>v2.1.2 (09/10/2012)</h3> 
+- Inclusão da mensagem na página inicial informando a inclusão dos menus dos módulos de RH
+- Ajuste do módulo Extensão Editor de Textos para funcionar com modelos em JSP. Para usuários da ferramenta XStandard como editor de textos, a macro extensaoEditor precisa estar como no código abaixo.
+        [#macro extensaoEditor nomeExtensao="" conteudoExtensao=""]
+              [#if nomeExtensao == ""]
+                      [#local nomeExtensao = nomeExtensaoJsp!"" /]
+              [/#if]
+              [#if conteudoExtensao == ""]
+                      [#local conteudoExtensao = conteudoExtensaoJsp!"" /]
+              [/#if]
+              [@XStandard nome=nomeExtensao conteudo=conteudoExtensao /]
+        [/#macro]
+
+<h3>v2.1.1.3 (08/10/2012)</h3> ([siga.properties.template](http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.1.1.3&can=2&q=))
+
+- Inclusão de menus dos sistemas de RH
+
+- Inclusão de properties:
+    #---- MENU ----
+    #-- desenv ---
+    siga.sgp.cad.[AMBIENTE].url	=	
+    siga.sgp.lot.[AMBIENTE].url	=	
+    siga.sgp.bnf.[AMBIENTE].url	=	
+    siga.sgp.aq.[AMBIENTE].url	=	
+    siga.sgp.trn.[AMBIENTE].url	=	
+
+- Inclusão de permissões:
+    SIGA;CAD: Módulo de Cadastro
+    SIGA;LOT: Módulo de Lotação
+    SIGA;BNF: Módulo de Benefícios
+    SIGA;AQ: Módulo de Adicional de Qualificação
+    SIGA;TRN: Módulo de Treinamento
+
+<h3>v2.1.1.2</h3> ([siga.properties.template](http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.1.1.2&can=2&q=))
+
+- correção no formulário de atesto de frequência
+
+<h3>v2.1.1.1</h3>
+
+- pequenas correções
+- adaptações para contornar bug https://issues.jboss.org/browse/JBDS-2047
+- Adaptações para funcionar com o sigaRH
+- Remoção de caracter inválido
+
+<h3>v2.1.1</h3>
+- Adaptações "ver/assinar digitalmente" para macro de assinatura em lote
+
+<h3>v2.1.0</h3>
+
+- Amplia o campo SIGLA_SERVICO para 35 caracteres
+- Inclui nova permissão (INT_LDAP: Integrar ao Ldap)
+- Possibilita o usuário escolher se troca ou não a senha de rede (Se integrado ao Ldap)
+
+<h3>v2.0.4</h3>
+
+- Ao criar um novo usuário, marca a senha para sincronismo, caso o órgão tenha sincronismo com o AD.
+- correção de segurança: acesso aos PDFs anexos requer login
+- ajustes em modelo JSP
+- Inclusão de properties:
+    siga.cp.sinc.ldap.[ORGAO].[AMBIENTE].userPrincipalNameDomain
+    siga.cp.sinc.ldap.[ORGAO].[AMBIENTE].mDBUseDefaults
+    siga.cp.sinc.ldap.[ORGAO].[AMBIENTE].tempoLimiteSincSenha
+
+<h3>v2.0.3</h3>
+
+- Cria funcionalidade para consultar o nível de acesso default para um órgão.
+
+<h3>v2.0.2</h3>
+
+- Inclui assinatura de anexos em lote.<b>Apenas com assinador da CERTSIGN</b>
+- Corrige a exibição do gráfico do sigawf
+- Correção de bugs menores
+
+<h3>v2.0.1</h3>
+
+- Inclui o modelo "Interno Importado Freemarker" no script de criação de banco de dados. <b>Somente para novas instalações do SIGA</b>
+- Correção de bugs menores
+
+<h3>v2.0 (Nova interface)</h3>
+
+Se você já usa uma versão anterior do SIGA leia o texto [migrando para a versão 2.0](Migracaov2#)
+		
+
+- Interface reformulada
+- Modelo "Interno Importado" modificado para ser utilizado com o freemarker
+- Aprimoramentos da extensão de aasinatura
+- Introdução de captcha na autenticidade de documentos
+- Ativação/desativação do Lucene via properties
+- Inclusão de permissão configurável para assinatura digital (VBScript + Capicom e/ou Extensão)
+
+<h3>v1.2.9.4</h3>
+
+- Instruções reabilitadas para resolver o problema da exception "Session is Closed"
+
+<h3>v1.2.9.3</h3>
+
+- Correção de bug: "id to load..."
+- Correção de bug: tratamento de exceção nos ThreadFilters
+
+<h3>v1.2.9.2</h3>
+
+- Inibe a troca de senha do AD no "Esqueci minha senha"
+
+<h3>v1.2.9.1</h3>
+
+- Correção de bug: Nullpointer exception ao ler o userPrincipal
+
+<h3>v1.2.9</h3>
+
+- Inclusão de modelos do TRF2
+- Ajustes nos ThreadFilters para melhorar a mensagem que é enviada por
+email e reduzir a quantidade de emails enviados por exceção lançada.
+- Inclusão do Boletim Interno da SJES
+- Altera a url do módulo benefício
+- Criado Webservice para buscar codigo de documento
+- Criada propriedade (siga.lucene.ativo) para desabilitar o Lucene
+
+<h3>v1.2.8</h3>
+
+- Melhorias Thread Filter CSV + Remoção do TransactionManager do Jboss
+da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"TF" e Wf"TF"
+- Melhorias do log CSV
+- Correção da exibição do erro "Session is closed"
+
+
+<h3>v1.2.7</h3>
+
+- Correção de tela branca ao disparar exceção
+- Permite que dois (2) administradores possam trocar a senha.
+- Verificação de permissão de administrador em podeTrocaSenha
+- Inclusão do Jar do sigalog4j responsavel por formatar o layout do csv gerado para registrar o tempo de cada request.
+- Altera os métodos de GET para POST na troca de senha
+- Desativas todas as contagens de tamanho de PDF tanto para documentos físicos quanto digitais
+- Retorna para versão antiga o método getNumeroDePaginasParaInsercaoEmDossie() da classe {{{ExArquivo}}}
+- Alteração de {{{BeanUtils}}} para {{{PropertyUtils}}}
+- Alteração do nome do botão para Assinar Despacho para Assinar Transferir, quando a movimentação for Despacho com Tranferência.
+- Inibição da configuração "Somente Leitura" para serviços de diretório.
+- Remoção de arquivo do projeto extinto "importarXML"
+- Inclusão das configurações de acesso aos serviços (self-service)
+- Alteração para limitar o número de caracteres digitados no despacho curto,manlength 400.
+- Substituição do textfield pelo textarea no despacho curto, para atender aos usuários, que disseram terem dificuldade ao escrever, porque não viam o início da digitação na caixa de texto.
+- Alterações para permitir que um usuário possa transferir quando ele for o atendente do documento, mesmo que ele não esteja na lotação do documento, e para não permitir que o documento seja recebido após ter sido transferido para um órgão externo, inclusive no caso de despacho com transferência externa.
+- Alteração para não permitir que o documento seja recebido após ter sido transferido para um órgão externo, inclusive no caso de despacho com transferência externa.
+- Redirecionamento para url digitada após o login
+- Melhora mensagem quando dá erro na geração de rtf para DJE.
+
+<h3>v1.2.6</h3>
+- Corrige erro de data futura quando um documento é editado
+- Inclusão de mensagem de base de teste na troca de senha
+- Força o cadastrante a reinformar sua própria senha.
+- Corrigir tabelas lado a lado no HTML
+- Inclusão do serviço SIGA: Sistema Integrado de Gestão Administrativa;GI: Módulo de Gestão de Identidade;DEF_SENHA: Definir Senha ao trocar a senha
+- Eliminação da seleção de órgão. A detecção do órgão passou a ser pelo SESB_PESSOA.
+- Retirado opcao SEGRA, mas as referencias não foram retiradas.
+- Aumento do tamanho dos campos de id_forma_doc de 3 para 15
+- Alteração de texto para compatibilizar com flyway
+- Corrige método que verifica se um anexo pode ser cancelado.
+- Inclusão de destinatários extras ao sincronizar com LDAP
+- Boletim Interno da SJES
+- Ajustar alterações (Anexo pendente de assinatura):
+- Não gerar marca para o responsável quando houver.
+- Não permitir juntada de documento com anexo pendente de assinatura.
+- Novo certificado da Certisign.
+- Inclusão de exceptions de auxiliares inválidos
+- Inclusão de parâmetro no método "criar identidade" para permitir que senha criada uma identidade com uma senha pré-definida
+- Correção dos métodos 1 e 2 em "Sou um novo usuário"
+- Inclusão de seleção de órgão ao trocar senha para verficar integração com AD.
+
+<h3>v1.2.5</h3>
+- Senhas não são mais gravadas no BD
+- Substituição de getPessoaAtual() por getDpPessoa() em atualizarLDAP
+- Métodos de geração de senha retorna a senha gerada
+- Ultimas Alterações referentes a adicionar o log.error nos {{{ThreadFilters}}}
+
+<h3>v1.2.4</h3>
+- Evita duplo clique na tela de transferência de documento.
+- Calcula o número de páginas em um documento ou movimentação quando não encontrado.Este problema acontece em documentos antigos que foram produzidos antes da função de calcular o número de páginas para dossiê.
+- Inclusão do Jquery para evitar duplo clique.
+- Ajuste de parâmetros para integracao com AD
+- Acrescentar a palavra Conferência na marca Anexo pendente de assinatura.
+- Inclusão da chamada do método podeCancelarAnexo no método podeCancelarMovimentacao para não aparecer o link Desafazer Anexação indevidamente no exibe.jsp.
+- Alteração do método {{{escreverForm()/ExDocumentoAction}}}, para preservar o cadastrante do ambiente.
+
+<h3>v1.2.3</h3>
+- Buscar dp_pessoa atual para enviar email em caso de movimentações.
+- Incluída "conferência" na msg de transferencia não permitida por anexo pendente de assinatura
+- Alteração do método duplicar para permitir a duplicação de processos administrativos que não têm o subscritor.
+- Inclusão de sets protected para que subclasses possam definir os parâmetros servidor e url
+- Alteração de caminho properties ldap
+- Alteração do método lerForm(), em {{{ExDocumentoAction.java}}}, para que este método não altere a lotação do cadastrante.
+- Adequação para refletir exclusão de movimentação
+
+<h3>v1.2.2</h3>
+- Corrige o método que verifica se uma documento foi assinado por todos os subscritores
+- Alteração do método "podeFinalizar" em ExCompetenciaBL.java, para não permitir finalizar um documento que esteja em uma lotação já extinta.
+- Inclusão do projeto siga-autenticidade
+- Não permitir transferência de doc. com anexo pendente de assinatura
+- Corrigido campo conteúdo na pesquisa de documentos.
+- Nova marca anexo pendente de assinatura
+- Alteração do método duplicarDocumento em EXbl.java, incluindo o método getPessoaAtual em novoDoc.setLotaSubscritor e novoDoc.setSubscritor.
+- Inclusão do método getPessoaAtual, para "pegar" a ultima pessoa válida quando da duplicação de um documento.
+- Inclusão de assinatura da Receita Federal
+- Alteração para permitir cancelar um documento vinculado, com inclusão do método "podeCancelarVinculacaoDocumento".
+- Não permitir que documentos com anexos pendentes de assinatura sejam transferidos
+- Obriga assinatura do(s) anexo(s) na transferência do documento.
+- Obriga o documento a ser assinado por todos os subscritores antes da primeira transferência.
+
+<h3>v1.2.1</h3>
+- Volta a exibir o dossiê na 1ª página em vez da última.
+- Ajuste de parâmetos no siga.properties
+- Alteração para pemitir o cancelamento do perfil de uma lotação no documento (gestora,interessada).
+- Alteração para permitir excluir interessado.
+- Inclusão do método isAssinada() em {{{ExMovimentação}}}
+- Inclusão do marcador Anexo_pendente_de_assinatura
+- Alterados de protect para public os métodos getPrefixo módulo
+
+<h3>v1.2.0</h3>
+- Inclusão de data do documento externo original
+- Cria link para o final da página de exibe processo
+
+<h3>v1.1.2</h3>
+- Correçao bug ao clicar em prosseguir
+- Visualização de TMP para interessado/gestor e possibilidade de cadastrar lotação como interessado/gestor
+
+<h3>v1.1.1</h3>
+- Possibilita uso do resumo  - provisório
+- Renomeado o projeto ImportarXML para siga-cp-sinc
+- Movidos os componentes escpecíficos do AD para o projeto siga-cp-sinc-ext-ldap
+- Documento só pode ser transferido se assinado por todos os signatários.
+- Correção do gráfico do fluxo (siga-wf) que não estava sendo exibido
+- Inclusão de certificado Certisign
+- Remoção de views do BD não utilizadas pelo SIGA
+- Configurações tipo 29, necessárias para o funcionamento do link "Cancelar" com alguns tipos de movimentação (2, 5, 6, 7, 8, 44),
+- Extraídas as funções de sincronizar ldap para o projeto siga-cp-sinc-ldap
+- Correção de falhas geradoras de inconsistência
+- Alteração de visibilidade do getPrefixoModulo
+- Exportação de bibliotecas do importarXML
+- Ajuste dos parâmetros para ler do arquivo siga.properties
+- Remoção de referência "hard-coded" ao bd
+- Criar perfil de lotação para interessado/gestor
+- Conversor padrao quando nao houver extensoes habilitadas.
+
+
+<h3>v1.1</h3> [como instalar?](InstalacaoSIGA#)
+- Correção bug assinatura digital
+- Boletim Interno TRF2
+- Aumento do tamanho do id_forma_doc de 2 para 3
+- Ajuste de comentários e remoção da tabela EX_DOCUMENTO_INT (desnecessária)
+- Inclusão de integridade referencial
+- Remoção de espaço em branco no insert
+- Correção de falhas geradoras de inconsistência
+- Pequenas correções
+- Ajuste cherset UTF-8
+- Correção de {{{NullPointerException}}}
+- Inclusão de CP_ORGAO_USUARIO que tenham possibilidade de algum código referenciado diretamente no código-fonte
+- Divisão do script por schema
+- Inibição do cache, pois ao trocar a senha as identidades são lidas de modo inconsistente.
+- Inclusão de modelos com Freemarker
+- Disponibilização do script para geração do banco de dados
+- Interface de extensão aprimorada
+
+<h3>v1.0</h3>
+- Remoção dos DTDs do DWR que fazem as validações do eclipse serem lentas
+- Inclusão da cadeia de certificados AC_RAIZ_ICPBRASIL_V2
+- Retirada do tratamento de páginas que não necessitam de userPrincipal.
+- Versão inicial com código fonte aberto
