@@ -170,27 +170,20 @@ Alterações Técnicas
 Alterações no siga.properties:
 CARIMBO PROCESSO
     siga.ex.textoSuperiorCarimbo = Justiça Federal
-    
 
+### v3.2.0 (24/04/2014)</h3> ([siga.properties.3.2.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEYzFmdmFIYlJwQVk))
 
-
-<h3>v3.2.0 (24/04/2014)</h3> ([siga.properties.3.2.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEYzFmdmFIYlJwQVk))
-### Alterações de Funcionalidades
-
+Alterações de Funcionalidades
 - SIGA-DOC: Envia e-mail para o setor de publicações informando quando um documento foi publicado no boletim interno ou DJE.
-
-### Alterações Técnicas
-
+Alterações Técnicas
 - CORRECAO: Corrige busca de modelo ativo.
 - CORREÇÃO: Corrige aspas duplas no conteúdo do documento
-- Alteração no siga.properties
+Alteração no siga.properties
+Configuracao publicacao BIE e DJE
+   siga.ex.dje.lista.destinatario.publicacao=email@email.com.br
+   siga.ex.bie.lista.destinatario.publicacao=email@email.com.br
 
-    # Configuracao publicacao BIE e DJE
-    siga.ex.dje.lista.destinatario.publicacao=email@email.com.br
-    siga.ex.bie.lista.destinatario.publicacao=email@email.com.br
-    
-
-<h3>v3.1.1 (10/04/2014)</h3> (sem alteração no siga.properties)
+### v3.1.1 (10/04/2014) (sem alteração no siga.properties)
 ### Alterações de Funcionalidades
 
 - Adaptações menores no formulário de capacitação.
@@ -200,46 +193,39 @@ CARIMBO PROCESSO
 - CORREÇÃO: Permite função colar (CTRL+V) no Internet Explorer 11
 - CORREÇÃO: Alteração para corrigir adaptação da rotina de email de transferência para a nova estrutura da classe ExEmailNotificao
 
-<h3>v3.1.0 (08/04/2014)</h3> (sem alteração no siga.properties)
-### Alterações de Funcionalidades
-
+### v3.1.0 (08/04/2014) (sem alteração no siga.properties)
+Alterações de Funcionalidades
 - Inclusão da Tela de Cadastro de Email de Notificação, podendo incluir email ou email de pessoa ou email de lotação para uma pessoa ou uma lotação.
 - Alteração do layout de email de notificação de movimentação do    documento
-
-### Alterações Técnicas
-
+Alterações Técnicas
 - Alterações no banco de dados referentes à tabela Ex_Email_Notificacao:
 - Inclusão das colunas id_pessoa, pessoa_email, lotacao_email.
 - Retirada da constraint que impede que id_lotacao seja nulo.
 - Criação da respectiva sequence.
 - Alteração dos dados do campo id_lotacao para os id's iniciais de cada lotação.
-
 Alteração no siga.properties:
-    
 
-<h3>v3.0.8 (01/04/2014)</h3> (sem alteração no siga.properties)
+### v3.0.8 (01/04/2014) (sem alteração no siga.properties)
 
 - CORREÇÃO: correção do modelo de ofício quando o tipo de autoridade for membro do Tribunal Regional Federal.
 - MELHORIA: alterações para possibilitar uso do navegador Internet Explorer 11 futuramente.
 
-
-<h3>v3.0.7 (27/03/2014)</h3> (sem alteração no siga.properties)
+### v3.0.7 (27/03/2014) (sem alteração no siga.properties)
 - FIX: Correção no mapeamento de DpPessoa
 - SIGA-GC: permissão de visualização se o usuário tiver que tomar ciência de um conhecimento.
 - SIGAGC: Alteração na funcionalidade "Limpar" (dados) na pesquisa de conhecimentos.
 
-<h3>v3.0.6 (25/03/2014)</h3> (sem alteração no siga.properties)
+### v3.0.6 (25/03/2014)</h3> (sem alteração no siga.properties)
 - FIX: Correção na finalização de documentos físicos do siga-doc
 
-<h3>v3.0.5 (20/03/2014)</h3> (sem alteração no siga.properties)
+### v3.0.5 (20/03/2014)</h3> (sem alteração no siga.properties)
 
 - SIGA-DOC: Na movimentação de juntada ou vínculo, exibir a descrição do documento, além de seu número.
 - SIGA-DOC: "Gestor" tenha permissão para editar, ou seja, apareça para ele o comando "EDITAR" (independentemente de se tratar de TMP ou documento finalizado).
 - SIGA-DOC: Movimentação de "SOBRESTAR"  liberada para os documentos PENDENTES DE ASSINATURA.
 - SIGA-DOC: Visualizar no quadro inicial o número de documentos no arquivo corrente.
- 
 
-<h3>v3.0.4 (18/03/2014)</h3> (sem alteração no siga.properties)
+### v3.0.4 (18/03/2014) (sem alteração no siga.properties)
   
 - SIGA-DOC: Exibe Arquivo Corrente no quadro inicial.
 - SIGA-DOC: Exibe a descrição do documento alvo nas movimentações de juntada e vinculação.
@@ -247,17 +233,12 @@ Alteração no siga.properties:
 - SIGA-DOC: Permite Sobrestar um documento antes de assinar.
 - SIGA-DOC: Proteção contra NullPointerException no ExMobil.compare
 - SIGA-DOC: Diminuindo delay do salvamento automático para 2 minutos
- 
 - SIGA-WF: Acerta exibicao de relatorios do workflow
 - SIGA-WF: Inclusao do metodo de download utilizado no deploy do fluxo
 - SIGA-WF: Acerta dependencia para relatorios
- 
 - SIGA-PP: 2014.0.2
- 
 - SIGA-RI: Alterado de url para uri a referência armazenada.
- 
-- SIGA-GC: Acertado o pessoaLotaSelecao pois a url absoluta passada para o método proxy era localhost. Acertado tambÃ:
- 
+- SIGA-GC: Acertado o pessoaLotaSelecao pois a url absoluta passada para o método proxy era localhost. Acertado também:
 - SIGA-SR: Gerar relatorio de solicitacoes por localidade para varios atendentes
 - SIGA-SR: Corrigindo detalhes oriundos do ultimo commit do Sigasr
 - SIGA-SR: Inclusao classe Corporativo
@@ -269,7 +250,7 @@ Alteração no siga.properties:
 - SIGA-SR: Exclusao do tempo de pendencia das solicitacoes - Criacao da marca Agendado - Rotina para exibir pesquisa
 - SIGA-SR: Relatorio solicitacoes agendadas
  
-<h3>v3.0.3 (07/03/2014)</h3> (sem alteração no siga.properties)
+### v3.0.3 (07/03/2014) (sem alteração no siga.properties)
 
 - SIGA-DOC: Corrige parametro modulo das caixas de selecoes
 - SIGA-DOC: Inclui verificacao de classificacao documental ativa
