@@ -22,8 +22,6 @@ Versão release-3.9.1 (20/08/2014)
 
 - SIGA-DOC: Otimização na funcionalidade Transferência em lote.
 
-
-
 Versão release-3.9.0 (13/08/2014)
 
 - SIGA-DOC: Inclusão de nova funcionalidade de transferência com data de retorno programada. Ao realizar transferência, tem-se a possibilidade de informar um data para a devolução do documento. Quando uma lotação transferir um documento com data de retorno, serão adiconadas duas marcas ao documento: "Aguardando devolução" para a lotação que transferiu e "A devolver" para a lotação que vai receber o documento. Caso o documento não seja devolvido na data programada, a marca "Aguardando devolução" irá mudar para "Aguardando devolução (Fora do prazo)" e "A devolver" irá mudar para "A devolver (Fora do prazo)". (Comitê Gestor)
@@ -31,11 +29,9 @@ Versão release-3.9.0 (13/08/2014)
 - SIGA-DOC: Criação de nova coluna (ORD_MARCADOR) na tabela CP_MARCADOR e inserção de valores para este campo.
 - SIGA-DOC: No quadro resumo da tela do documento exibe o número do boletim interno que o documento foi publicado e no caso do boletim interno exibe os documentos que foram publicados.
 - SIGA-GI: Inclui configurações para definir quem pode inserir e-mails ou fórmulas nos grupos de distribuição manual (para evitar erros na geração de contatos)
-- SIGA-DOC: Define um nível mínimo de enquadramento para o plano de classificação documental
-
-    # -- Nivel minimo de enquadramento (opcional) --
-    siga.ex.classificacao.nivel.minimo.de.enquadramento = 4
-    
+- SIGA-DOC: Define um nível mínimo de enquadramento para o plano de classificação documental.
+Nível mínimo de enquadramento (opcional):
+ siga.ex.classificacao.nivel.minimo.de.enquadramento = 4
   
 Versão release-3.8.1 (06/08/2014)
 
@@ -43,7 +39,6 @@ Versão release-3.8.1 (06/08/2014)
 - SIGA-DOC: Cria descrição do documento automaticamente, quando configurado no modelo
 - SIGA-DOC: Alteração no método duplicar para chamar novo método de acessar documento podeAcessarDocumento()
 - SIGA-DOC: Alteração para enviar mensagem explicativa quando o usuário está com data fim preenchida.
-
 
 Versão release-3.8.0 (30/07/2014)
 
@@ -61,7 +56,6 @@ Versão release-3.7.1 (23/07/2014)
 - SIGA-DOC: disponibilizada página que exibe informações sobre pessoas ou lotações (Comitê Gestor).
 - SIGA-DOC: possibilidade de fazer busca "rápida" (localizada no topo do lado direito) para encontrar uma lotação ou pessoa. Para localizar uma pessoa ou lotação do mesmo órgão do usuário logado, basta digitar a sigla da lotação (Ex.: SESIA) ou a matrícula do magistrado/servidor. Caso a lotação ou pessoa seja de outro órgão é necessário digitar a sigla do órgão junto (Ex: CFSTI, T2STI para usuário logados pela JFRJ).
   
-
 Versão release-3.7.0 (17/07/2014)
 
 - SIGA-DOC: Possibilitar que pessoas externas à JF assinem anexos (Comitê Gestor)
@@ -69,7 +63,6 @@ Versão release-3.7.0 (17/07/2014)
 - SIGA-DOC: Verifica na hora de finalizar um documento se o subscritor tem permissão de assinar aquele tipo de documento (Demandas ISSX).
 - Demandas ISSX (alterações estruturais não visíveis para o usuário)
 - Correção erro: Cannot append null value
-
 
 Versão 3.6.3-rc (10/07/2014)
 
@@ -86,7 +79,6 @@ Versão 3.6.2-rc (01/07/2014)
 - SIGA-DOC: Corrige lista de classificações
 - SIGA-DOC: Tela de arquivamento corrente em lote passa a mostrar geral do processo, em vez do volume
 - SIGA-DOC: Correção para buscar o modelo atual no histórico da tabela ExModelo
-
 
 Versão 3.6.1-rc (24/06/2014)
    
