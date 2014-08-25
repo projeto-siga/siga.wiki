@@ -1089,27 +1089,27 @@ lotações com a mesma sigla em órgãos diferentes.
     SIGA;AQ: Módulo de Adicional de Qualificação
     SIGA;TRN: Módulo de Treinamento
 
-<h3>v2.1.1.2</h3> ([siga.properties.template](http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.1.1.2&can=2&q=))
+v2.1.1.2###  ([siga.properties.template](http://code.google.com/p/projeto-siga/downloads/detail?name=siga.properties.2.1.1.2&can=2&q=))
 
-- correção no formulário de atesto de frequência
+- Correção no formulário de atesto de frequência
 
-<h3>v2.1.1.1</h3>
+### v2.1.1.1
 
 - pequenas correções
 - adaptações para contornar bug https://issues.jboss.org/browse/JBDS-2047
 - Adaptações para funcionar com o sigaRH
 - Remoção de caracter inválido
 
-<h3>v2.1.1</h3>
+### v2.1.1
 - Adaptações "ver/assinar digitalmente" para macro de assinatura em lote
 
-<h3>v2.1.0</h3>
+### v2.1.0
 
 - Amplia o campo SIGLA_SERVICO para 35 caracteres
 - Inclui nova permissão (INT_LDAP: Integrar ao Ldap)
 - Possibilita o usuário escolher se troca ou não a senha de rede (Se integrado ao Ldap)
 
-<h3>v2.0.4</h3>
+### v2.0.4
 
 - Ao criar um novo usuário, marca a senha para sincronismo, caso o órgão tenha sincronismo com o AD.
 - correção de segurança: acesso aos PDFs anexos requer login
@@ -1119,17 +1119,17 @@ lotações com a mesma sigla em órgãos diferentes.
     siga.cp.sinc.ldap.[ORGAO].[AMBIENTE].mDBUseDefaults
     siga.cp.sinc.ldap.[ORGAO].[AMBIENTE].tempoLimiteSincSenha
 
-<h3>v2.0.3</h3>
+### v2.0.3
 
 - Cria funcionalidade para consultar o nível de acesso default para um órgão.
 
-<h3>v2.0.2</h3>
+### v2.0.2
 
 - Inclui assinatura de anexos em lote.<b>Apenas com assinador da CERTSIGN</b>
 - Corrige a exibição do gráfico do sigawf
 - Correção de bugs menores
 
-<h3>v2.0.1</h3>
+### v2.0.1
 
 - Inclui o modelo "Interno Importado Freemarker" no script de criação de banco de dados. <b>Somente para novas instalações do SIGA</b>
 - Correção de bugs menores
@@ -1170,7 +1170,7 @@ email e reduzir a quantidade de emails enviados por exceção lançada.
 - Criado Webservice para buscar codigo de documento
 - Criada propriedade (siga.lucene.ativo) para desabilitar o Lucene
 
-v1.2.8### 
+### v1.2.8
 
 - Melhorias Thread Filter CSV + Remoção do TransactionManager do Jboss
 da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"TF" e Wf"TF"
