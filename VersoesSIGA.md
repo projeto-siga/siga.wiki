@@ -58,74 +58,54 @@ Nível mínimo de enquadramento (opcional)
 - SIGA-DOC: Correção método de acesso de documento para subscritor, cossignatários e perfis vinculados quando o nível de acesso é restrito.
 - SIGA-WF: Novo design de mapa de processos e webservices de integração com o SIGA-DOC.
 
-
 ### Versão 3.6.2 (09/07/2014)
 
 - SIGA-DOC: Resolução do problema do nome do cadastrante no resumo do documento.
-
 - SIGA-DOC: Resolução da solicitação TRF2-SR-2014/00066 (Tela de arquivamento corrente em lote exibe a parte Geral do processo, ao invés de exibir os volumes.)
 
-
-## Versão 3.6.1 (01/07/2014)
+### Versão 3.6.1 (01/07/2014)
 
 - SIGA: Ao despachar, abrir uma nova tela, mantendo a principal aberta. (Comitê Gestor)
-  
 - SIGA: Abrir anexo em janela separada por default.  (Comitê Gestor)
 
-## Versão 3.6.0 (20/06/2014)
+### Versão 3.6.0 (20/06/2014)
 
 - Funcionalidades para destinação de documentos (arquivamento permanente, eliminação, etc)
+Visto que, a partir desta versão, os arquivamentos de processo passam a se dar no Geral, em vez de no volume, é necessário corrigir os arquivamentos anteriores usando a action **sigaex/expediente/doc/corrigir_arquivamentos_volume**, passando pela URL os parâmetros **de** (ID do documento onde se iniciará a varredura, padrão 1), **ate** (ID de documento para terminar a varredura, padrão  99999999) e **efetivar** (true ou false, ou seja, com ou sem commit, padrão  false) _
 
-  _ Visto que, a partir desta versão, os arquivamentos de processo passam a se dar no Geral, em vez de no volume, é necessário corrigir os arquivamentos anteriores usando a action **sigaex/expediente/doc/corrigir_arquivamentos_volume**, passando pela URL os parâmetros **de** (ID do documento onde se iniciará a varredura, padrão 1), **ate** (ID de documento para terminar a varredura, padrão  99999999) e **efetivar** (true ou false, ou seja, com ou sem commit, padrão  false) _
-
-## Versão 3.5.1 (13/06/2014)
+### Versão 3.5.1 (13/06/2014)
 
 - SIGA: Limpa status das threads para reduzir erros de conexões do datasource
 
-<h3>Versão 3.5.0 (11/06/2014) </h3>([siga.properties.3.5.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEb0JjVnRXMDExeWs))
-
+### Versão 3.5.0 (11/06/2014) ([siga.properties.3.5.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEb0JjVnRXMDExeWs))
 
 - Configuração dos datasources para aplicações play.
- 
 - Alteração de properties: permitir uso de datasources para aplicações play.
-  
 - Alteração de atributo --papel-- para tipo (XML JFRJ)
-
 - Corrige opção de eletrônico Default quando a página é alterada.
-
 - Corrige opção de eletrônico Default no primeiro carregamento da página.
 
-## Versão 3.4.0 (03/06/2014)
+### Versão 3.4.0 (03/06/2014)
 
 - SIGA-CP-SINC: Nova rotina de importação dos terceirizados.
-  
 - SIGA-CP-SINC: Criação de view na base de produção
-
 - SIGA-DOC: Correção modelo SGP:Manutenção de vantagens pessoais
-
 - SIGA: No link "Sou um novo usuário", definição imediata da senha no AD.
-
 - SIGA: No link "Sou um novo usuário", correção de exibição mensagem em caso de falha ou sucesso na operação
-
 - SIGA: No link "Sou um novo usuário", exibição de mensagem caso o usuário ainda não possa realizar o procedimento por falta de sincronização entre os sistemas RH/CORPORATIVO/AD.
-
 - SIGA-DOC: Melhoria de performance na exibição da lista de documentos na tela transferência em lote
-
 - SIGA-CP-SINC-LDAP: Inclusão de parâmetro para indicar quem pode ter e-mail criado no AD
-
 - SIGA-CP-SINC-LDAP: Remoção de acentos nos objetos do AD durante o sincronismo
-
 - SIGA-CP-SINC-LDAP: Alteração de properties:
-
-    #Define quem tera e-mail durante a criacao do usuario no AD
+Define quem tera e-mail durante a criacao do usuario no AD.
     siga.cp.sinc.ldap.jfrj.prod.expressao.usuarios.criar.email = pessoa.tipoServidor != null && !pessoa.tipoServidor.equals(4)
 
-<h3>v3.3.9 (29/05/2014)</h3> (sem alterações no siga.properties)
+### v3.3.9 (29/05/2014) (sem alterações no siga.properties)
   
 - SIGA-DOC: Exibe o nome e a lotação do cadastrante na parte de resumo do documento na tela exibe.jsp
 - SIGA-DOC: Corrige notifacação de emails quando a movimentação de despacho com transferência for assinada.
 
-<h3>v3.3.8 (27/05/2014)</h3> (sem alterações no siga.properties)
+### v3.3.8 (27/05/2014) (sem alterações no siga.properties)
   
 - SIGA-SR: ajuste menu Serviços (JFRJ-SR-2013/00079)
 - SIGA-DOC: Permite ao gestor do documento finalizar
@@ -136,22 +116,21 @@ Nível mínimo de enquadramento (opcional)
 - SIGA-DOC: Substitui o envio de e-mail pelo Notificador.java ao assinar a movimentação
 - SIGA-DOC: Remove do código o endereço do siga-doc que é informado nos email e passa a utilizar a propriedade
 
-<h3>v3.3.7 (21/05/2014)</h3> (sem alterações no siga.properties)
+### v3.3.7 (21/05/2014) (sem alterações no siga.properties)
 
 - SIGA-DOC: Correção da rotina de geração de RTF
 
-
-<h3>v3.3.6 (21/05/2014)</h3> (sem alterações no siga.properties)
+### v3.3.6 (21/05/2014) (sem alterações no siga.properties)
 
 - SIGA-DOC: Correção da rotina de transferência de e-mail ao notificador
 
-<h3>v3.3.5 (20/05/2014)</h3> (sem alterações no siga.properties)
+### v3.3.5 (20/05/2014) (sem alterações no siga.properties)
 
 - SIGA-DOC: Adaptação da rotina de transferência de e-mail ao notificador
 - SIGA-PP: Alteração do nome do menu de "Perícias INSS" para "Perícias Médicas"
 - SIGA-TP: Inclusão do datasource do SIGA-TP
   
-<h3>v3.3.4 (14/05/2014)</h3> ([siga.properties.3.3.4.template](https://docs.google.com/file/d/0B_WTuFAmL6ZETGh5Tk00UlJHVWM))
+### v3.3.4 (14/05/2014) ([siga.properties.3.3.4.template](https://docs.google.com/file/d/0B_WTuFAmL6ZETGh5Tk00UlJHVWM))
 
 - SIGA-GI: Corrige lentidão na página de acesso a serviços (self-service)
 - SIGA-WF: Correção de nullpointer exception quando uma lotação deixa de existir
@@ -164,13 +143,13 @@ Alterações no siga.properties:
     siga.ex.modelos.cabecalho.titulo=PODER JUDICIÁRIO
     siga.ex.modelos.cabecalho.subtitulo=JUSTIÇA FEDERAL
 
-<h3>v3.3.3 (10/05/2014)</h3> 
+### v3.3.3 (10/05/2014) 
 - SIGA-DOC (CORREÇÃO): Corrige o problema que impede a anexação de documentos (não-PDFs, gerado pelo próprio siga) se o documento não está assinado
   
-<h3>v3.3.2 (09/05/2014)</h3> 
+### v3.3.2 (09/05/2014) 
 - SIGA-DOC (CORREÇÃO): Corrige o problema de não exibir o link de anexar arquivo se o documento não está assinado.
 
-<h3>v3.3.1 (08/05/2014)</h3> 
+### v3.3.1 (08/05/2014)
 - SIGA: Não considera pessoas que estão sem cargos como servidores. Esse método foi alterado para corrigir o modelo 'SGP: Comunicações de Alterações de Frequência' que estava incluindo terceirizados na lista de servidores.
 - SIGA-DOC: Não permite exibir informações completas de documentos temporários
 - SIGA-DOC: Não permite criar anexo em documento que está juntado
@@ -181,21 +160,15 @@ Alterações no siga.properties:
 - SIGA-DOC: Só é possível redefinir nível de acesso de documento publicados no BIE e DJE para servidores que tem permissão de gerenciar publicações no BIE ou DJE.
 - SIGA-DOC: Corrige o método para verificar se um documento foi publicado no BIE.
 
-  
+### v3.3.0 (29/04/2014)([siga.properties.3.3.0.template](https://docs.google.com/file/d0B_WTuFAmL6ZEUkVrM3ktYzdpOGc))
 
-<h3>v3.3.0 (29/04/2014)</h3> ([siga.properties.3.3.0.template](https://docs.google.com/file/d/0B_WTuFAmL6ZEUkVrM3ktYzdpOGc))
-
-### Alterações de Funcionalidades
-
+Alterações de Funcionalidades
 - SIGA-WF: Inclusão de médias de grupos no relatório detalhado
-
-### Alterações Técnicas
-
+Alterações Técnicas
 - Adequação do formato XML ao manual.
 - CORRECAO: Remove nullpointer exception dos logs ao acessar via ajp
-
 Alterações no siga.properties:
-    # -- CARIMBO PROCESSO --
+CARIMBO PROCESSO
     siga.ex.textoSuperiorCarimbo = Justiça Federal
     
 
