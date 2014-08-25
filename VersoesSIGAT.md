@@ -6,6 +6,10 @@ Esta página lista as principais características das versões de homologação 
 
 Versões futuras
 
+Versão release-3.9.2 (27/08/2014)
+
+-Siga-Doc: Ajuste nas marcas do documento transferido com data de retorno programada para o mesmo dia. Se a transferência de retorno não for realizada até o final do dia, só começa a mostrar que a devolução está fora do prazo no dia seguinte, através da adição das marcas "A devolver (Fora do prazo)" e "Aguardando devolução (Fora do prazo)" ao documento. 
+
 Versão release-3.9.1 (20/08/2014)
 
 - Siga-Doc: Mudanças na página de exibição simplificada de documentos. Por enquanto, para acessar essa página, é necessário substituir a palavra *exibir*, na URL, por *exibirNovo*, respeitando o N maiúsculo; ex.: *http://sigat.jfrj.jus.br/sigaex/expediente/doc/exibirNovo.action?sigla=JFRJ-MEM-2014%2F00248*):
