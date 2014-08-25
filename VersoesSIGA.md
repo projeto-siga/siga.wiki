@@ -1134,11 +1134,8 @@ lotações com a mesma sigla em órgãos diferentes.
 - Inclui o modelo "Interno Importado Freemarker" no script de criação de banco de dados. <b>Somente para novas instalações do SIGA</b>
 - Correção de bugs menores
 
-<h3>v2.0 (Nova interface)</h3>
-
+### v2.0 (Nova interface)
 Se você já usa uma versão anterior do SIGA leia o texto [migrando para a versão 2.0](Migracaov2#)
-		
-
 - Interface reformulada
 - Modelo "Interno Importado" modificado para ser utilizado com o freemarker
 - Aprimoramentos da extensão de aasinatura
@@ -1146,24 +1143,24 @@ Se você já usa uma versão anterior do SIGA leia o texto [migrando para a vers
 - Ativação/desativação do Lucene via properties
 - Inclusão de permissão configurável para assinatura digital (VBScript + Capicom e/ou Extensão)
 
-<h3>v1.2.9.4</h3>
+### v1.2.9.4
 
 - Instruções reabilitadas para resolver o problema da exception "Session is Closed"
 
-<h3>v1.2.9.3</h3>
+### v1.2.9.3
 
 - Correção de bug: "id to load..."
 - Correção de bug: tratamento de exceção nos ThreadFilters
 
-<h3>v1.2.9.2</h3>
+### v1.2.9.2
 
 - Inibe a troca de senha do AD no "Esqueci minha senha"
 
-<h3>v1.2.9.1</h3>
+### v1.2.9.1
 
 - Correção de bug: Nullpointer exception ao ler o userPrincipal
 
-<h3>v1.2.9</h3>
+### v1.2.9
 
 - Inclusão de modelos do TRF2
 - Ajustes nos ThreadFilters para melhorar a mensagem que é enviada por
@@ -1173,15 +1170,14 @@ email e reduzir a quantidade de emails enviados por exceção lançada.
 - Criado Webservice para buscar codigo de documento
 - Criada propriedade (siga.lucene.ativo) para desabilitar o Lucene
 
-<h3>v1.2.8</h3>
+v1.2.8### 
 
 - Melhorias Thread Filter CSV + Remoção do TransactionManager do Jboss
 da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"TF" e Wf"TF"
 - Melhorias do log CSV
 - Correção da exibição do erro "Session is closed"
 
-
-<h3>v1.2.7</h3>
+### v1.2.7
 
 - Correção de tela branca ao disparar exceção
 - Permite que dois (2) administradores possam trocar a senha.
@@ -1202,7 +1198,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Redirecionamento para url digitada após o login
 - Melhora mensagem quando dá erro na geração de rtf para DJE.
 
-<h3>v1.2.6</h3>
+### 1.2.6
 - Corrige erro de data futura quando um documento é editado
 - Inclusão de mensagem de base de teste na troca de senha
 - Força o cadastrante a reinformar sua própria senha.
@@ -1224,13 +1220,13 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Correção dos métodos 1 e 2 em "Sou um novo usuário"
 - Inclusão de seleção de órgão ao trocar senha para verficar integração com AD.
 
-<h3>v1.2.5</h3>
+### v1.2.5
 - Senhas não são mais gravadas no BD
 - Substituição de getPessoaAtual() por getDpPessoa() em atualizarLDAP
 - Métodos de geração de senha retorna a senha gerada
 - Ultimas Alterações referentes a adicionar o log.error nos `ThreadFilters`
 
-<h3>v1.2.4</h3>
+### v1.2.4
 - Evita duplo clique na tela de transferência de documento.
 - Calcula o número de páginas em um documento ou movimentação quando não encontrado.Este problema acontece em documentos antigos que foram produzidos antes da função de calcular o número de páginas para dossiê.
 - Inclusão do Jquery para evitar duplo clique.
@@ -1239,7 +1235,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Inclusão da chamada do método podeCancelarAnexo no método podeCancelarMovimentacao para não aparecer o link Desafazer Anexação indevidamente no exibe.jsp.
 - Alteração do método `escreverForm()/ExDocumentoAction`, para preservar o cadastrante do ambiente.
 
-<h3>v1.2.3</h3>
+### v1.2.3
 - Buscar dp_pessoa atual para enviar email em caso de movimentações.
 - Incluída "conferência" na msg de transferencia não permitida por anexo pendente de assinatura
 - Alteração do método duplicar para permitir a duplicação de processos administrativos que não têm o subscritor.
@@ -1248,7 +1244,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Alteração do método lerForm(), em `ExDocumentoAction.java`, para que este método não altere a lotação do cadastrante.
 - Adequação para refletir exclusão de movimentação
 
-<h3>v1.2.2</h3>
+### v1.2.2
 - Corrige o método que verifica se uma documento foi assinado por todos os subscritores
 - Alteração do método "podeFinalizar" em ExCompetenciaBL.java, para não permitir finalizar um documento que esteja em uma lotação já extinta.
 - Inclusão do projeto siga-autenticidade
@@ -1263,7 +1259,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Obriga assinatura do(s) anexo(s) na transferência do documento.
 - Obriga o documento a ser assinado por todos os subscritores antes da primeira transferência.
 
-<h3>v1.2.1</h3>
+### v1.2.1
 - Volta a exibir o dossiê na 1ª página em vez da última.
 - Ajuste de parâmetos no siga.properties
 - Alteração para pemitir o cancelamento do perfil de uma lotação no documento (gestora,interessada).
@@ -1272,15 +1268,15 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Inclusão do marcador Anexo_pendente_de_assinatura
 - Alterados de protect para public os métodos getPrefixo módulo
 
-<h3>v1.2.0</h3>
+### v1.2.0
 - Inclusão de data do documento externo original
 - Cria link para o final da página de exibe processo
 
-<h3>v1.1.2</h3>
+### v1.1.2
 - Correçao bug ao clicar em prosseguir
 - Visualização de TMP para interessado/gestor e possibilidade de cadastrar lotação como interessado/gestor
 
-<h3>v1.1.1</h3>
+### v1.1.1
 - Possibilita uso do resumo  - provisório
 - Renomeado o projeto ImportarXML para siga-cp-sinc
 - Movidos os componentes escpecíficos do AD para o projeto siga-cp-sinc-ext-ldap
@@ -1298,8 +1294,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Criar perfil de lotação para interessado/gestor
 - Conversor padrao quando nao houver extensoes habilitadas.
 
-
-<h3>v1.1</h3> [como instalar?](InstalacaoSIGA#)
+### v1.1 [como instalar?](InstalacaoSIGA#)
 - Correção bug assinatura digital
 - Boletim Interno TRF2
 - Aumento do tamanho do id_forma_doc de 2 para 3
@@ -1317,7 +1312,7 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Disponibilização do script para geração do banco de dados
 - Interface de extensão aprimorada
 
-<h3>v1.0</h3>
+### v1.0
 - Remoção dos DTDs do DWR que fazem as validações do eclipse serem lentas
 - Inclusão da cadeia de certificados AC_RAIZ_ICPBRASIL_V2
 - Retirada do tratamento de páginas que não necessitam de userPrincipal.
