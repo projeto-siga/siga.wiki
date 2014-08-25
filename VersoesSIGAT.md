@@ -1,6 +1,6 @@
-# Descreve as versões disponibilizadas na sigat (homologação).
+## Descreve as versões disponibilizadas na sigat (homologação).
 
-# Introdução
+## Introdução
 
 Esta página lista as principais características das versões de homologação - SIGAT.
 
