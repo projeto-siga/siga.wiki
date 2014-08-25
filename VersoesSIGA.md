@@ -1,16 +1,16 @@
-# Descreve as versões do siga.
+## Descreve as versões do siga.
 
-# Introdução
+## Introdução
 
 Esta página lista as principais características das versões do SIGA.
 
 Para obter as versões já compiladas clique [aqui](https://drive.google.com/folderview?id=0B_WTuFAmL6ZEempvcjlWUjlHRU0)
 
-# Versões
+## Versões
 
-## Versão seguinte (release-3.9.1)
+### Versão seguinte (release-3.9.1)
 
-## Versão 3.9.0 (19/08/2014)
+### Versão 3.9.0 (19/08/2014)
 
 - SIGA-DOC: Inclusão de nova funcionalidade de transferência com data de retorno programada. Ao realizar transferência, tem-se a possibilidade de informar um data para a devolução do documento. Quando uma lotação transferir um documento com data de retorno, serão adiconadas duas marcas ao documento: "Aguardando devolução" para a lotação que transferiu e "A devolver" para a lotação que vai receber o documento. Caso o documento não seja devolvido na data programada, a marca "Aguardando devolução" irá mudar para "Aguardando devolução (Fora do prazo)" e "A devolver" irá mudar para "A devolver (Fora do prazo)". (Comitê Gestor)
 - SIGA-DOC: Mudança na ordem em que a situação dos expedientes e dos procesos é exibida na página inicial do Siga-doc.
@@ -18,18 +18,15 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 - SIGA-DOC: No quadro resumo da tela do documento exibe o número do boletim interno que o documento foi publicado e no caso do boletim interno exibe os documentos que foram publicados.
 - SIGA-GI: Inclui configurações para definir quem pode inserir e-mails ou fórmulas nos grupos de distribuição manual (para evitar erros na geração de contatos)
 - SIGA-DOC: Define um nível mínimo de enquadramento para o plano de classificação documental
-
-    # -- Nivel minimo de enquadramento (opcional) --
-    siga.ex.classificacao.nivel.minimo.de.enquadramento = 4
+Nível mínimo de enquadramento (opcional) 
+ siga.ex.classificacao.nivel.minimo.de.enquadramento = 4
     
-
-
-## Versão 3.8.1 (12/08/2014)
+### Versão 3.8.1 (12/08/2014)
 
 - SIGA-GC: substituição do editor de texto por um editor html
 - SIGA-DOC: Cria descrição do documento automaticamente, quando configurado no modelo
 
-## Versão 3.8.0 (05/08/2014)
+### Versão 3.8.0 (05/08/2014)
 
 - SIGA-WF: Acerta layout da tela de administração do SIGA-WF para IE9
 - SIGA-DOC: Inclusão do atributo "lazy=false" nas propriedades ExFormaDocumento
@@ -39,36 +36,30 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 - SIGA-GI: alteração para que o nome do serviço seja customizado na página de acesso a serviços. Acrescentando script do banco para criação das labels dos serviços sincronizáveis. E desabilitando colunas para novos serviços (alterações estruturais não visíveis para o usuário).
 - SIGA-DOC: Alteração no método podeAcessarDocumento() para incluir configuração de acessar qualquer documento.
 
-## Versão 3.7.1 (29/07/2014)
+### Versão 3.7.1 (29/07/2014)
 
 - SIGA-GI: verificação de lotação gestora não informada
 - SIGA-DOC: disponibilizada página que exibe informações sobre pessoas ou lotações (Comitê Gestor).
 - SIGA-DOC: possibilidade de fazer busca "rápida" (localizada no topo do lado direito) para encontrar uma lotação ou pessoa. Para localizar uma pessoa ou lotação do mesmo órgão do usuário logado, basta digitar a sigla da lotação (Ex.: SESIA) ou a matrícula do magistrado/servidor. Caso a lotação ou pessoa seja de outro órgão é necessário digitar a sigla do órgão junto (Ex: CFSTI, T2STI para usuário logados pela JFRJ).
 
-
-## Versão 3.7.0.1 (23/07/2014)
+### Versão 3.7.0.1 (23/07/2014)
 
 - SIGA-DOC: Corrige Método que não estava permitindo finalizar documentos externos pois os documentos externos não tem subscritor.
 
-
-## Versão 3.7.0 (22/07/2014)
+### Versão 3.7.0 (22/07/2014)
 
 - SIGA-DOC: Possibilitar que pessoas externas à JF assinem anexos (Comitê Gestor)
-
 - Demandas ISSX (alterações estruturais não visíveis para o usuário)
-  
 - Correção erro: Cannot append null value
-
 - Correção erro relatório Despachos e Transferências (SIGADOC)
 
-## Versão 3.6.3 (15/07/2014)
+### Versão 3.6.3 (15/07/2014)
 
 - SIGA-DOC: Correção método de acesso de documento para subscritor, cossignatários e perfis vinculados quando o nível de acesso é restrito.
-
 - SIGA-WF: Novo design de mapa de processos e webservices de integração com o SIGA-DOC.
 
 
-## Versão 3.6.2 (09/07/2014)
+### Versão 3.6.2 (09/07/2014)
 
 - SIGA-DOC: Resolução do problema do nome do cadastrante no resumo do documento.
 
