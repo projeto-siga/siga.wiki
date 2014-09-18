@@ -6,7 +6,9 @@ Esta página lista as principais características das versões do SIGA.
 
 Para obter as versões já compiladas clique [aqui](https://drive.google.com/folderview?id=0B_WTuFAmL6ZEempvcjlWUjlHRU0)
 
-## Versões
+***
+
+> ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   * Sem informações até o momento
@@ -17,6 +19,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
    * Siga-Doc: ajuste do fluxo do link visualizar informações completas. Ao voltar para página de exibição antiga, o link apontava diretamente para a página que continha possíveis movimentações canceladas. Agora, o link aponta para a página exata da versão anterior.
    * Siga-DOC - Método criado em funçõesEL para ser utilizado pelo Freemaker (alteração interna)
 
+
+***
+
+> ## Versões em produção
 
 ### Versão 3.10.0.3 (16/09/2014)
 
