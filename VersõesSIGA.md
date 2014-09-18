@@ -8,7 +8,61 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ## Versões
 
-### Versão seguinte (release-3.9.1)
+### Releases futuros (develop) (sem previsão de lançamento) ##
+  * Sem informações até o momento
+
+### Versão em testes (sigat) (release-3.10.1.0) (previsão para produção em 23/09/2014)
+
+   * Siga-Doc: formulário Inscrição para fins do Edital de Redistribuição de Cargos para os órgãos SJRJ, SJES e TRF2.
+   * Siga-Doc: ajuste do fluxo do link visualizar informações completas. Ao voltar para página de exibição antiga, o link apontava diretamente para a página que continha possíveis movimentações canceladas. Agora, o link aponta para a página exata da versão anterior.
+   * Siga-DOC - Método criado em funçõesEL para ser utilizado pelo Freemaker (alteração interna)
+
+
+### Versão 3.10.0.3 (16/09/2014)
+
+  * Siga-Doc: Alteração para o link Refazer permanecer ativo enquanto o documento não estiver totalmente assinado.
+
+  * Siga-Doc: Correção de erro na busca da lotação de publicação ao agendar publicação no DJE
+
+### Versão 3.10.0.2 (15/09/2014)
+
+
+  * Siga-Doc: correção de Nullpointer ao montar o código resumido do documento
+  * Siga-Doc: compatibilização do método aExibir com a versão antiga.
+
+### Versão 3.10.0.1 (11/09/2014)
+
+
+  * Siga-Doc: ajustando largura da tabela de movimentações, pois em alguns casos o conteúdo vazava para cima do quadro lateral direito; liberando a opção Exibir Informações Completas em documentos temporários para se ter acesso à operação de exclusão de cossignatário (enquanto não existe um quadro na direita que liste e possibilite excluir os cossignatários)
+
+### Versão 3.10.0 (09/09/2014)
+
+  * Siga-GC: Alterada forma de anexação de arquivos: possibilidade de inserir mais de um arquivo de uma vez(no máximo 6 arquivos).
+  * Siga-SR: Ajustado o recurso de gerar itens na base de conhecimento a partir da tela de cadastro de solicitação.
+  * Siga-Doc: coluna DT_FECHAMMENTO renomeada para DT_FINALIZACAO (alteração não visível pelos usuários)
+  * Siga-Doc: Exibição simplificada de documentos *passa a ser o modo _default_ de exibição, substituindo a tela atual de exibição*. As instruções sobre o funcionamento da nova tela encontram-se neste link: https://docs.google.com/document/d/1WYZxRppYOLmbA2tTDxc8slx3Kh_rt-Jm254f0tbyqsg/edit?usp=sharing.
+
+
+### Versão 3.9.2 (02/09/2014)
+
+* Siga-Doc: Ajuste nas marcas do documento transferido com data de retorno programada para o mesmo dia. Se a transferência de retorno não for realizada até o final do dia, só começa a mostrar que a devolução está fora do prazo no dia seguinte, através da adição das marcas "A devolver (Fora do prazo)" e "Aguardando devolução (Fora do prazo)" ao documento.
+* Siga-Doc: WebService  que permite outros sistemas criarem documentos no siga-doc.
+
+### Versão 3.9.1 (26/08/2014)
+
+* Siga-Doc: Mudanças na página de exibição simplificada de documentos. Por enquanto, para acessar essa página, é necessário substituir a palavra _exibir_, na URL, por _exibirNovo_, respeitando o N maiúsculo; ex.: _http://sigat.jfrj.jus.br/sigaex/expediente/doc/exibirNovo.action?sigla=JFRJ-MEM-2014%2F00248_):   
+* Exibição gráfica da tramitação do documento (visto que não são mais exibidas as transferências no histórico)
+* Exibição gráfica dos documentos relacionados (vinculados, filhos, apensos, etc); deixam de ser exibidas a lista de documentos filhos e a de apensos
+* Lista com todos os volumes/vias do documento e as marcas de cada um(a)
+* Lista com as pendências do documento (anexos e despachos não assinados, expedientes filhos não juntados)
+* Lista com os perfis vinculados ao documento (gestores, interessados, etc)
+* Alteração na posição da informação sobre o cadastrante do documento - passa a ficar junto do De e do Para
+* Alteração na posição da informação sobre o nível de acesso - passa a ficar num tópico separado do quadro lateral direito
+* Exibição das movimentações do histórico em cores 
+
+* SIGA-DOC: Alteração para listar substiuições futuras. 
+
+* SIGA-DOC: Otimização na funcionalidade Transferência em lote.
 
 ### Versão 3.9.0 (19/08/2014)
 
