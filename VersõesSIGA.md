@@ -24,6 +24,9 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.10.0.4 (23/09/2014)
+  * Siga: sessão definida para 30 minutos
+
 ### Versão 3.10.0.3 (16/09/2014)
 
   * Siga-Doc: Alteração para o link Refazer permanecer ativo enquanto o documento não estiver totalmente assinado.
