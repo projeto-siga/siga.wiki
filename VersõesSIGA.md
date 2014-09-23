@@ -11,7 +11,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
-  * Sem informações até o momento
+  * SIGA-DOC: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
 
 ### Versão em testes (sigat) (release-3.10.1) (previsão para produção em 23/09/2014)
 
