@@ -15,6 +15,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Versão em testes (sigat) (release-3.10.1) (previsão para produção em 23/09/2014)
 
+   * SIGA-WF: início automático de workflow no modelo de solicitação de horas extras
    * Siga-Doc: formulário Inscrição para fins do Edital de Redistribuição de Cargos para os órgãos SJRJ, SJES e TRF2.
    * Siga-Doc: ajuste do fluxo do link visualizar informações completas. Ao voltar para página de exibição antiga, o link apontava diretamente para a página que continha possíveis movimentações canceladas. Agora, o link aponta para a página exata da versão anterior.
    * Siga-DOC - Método criado em funçõesEL para ser utilizado pelo Freemaker (alteração interna)
