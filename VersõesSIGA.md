@@ -13,19 +13,19 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   * SIGA-DOC: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
 
-### Versão em testes (sigat) (release-3.10.1) (previsão para produção em 23/09/2014)
+### Versão em testes (sigat) (release-3.10.x) (previsão para produção: indefinido)
+  * Sem lançamentos
+
+> ## Versões em produção
+
+### Versão 3.10.1 (23/09/2014)
 
    * SIGA-WF: início automático de workflow no modelo de solicitação de horas extras
    * Siga-Doc: formulário Inscrição para fins do Edital de Redistribuição de Cargos para os órgãos SJRJ, SJES e TRF2.
    * Siga-Doc: ajuste do fluxo do link visualizar informações completas. Ao voltar para página de exibição antiga, o link apontava diretamente para a página que continha possíveis movimentações canceladas. Agora, o link aponta para a página exata da versão anterior.
    * Siga-DOC - Método criado em funçõesEL para ser utilizado pelo Freemaker (alteração interna)
 
-
-***
-
-> ## Versões em produção
-
-### Versão 3.10.0.4 (23/09/2014)
+### Versão 3.10.0.4 (19/09/2014)
   * Siga: sessão definida para 30 minutos
 
 ### Versão 3.10.0.3 (16/09/2014)
