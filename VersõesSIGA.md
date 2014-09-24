@@ -16,7 +16,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * Siga: [Acessibilidade] O menu principal do Siga passa a ser acessível pelo teclado.
   * Siga-Doc: Mostrando nome da pessoa ao apontar o mouse p/ a informação da matricula que acompanha o estado do documento, no topo da tela de exibição.
   * Siga-Doc: Em atendimento ao chamado CJF-SR-2014/00223, vinculação feita a documento localizado em outra lotação passa a ser exibida também no gráfico daquele documento.
-  * Siga-Doc: Em atendimento ao chamado JFRJ-SR-2014/00185, documentos filhos arquivados ou cancelados passam a não aparecer na lista de pendencias
+  * Siga-Doc: Em atendimento ao chamado JFRJ-SR-2014/00185, documentos filhos arquivados ou cancelados passam a não aparecer na lista de pendências.
   * Siga-Sr: Correção na busca de solicitações por item de configuração e ação, que não trazia entre os resultados solicitações cujo item ou ação tivesse sofrido alteração desde o cadastro dessas solicitações.
   * Siga-Gc: Possibilidade de se informar um endereço de e-mail para o sistema dar ciência do conhecimento. Além disso, a já existente notificação a pessoa ou lotação também passa a enviar e-mail.
   * Siga-Sr/Siga-Gc: Quadro de conhecimentos relacionados, à direita da tela de cadastro de solicitação, passa a exibir apenas os conhecimentos relacionados ao item e à ação escolhida e os atrelados a um item ou ação de nível superior ao escolhido.
