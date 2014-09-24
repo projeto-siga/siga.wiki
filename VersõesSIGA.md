@@ -12,6 +12,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
 
+  * Siga: Acerto na formatação da tela de troca de senha para o Internet Explorer 9.
   * Siga: [Acessibilidade] O menu principal do Siga passa a ser acessível pelo teclado.
   * Siga-Doc: Mostrando nome da pessoa ao apontar o mouse p/ a informação da matricula que acompanha o estado do documento, no topo da tela de exibição.
   * Siga-Doc: Em atendimento ao chamado CJF-SR-2014/00223, vinculação feita a documento localizado em outra lotação passa a ser exibida também no gráfico daquele documento.
