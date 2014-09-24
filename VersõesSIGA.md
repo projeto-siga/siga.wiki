@@ -11,6 +11,17 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
+  * Siga-Doc: Mostrando nome da pessoa ao apontar o mouse p/ a informação da matricula que acompanha o estado do documento, no topo da tela de exibição.
+  * Siga-Doc: Em atendimento ao chamado xxx, vinculação feita a documento localizado em outra lotação passa a ser exibida também no gráfico daquele documento.
+  * Siga-Doc: Em atendimento ao chamado xxx, documentos filhos arquivados e cancelados passam a nãoo aparecer na lista de pendencias
+  * Siga-Sr: Correção na busca de solicitações por item de configuração e ação, que não trazia entre os resultados solicitações cujo item ou ação tivesse sofrido alteração desde o cadastro dessas solicitações.
+  * Siga-Gc: Possibilidade de se informar um endereço de e-mail para o sistema dar ciência do conhecimento. Além disso, a já existente notificação a pessoa ou lotação também passa a enviar e-mail.
+  * Siga-Sr/Siga-Gc: Quadro de conhecimentos relacionados, à direita da tela de cadastro de solicitação, passa a exibir apenas os conhecimentos relacionados ao item e à ação escolhida e os atrelados a um item ou ação de nível superior ao escolhido.
+  * Siga-Sr/Siga-GC: Quadro de conhecimentos relacionados, à direita da tela de cadastro de solicitação, passa a mostrar apenas o título do conhecimento, não mais uma parte do texto.
+Siga-Sr/Siga-Gc: Abertura do módulo de gestão de conhecimento a partir do cadastro de solicitação passa a se dar em janela separada
+  * Siga-GC: Incluídos os tipos de conhecimento "Erro Conhecido" e "Procedimento", que carregam templates predefinidos.
+  * Siga-Sr: Tamanho dos arquivos anexos limitado a 2MB.
+  * Siga-Sr: Passa a ser possível, a um usuário com permissão de uso sobre uma lista de prioridade, incluir qualquer chamado na lista, mesmo que o chamado não esteja consigo.
   * SIGA-DOC: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
 
 ### Versão em testes (sigat) (release-3.10.x) (previsão para produção: indefinido)
