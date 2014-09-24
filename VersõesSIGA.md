@@ -11,6 +11,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
+  * Sem lançamentos
+
+
+### Versão em testes (sigat) (release-3.11.0) (previsão para produção: 07/10/2014)
 
   * Siga: Acerto na formatação da tela de troca de senha para o Internet Explorer 9.
   * Siga: [Acessibilidade] O menu principal do Siga passa a ser acessível pelo teclado.
@@ -26,9 +30,6 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * Siga-Sr: Tamanho dos arquivos anexos limitado a 2MB.
   * Siga-Sr: Passa a ser possível, a um usuário com permissão de uso sobre uma lista de prioridade, incluir qualquer chamado na lista, mesmo que o chamado não esteja consigo.
   * Siga-Doc: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
-
-### Versão em testes (sigat) (release-3.10.x) (previsão para produção: indefinido)
-  * Sem lançamentos
 
 > ## Versões em produção
 
