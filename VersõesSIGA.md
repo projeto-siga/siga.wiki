@@ -33,6 +33,9 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.10.1.1 (26/09/2014)
+  * Siga: correção no cálculo das marcas da transferência com data de retorno para os casos de transferência feita com despacho.
+
 ### Versão 3.10.1 (23/09/2014)
 
    * SIGA-WF: início automático de workflow no modelo de solicitação de horas extras
