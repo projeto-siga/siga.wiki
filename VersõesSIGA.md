@@ -30,7 +30,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * Siga-Sr: Tamanho dos arquivos anexos limitado a 2MB.
   * Siga-Sr: Passa a ser possível, a um usuário com permissão de uso sobre uma lista de prioridade, incluir qualquer chamado na lista, mesmo que o chamado não esteja consigo.
   * Siga-Doc: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
- Siga-Doc: Alteração para não aparecer link Assinar Digitalmente em documento totalmente assinado (pelo subscritor e cossignatários).
+  * Siga-Doc: Alteração para não aparecer link Assinar Digitalmente em documento totalmente assinado (pelo subscritor e cossignatários).
 
 
 
