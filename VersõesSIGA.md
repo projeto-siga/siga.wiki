@@ -11,7 +11,11 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
-  * Sem lançamentos
+  * Alteração de properties
+```
+siga.wf.mail.link.tarefa = http://siga/sigawf/task.action?tiId=
+siga.wf.mail.link.documento = http://siga/sigaex/expediente/doc/exibir.action?sigla=
+```
 
 
 ### Versão em testes (sigat) (release-3.11.0) (previsão para produção: 07/10/2014)
