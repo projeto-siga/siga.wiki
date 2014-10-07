@@ -18,7 +18,15 @@ siga.wf.mail.link.documento = http://siga/sigaex/expediente/doc/exibir.action?si
 ```
 
 
-### Versão em testes (sigat) (release-3.11.0) (previsão para produção: 07/10/2014)
+### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
+ * Sem lançamentos
+
+
+
+
+> ## Versões em produção
+
+### Versão 3.11.0 (07/10/2014)
 
   * Siga: Acerto na formatação da tela de troca de senha para o Internet Explorer 9.
   * Siga: [Acessibilidade] O menu principal do Siga passa a ser acessível pelo teclado.
@@ -35,10 +43,6 @@ siga.wf.mail.link.documento = http://siga/sigaex/expediente/doc/exibir.action?si
   * Siga-Sr: Passa a ser possível, a um usuário com permissão de uso sobre uma lista de prioridade, incluir qualquer chamado na lista, mesmo que o chamado não esteja consigo.
   * Siga-Doc: O SIGA permitia que uma pessoa pudesse DESSOBRESTAR um documento mesmo que ela não estivesse com o mesmo desde que ela fosse ATENDENTE do documento. Foi observado que o problema ocorria também com as movimentações VINCULAR, CANCELAR DOCUMENTO e REDEFINIR NIVEL DE ACESSO.
   * Siga-Doc: Alteração para não aparecer link Assinar Digitalmente em documento totalmente assinado (pelo subscritor e cossignatários).
-
-
-
-> ## Versões em produção
 
 ### Versão 3.10.1.1 (26/09/2014)
   * Siga: correção no cálculo das marcas da transferência com data de retorno para os casos de transferência feita com despacho.
