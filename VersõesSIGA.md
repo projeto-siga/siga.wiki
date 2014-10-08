@@ -16,6 +16,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 siga.wf.mail.link.tarefa = http://siga/sigawf/task.action?tiId=
 siga.wf.mail.link.documento = http://siga/sigaex/expediente/doc/exibir.action?sigla=
 ```
+  * Siga-Gc: retirada condição do botão gravar, que antes verificava se existia alguma alteração no texto. Essa condição não contemplava os selects que definem a visualização, edição do conhecimento e nem o tipo de conhecimento.
 
 
 ### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
