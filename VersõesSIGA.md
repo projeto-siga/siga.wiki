@@ -11,18 +11,24 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
+  * Sem lançamentos
+
+### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
+
   * Alteração de properties
 ```
 siga.wf.mail.link.tarefa = http://siga/sigawf/task.action?tiId=
 siga.wf.mail.link.documento = http://siga/sigaex/expediente/doc/exibir.action?sigla=
 ```
-  * Siga-Gc: retirada condição do botão gravar, que antes verificava se existia alguma alteração no texto. Essa condição não contemplava os selects que definem a visualização, edição do conhecimento e nem o tipo de conhecimento.
+  * SIGA-GC: retirada condição do botão gravar, que antes verificava se existia alguma alteração no texto. Essa condição não contemplava os selects que definem a visualização, edição do conhecimento e nem o tipo de conhecimento.
 
+  * SIGA: Exibição do número de versão na página inicial do siga
 
-### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
- * Sem lançamentos
+  * SIGA-DOC: (refactoring) cria método isEletronicoEPossuiPeloMenosUmaAssinaturaDigital() e aprimora isAssinadoEletronicoPorTodosOsSignatario()
 
+  * SIGA-DOC: Não permite criar processo com anexos na parte geral (quando um documento era convertido em processo antes de ser finalizado e este documento tinha anexos na parte geral). 
 
+  * SIGA-GI:  Alteração para incluir permissão de perfil de gerir grupos delegados para permitir que o usário possa gerenciar grupos de distribuição. (JFRJ-SR-2014/00154)
 
 
 > ## Versões em produção
