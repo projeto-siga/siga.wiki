@@ -11,7 +11,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
-  * Sem lançamentos
+  * SIGA-DOC: Formulários em Freemarker podem buscar informações através de webservices
 
 ### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
 
