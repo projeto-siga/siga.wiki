@@ -14,6 +14,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA-DOC: Formulários em Freemarker podem buscar informações através de webservices
   * SIGA: alterações no cache de configurações para atualizar apenas configurações recentes
   * SIGA-DOC: Alterações para contemplar transferência e arquivamento automáticos em documentos inacessíveis. 
+  * SIGA-CP: Inclusão de grants para SIGA e SIGA-WF no CP_COMPLEXO (INCREMENTAR NÚMERO DE VERSÃO)
 
 
 ### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
