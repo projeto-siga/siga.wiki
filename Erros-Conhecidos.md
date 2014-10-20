@@ -384,12 +384,18 @@ B. Para ver a situação das contas dos usuários utilize o seguinte comando:
  Você pode informar que confia no site que utiliza o applet da seguinte maneira:
 
 - No menu iniciar/executar do windows pesquise por "configure java" e clique no ícone "Configure Java" que será exibido
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEYlZBX3M1b1l3TXc&export=download&ext=img.png
+
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEYlZBX3M1b1l3TXc&export=download&ext=img.png)
+
 - Na janela que se abrir, clique na aba segurança
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEcHNva3VUcUo3QkU&export=download&ext=img.png
+
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEcHNva3VUcUo3QkU&export=download&ext=img.png)
+
 - Clique no botão "Editar Lista de Sites..."
 - Clique no botão adicionar
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEZmZTU0FZNlp1TUE&export=download&ext=img.png
+
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEZmZTU0FZNlp1TUE&export=download&ext=img.png)
+
 - Digite `http://<NOME_DO_SERVIDOR_WEB>`
 - Clique em OK
  
@@ -416,7 +422,7 @@ https://www.java.com/en/download/help/java_blocked.xml
 
 Entre no gerenciador de complementos do Firefox e ative o plugin do java
 
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEeWFQVEtqMGtkM2c&export=download&ext=img.png
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEeWFQVEtqMGtkM2c&export=download&ext=img.png)
 
 ## Não é possível fazer upload de anexos no SIGA-DOC
 
@@ -506,7 +512,9 @@ Instale a [Capicom para Windows 8](https://docs.google.com/file/d/0B_WTuFAmL6ZER
 **Solução de contorno**
 
  Desative o TLS 1.2 nas opções avançadas do IE11, conforme imagem abaixo:
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEM2pFNlZJcTVSZjQ&export=download&ext=img.png
+
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEM2pFNlZJcTVSZjQ&export=download&ext=img.png)
+
 
 **Referência**
 
