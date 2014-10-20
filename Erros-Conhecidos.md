@@ -272,10 +272,14 @@ Para saber exatamente qual jar está carregado com a classe com.sun.mail.smtp.SM
 **Sintoma**
 
 - Ao fazer uma assinatura digital a seguinte mensagem é exibida:
+```
     Erro ao assinar o documento (sem mais detalhes na mensagem)
-- Ao verificar se a assinatura é válida a seguinte mensagem é exibida (perceba que há o texto **LCR Expirada** no fim):
-    ERRO! - ERRO: Algum assinante do pacote está com problema;; Assinante[0]: ;;Nome [NOME_DA_PESSOA];;CPF;;Status;LCR Expirada
+```
 
+- Ao verificar se a assinatura é válida a seguinte mensagem é exibida (perceba que há o texto **LCR Expirada** no fim):
+```
+    ERRO! - ERRO: Algum assinante do pacote está com problema;; Assinante[0]: ;;Nome [NOME_DA_PESSOA];;CPF;;Status;LCR Expirada
+```
 
 **Causa**
 
@@ -284,27 +288,32 @@ Para saber exatamente qual jar está carregado com a classe com.sun.mail.smtp.SM
 **Solução**
 
   1. Se estiver em cluster, descubra qual máquina está com problemas no cache. Para isso, você pode abrir o firebug (ou pressione F12 no IE ou Chrome) e localize o seguinte cookie:
+```
     JSESSIONID: 000000000000000000000.NOME_DA_MAQUINA_COM_ERRO
-
+```
   2. Pare a instância da máquina com erro de cache
+```
     service init_sigadoc stop
-
+```
   3. Apague todos os aquivos de cache de crl
+```
     rm /home/jboss/sigadoc_resource/cache-crl/*
-
+```
   4. Levante a instância novamente
+```
     service init_sigadoc start
-
+```
 
 ## Erro ao iniciar a máquina virtual
 
 **Sintoma**
 
 - Ao iniciar a sigavm a seguinte mensagem é exibida:
+```
     A Aceleração de hardware VT-x/AMD-V hardware acceleration foi habilitada, mas não está operacional. O sistema operacional convidado de 64 bits irá falhar ao tentar detectar uma CPU 64bits e não conseguirá iniciar.
-    
+ 
     Verifique se você habilitou as opções VT-x/AMD-V na BIOS da máquina hospedeira.
-
+```
 **Causa**
 
 - O recurso de extensão de virtualização de hardware está desabilitada na sua máquina física. Os processadores INTEL tem a opção de desabilitar essas extensões. Se seu processar for INTEL, pode ser que esta opção esteja desativada.
@@ -327,8 +336,9 @@ https://access.redhat.com/site/documentation/en-US/Red_Hat_Enterprise_Linux/6/ht
 **Sintoma**
 
 - Ao tentar fazer uma conexão ao banco de dados da sigavm a seguinte mensagem é exibida:
+```
     ORA-28002: the password will expire within 7 days
-
+```
 **Causa**
 
 - O período de validade das contas expirou.
@@ -338,20 +348,23 @@ https://access.redhat.com/site/documentation/en-US/Red_Hat_Enterprise_Linux/6/ht
 1. Conecte-se ao banco de dados com o usuário system (senha=siga)
 
 2. Execute os seguintes comandos:
-
+```
     alter user system identified by siga;
     alter user corporativo identified by corporativo;
     alter user siga identified by siga;
     alter user sigawf identified by sigawf;
-
+```
 Adicionais:
 
 A. Se o usuário já foi travado, utilize o seguinte comando:
+```
     alter user nome_do_usuario account unlock
+```
 
 B. Para ver a situação das contas dos usuários utilize o seguinte comando:
+```
     SELECT username, account_status FROM dba_users;
-
+```
 ## Erro ao iniciar o SIGA no ambiente de desenvolvimento (Eclipse ou Jboss Developer)
 
 **Sintoma** 
@@ -392,9 +405,9 @@ B. Para ver a situação das contas dos usuários utilize o seguinte comando:
 **Sintoma**
 
 - Ao tentar assinar um documento utilizando o applet java ocorre o seguinte erro:
-
+```
     java.lang.SecurityException: Missing required Permissions manifest attribute in main jar: http://sigat:80/siga-ext-assinatura/applet/sdk-web-1-12-0-0.jar
-
+```
 **Causa**
 
   A partir da versão java 7 update 51 applets não podem ser autoassinados e devem conter conter um manifesto informando quais permissões o usuário deve conceder ao applet.
@@ -461,12 +474,12 @@ Entre no gerenciador de complementos do Firefox e ative o plugin do java
 **Solução**
 
  No apache, abra o arquivo `/etc/httpd/conf.d/jboss/ssl_siga.conf` e acrescente a configuração abaixo.
-
+```
     #Buffer com 15MB
     <Location ~ "sigaex/expediente/mov/anexar_gravar.action">
             SSLRenegBufferSize 15000000
     </Location>
-
+```
 ## Erros de Timeout de replicação no cluster
 
 **Sintoma**
@@ -474,11 +487,11 @@ Entre no gerenciador de complementos do Firefox e ative o plugin do java
 - O sistema fica lento, principalmente ao tentar fazer um login ou logoff
 
 - Nos logs dos servidores aparecem mensagem do tipo:
-
+```
   `org.jboss.cache.lock.TimeoutException: Unable to acquire lock on Fqn [after [15000](/SSO/B5C83EADCA907B4908EAEF86E151F8E6/sessions]) milliseconds for requestor`
 
   `org.jboss.cache.lock.TimeoutException: Replication timeout for 192.168.2.120:55300`
-
+```
 **Causa**
 
  As informações da sessão do usuário é distribuída entre os nós do cluster. O JBOSS 5.2 EAP usa o Jboss Cache para manter as informações consistentes entre os nós e, por default, utiliza um modo de concorrência que está DEPRECATED. Além disso, a sincronização dos nós  é realizada forma SÍNCRONA.
