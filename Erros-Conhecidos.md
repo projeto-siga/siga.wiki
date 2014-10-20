@@ -198,11 +198,14 @@ Veja a página [[Erros Locale]]
 **Sintoma**
 
 - Ao enviar um e-mail o sistema dispara a seguinte exceção:
+
+```
     Caused by: java.lang.NoSuchMethodError: com.sun.mail.smtp.SMTPOutputStream.ensureAtBOL()V
            at br.gov.jfrj.siga.base.SMTPTransport.finishData(SMTPTransport.java:1386)
            at br.gov.jfrj.siga.base.SMTPTransport.sendMessage(SMTPTransport.java:693)
            at br.gov.jfrj.siga.base.Correio.enviar(Correio.java:145)
            at br.gov.jfrj.siga.base.Correio.enviar(Correio.java:
+```
 
 **Causa**
 
