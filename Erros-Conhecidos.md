@@ -226,20 +226,33 @@ Veja a página [[Erros Locale]]
 Para saber exatamente qual jar está carregado com a classe com.sun.mail.smtp.SMTPOutputStream, siga os seguintes passos:
 
 - No jmx-console (via web) localize na seção JMImplementation o seguinte link:
+
+```
    name=Default,service=LoaderRepository
+```
+
 - depois localize o método java.lang.String displayClassInfo()
 - Digite o nome da classe completa no campo e clique em invoke
-      "com.sun.mail.smtp.SMTPOutputStream"
-- No fim do resultado há a linha que diz de onde foi carregado, como no exemplo a seguir:
-      "++++CodeSource: (file:/opt/jboss-4.2.3.GA/server/sigadoc/lib/mail.jar )"
 
+```
+      "com.sun.mail.smtp.SMTPOutputStream"
+```
+
+- No fim do resultado há a linha que diz de onde foi carregado, como no exemplo a seguir:
+
+```
+      "++++CodeSource: (file:/opt/jboss-4.2.3.GA/server/sigadoc/lib/mail.jar )"
+```
 
 ## Erro no download de uma applet quando em HTTPS
 
 **Sintoma**
 
 - Ao fazer o download o sistema dispara a seguinte exceção:
+
+```
     javax.net.ssl.SSLProtocolException: handshake alert: unrecognized_name
+```
 
 **Causa**
 
@@ -248,8 +261,11 @@ Para saber exatamente qual jar está carregado com a classe com.sun.mail.smtp.SM
 **Solução**
 
  Atualize o seu arquivo ssl.conf de acordo com o exemplo abaixo:
+
+```
     <VirtualHost _default_:443>
          ServerAlias siga.jfrj.jus.br
+```
 
 ## Erro na assinatura digital de um documento ou na verificação de assinatura
 
