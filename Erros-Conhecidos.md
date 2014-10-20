@@ -109,7 +109,10 @@ Coloque o arquivo fckeditor.war no diretório de deploy do siga.
 
 ## Erros de instalação
 
+```
     loader constraint violation in interface itable initialization: when resolving method "br.gov.jfrj.siga.hibernate.ext.MontadorQuery.montaQueryConsultaporFiltro(Lbr/gov/jfrj/siga/hibernate/ext/IExMobilDaoFiltro;Lbr/gov/jfrj/siga/dp/DpPessoa;Lbr/gov/jfrj/siga/dp/DpLotacao;Z)Ljava/lang/String;" the class loader (instance of org/jboss/web/tomcat/service/WebAppClassLoader) of the current class, br/gov/jfrj/siga/hibernate/ext/MontadorQuery, and the class loader (instance of org/jboss/mx/loading/UnifiedClassLoader3) for interface br/gov/jfrj/siga/hibernate/ext/IMontadorQuery have different Class objects for the type br/gov/jfrj/siga/dp/DpPessoa used in the signature
+
+```
 Causa:
 O arquivo siga-ext.jar foi carregado em um Classloader diferente
 
@@ -118,7 +121,9 @@ Reinicie o Jboss
 
 
 Erro:
+```
     br/gov/jfrj/siga/hibernate/ext/IExMobilDaoFiltro
+```
 Causa:
 O arquivo siga-ext.jar não está no diretório /server/default/lib do Jboss
 
