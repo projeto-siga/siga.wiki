@@ -15,6 +15,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA: alterações no cache de configurações para atualizar apenas configurações recentes
   * SIGA-DOC: Alterações para contemplar transferência e arquivamento automáticos em documentos inacessíveis. 
   * SIGA-CP: Inclusão de grants para SIGA e SIGA-WF no CP_COMPLEXO (INCREMENTAR NÚMERO DE VERSÃO)
+  * SIGA-DOC: Possibilidade de assinar despachos (curtos) em lote - demanda priorizada Comitê Gestor 
 
 
 ### Versão em testes (sigat) (release-3.11.1) (previsão para produção: 21/10/2014)
