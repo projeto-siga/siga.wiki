@@ -24,6 +24,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Vesão 3.11.1.1 (23/10/2014)
+
+  * HOTFIX: Cosignatários não conseguiam acessar o link de assunatura do documento.
+
 ### Versão 3.11.1 (21/10/2014)
 
   * Alteração de properties
