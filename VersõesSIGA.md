@@ -13,16 +13,17 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   * Sem lançamentos
 
+Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
 
-### Versão em testes (sigat) (release-3.12.0) (previsão para produção: 04/11/2014)
+
+> ## Versões em produção
+
+### Vesão 3.12.0 (04/11/2014)
   * SIGA-DOC: Formulários em Freemarker podem buscar informações através de webservices
   * SIGA: alterações no cache de configurações para atualizar apenas configurações recentes
   * SIGA-DOC: Alterações para contemplar transferência e arquivamento automáticos em documentos inacessíveis. 
   * SIGA-CP: Inclusão de grants para SIGA e SIGA-WF no CP_COMPLEXO
   * SIGA-DOC: Possibilidade de assinar despachos (curtos) em lote - demanda priorizada Comitê Gestor 
-
-
-> ## Versões em produção
 
 ### Vesão 3.11.1.1 (23/10/2014)
 
