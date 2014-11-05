@@ -11,7 +11,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
-  * Sem lançamentos
+  * JFRJ-SR-2014/00207: Melhora mensagens ao cadastrar novo usuario
 
 Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
 
