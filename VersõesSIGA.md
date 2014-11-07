@@ -13,10 +13,14 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   * JFRJ-SR-2014/00207: Melhora mensagens ao cadastrar novo usuario
 
-Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
+### Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
 
 
 > ## Versões em produção
+
+### Vesão 3.12.0.1 (07/11/2014)
+
+  * HOTFIX: Alteração para excluir marcas no arquivamento automático exceto a marca de Arquivo Corrente.
 
 ### Vesão 3.12.0 (04/11/2014)
   * SIGA-DOC: Formulários em Freemarker podem buscar informações através de webservices
