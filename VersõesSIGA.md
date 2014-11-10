@@ -11,9 +11,14 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 > ## Versões futuras
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
-  * JFRJ-SR-2014/00207: Melhora mensagens ao cadastrar novo usuario
+  
 
 ### Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
+
+   * SIGA-DOC -  Melhora das mensagens ao cadastrar novo usuário (JFRJ-SR-2014/00207)
+
+   * SIGA-DOC -  Alteração para retirar vinculação ao documento pai na duplicação do documento (CJF-SR-2014/00222)
+ 
 
 
 > ## Versões em produção
