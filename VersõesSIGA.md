@@ -23,6 +23,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Vesão 3.12.0.2 (11/11/2014)
+
+  * HOTFIX: Reversão das alterações para transferência e arquivamento automáticos. 
+
 ### Vesão 3.12.0.1 (07/11/2014)
 
   * HOTFIX: Alteração para excluir marcas no arquivamento automático exceto a marca de Arquivo Corrente.
