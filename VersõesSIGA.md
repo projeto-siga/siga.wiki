@@ -18,8 +18,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
    * SIGA-GI -  Melhora das mensagens ao cadastrar novo usuário (JFRJ-SR-2014/00207)
 
    * SIGA-DOC -  Alteração para retirar vinculação ao documento pai na duplicação do documento (CJF-SR-2014/00222)
- 
-  * SIGA-SR - Novas funcionalidades
+   * SIGA-SR - Novas funcionalidades
       * Aplicação de ferramenta para ordenação e filtragem (jQuery dataTables) em diversas telas de listagem
       * Definição de vários itens/ações por designação
       * Recursos para gravação de solicitação como rascunho, com código temporário e sem todos os campos obrigatórios preenchidos
