@@ -31,7 +31,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
       * Inclusão dos Campos em texto livre Abrangência, Justificativa, Priorização de listas de prioridade
       * Interface para configuração de permissões por tipo na tela de edição de listas de prioridade
       * Retirada automática de listas de prioridade ao ser fechada ou cancelada uma solicitação
-Inclusão do botão + na listagem de solicitações, para exibição de modo ampliado, sem corte no teor e no último andamento
+      * Inclusão do botão + na listagem de solicitações, para exibição de modo ampliado, sem corte no teor e no último andamento
       * Exibição da prioridade da solicitação (de planejado a imediato) conforme os valores de gravidade, urgência e tendência informados no cadastro de solicitação
       * Busca de itens de configuração por similaridade (exemplo: siga-ex, siga-doc), no cadastro de solicitação
       * Associação de peso a pessoas/lotações no cadastro de item de configuração, a ser usado no cálculo da prioridade de uma solicitação
