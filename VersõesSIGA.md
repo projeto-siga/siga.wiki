@@ -19,7 +19,35 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
    * SIGA-DOC -  Alteração para retirar vinculação ao documento pai na duplicação do documento (CJF-SR-2014/00222)
  
-
+  * SIGA-SR - Novas funcionalidades
+      * Aplicação de ferramenta para ordenação e filtragem (jQuery dataTables) em diversas telas de listagem
+      * Definição de vários itens/ações por designação
+      * Recursos para gravação de solicitação como rascunho, com código temporário e sem todos os campos obrigatórios preenchidos
+      * Campo para se informar que o contato entre o cadastrante e o solicitante foi feito por um determinado interlocutor
+      * Campos para se informar a data e a hora e o meio (telefone, e-mail...) do contato inicial entre o interloturor/solicitante e o cadastrante
+      * Definição de tipo para os atributos
+      * Exibição da descrições dos atributos no cadastro de solicitação
+      * Possibilidade de se cadastrar várias pendências simultâneas por solicitação, exibidas numa lista de pendências à direita
+      * Reorganização da página de cadastro de solicitação
+      * Inclusão dos Campos em texto livre Abrangência, Justificativa, Priorização de listas de prioridade
+      * Interface para configuração de permissões por tipo na tela de edição de listas de prioridade
+      * Retirada automática de listas de prioridade ao ser fechada ou cancelada uma solicitação
+Inclusão do botão + na listagem de solicitações, para exibição de modo ampliado, sem corte no teor e no último andamento
+      * Exibição da prioridade da solicitação (de planejado a imediato) conforme os valores de gravidade, urgência e tendência informados no cadastro de solicitação
+      * Busca de itens de configuração por similaridade (exemplo: siga-ex, siga-doc), no cadastro de solicitação
+      * Associação de peso a pessoas/lotações no cadastro de item de configuração, a ser usado no cálculo da prioridade de uma solicitação
+      * Associação de gestores a um item de configuração
+      * Substituição do texto Criar Solicitação Filha por Escalonar
+      * Possibilidade de o atendente de uma solicitação filha criar uma "irmã"
+      * Permissão para o atendente da solicitação pai dar andamento nas solicitações filhas
+      * Estruturação da aplicação para as seguintes funcionalidades, que serão liberadas em breve:
+         * Exibição, num quadro à direita, do tempo decorrido no cadastramento/atendimento de uma solicitação
+         * Exibição resumida, num quadro à direita, das solicitações relacionadas à atual, com possibilidade de se filtrar ou listar de modo detalhado
+         * Juntada de solicitações
+         * Vinculação de solicitações
+         * Inclusão automática de solicitações em listas de prioridade
+         * Redefinição do prazo de atendimento de uma solicitação
+         * Cadastro de horário de atendimento de equipes
 
 > ## Versões em produção
 
