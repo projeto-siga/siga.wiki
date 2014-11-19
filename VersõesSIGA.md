@@ -12,8 +12,16 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   
+   * Sem lançamentos
 
-### Versão em testes (sigat) (release-3.12.1) (previsão para produção: 18/11/2014)
+### Versão em testes (sigat) (release-3.x.y) (previsão para produção: 02/12/2014)
+
+   * Sem lançamentos
+
+
+> ## Versões em produção
+
+### Vesão 3.13.0 (18/11/2014)
 
    * SIGA-GI -  Melhora das mensagens ao cadastrar novo usuário (JFRJ-SR-2014/00207)
 
@@ -47,8 +55,6 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
          * Inclusão automática de solicitações em listas de prioridade
          * Redefinição do prazo de atendimento de uma solicitação
          * Cadastro de horário de atendimento de equipes
-
-> ## Versões em produção
 
 ### Vesão 3.12.0.2 (11/11/2014)
 
