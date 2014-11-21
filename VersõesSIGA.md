@@ -14,10 +14,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   
    * Sem lançamentos
 
-### Versão em testes (sigat) (release-3.x.y) (previsão para produção: 02/12/2014)
+### Versão em testes (sigat) (release-3.14.0) (previsão para produção: 02/12/2014)
 
-   * Sem lançamentos
-
+   * Adequações no sistema para permitir que o documento possa ser assinado com login e senha sem necessidade de
+token
 
 > ## Versões em produção
 
