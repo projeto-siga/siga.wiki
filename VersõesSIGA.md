@@ -21,7 +21,11 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
-### Vesão 3.13.0 (18/11/2014)
+### Versão 3.13.0.1 (21/11/2014)
+
+   * XML - Correção de importação de XML
+
+### Versão 3.13.0 (18/11/2014)
 
    * SIGA-GI -  Melhora das mensagens ao cadastrar novo usuário (JFRJ-SR-2014/00207)
 
@@ -56,22 +60,22 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
          * Redefinição do prazo de atendimento de uma solicitação
          * Cadastro de horário de atendimento de equipes
 
-### Vesão 3.12.0.2 (11/11/2014)
+### Versão 3.12.0.2 (11/11/2014)
 
   * HOTFIX: Reversão das alterações para transferência e arquivamento automáticos. 
 
-### Vesão 3.12.0.1 (07/11/2014)
+### Versão 3.12.0.1 (07/11/2014)
 
   * HOTFIX: Alteração para excluir marcas no arquivamento automático exceto a marca de Arquivo Corrente.
 
-### Vesão 3.12.0 (04/11/2014)
+### Versão 3.12.0 (04/11/2014)
   * SIGA-DOC: Formulários em Freemarker podem buscar informações através de webservices
   * SIGA: alterações no cache de configurações para atualizar apenas configurações recentes
   * SIGA-DOC: Alterações para contemplar transferência e arquivamento automáticos em documentos inacessíveis. 
   * SIGA-CP: Inclusão de grants para SIGA e SIGA-WF no CP_COMPLEXO
   * SIGA-DOC: Possibilidade de assinar despachos (curtos) em lote - demanda priorizada Comitê Gestor 
 
-### Vesão 3.11.1.1 (23/10/2014)
+### Versão 3.11.1.1 (23/10/2014)
 
   * HOTFIX: Cosignatários não conseguiam acessar o link de assunatura do documento.
 
