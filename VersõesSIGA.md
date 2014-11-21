@@ -23,7 +23,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Versão 3.13.0.1 (21/11/2014)
 
-   * XML - Correção de importação de XML
+   * SIGA-SR - Correção de importação de XML
 
 ### Versão 3.13.0 (18/11/2014)
 
