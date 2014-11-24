@@ -6,7 +6,8 @@ Este documento é o ponto de partida para as informações relevante ao projeto 
 
 ## Esquema geral
 
-https://drive.google.com/uc?id=0B_WTuFAmL6ZEcG54aVpBX3hPSjQ&export=download&ext=img.png
+![](https://drive.google.com/uc?id=0B_WTuFAmL6ZEcG54aVpBX3hPSjQ&export=download&ext=img.png)
+
 
 ## Informações Gerais
 
