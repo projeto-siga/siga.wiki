@@ -19,7 +19,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
    * SIGA-DOC: Adequações no sistema para possibilitar que o documento possa ser assinado com login e senha sem necessidade de token
 
    * Siga-Sr:
-     * Possibilidade de definir um perfil como abrangência de uma designação, em adição aos escopos já disponíveis, como lotação e órgão
+     * Possibilidade de definir um perfil como abrangência de uma designação em adição aos escopos já disponíveis, como lotação e órgão
      * Envio de notificação para o atendente de uma solicitação quando uma das suas solicitações filhas é fechada
      * Inserção de campo na tela de criação de solicitação filha para definição manual do atendente, substituindo opcionalmente o atendente pré-designado
      * Opção de visualizar as movimentações das solicitações filhas ao se exibir o histórico de movimentações da solicitação principal
