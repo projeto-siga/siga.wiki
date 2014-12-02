@@ -14,7 +14,11 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   
    * Sem lançamentos
 
-### Versão em testes (sigat) (release-3.14.0) (previsão para produção: 02/12/2014)
+### Versão em testes (sigat) (release-3.14.1) (previsão para produção: 16/12/2014)
+
+> ## Versões em produção
+
+### Versão 3.14.0 (02/12/2014)
 
    * SIGA-DOC: Adequações no sistema para possibilitar que o documento possa ser assinado com login e senha sem necessidade de token
 
@@ -29,8 +33,6 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
    * Siga-Gc:
      * Recurso para inserir imagens na própria tela de criação/edição do conhecimento, sem necessidade do clique no OK e da troca de tela
      * Possibilidade de restringir visualização e edição de conhecimento a um perfil, além de a lotação e pessoa
-
-> ## Versões em produção
 
 ### Versão 3.13.0.3 (28/11/2014)
    * SIGA-DOC: Retorno da releitura da página ao alterar o destinatário
