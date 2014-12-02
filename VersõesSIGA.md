@@ -23,7 +23,9 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
      * Envio de notificação para o atendente de uma solicitação quando uma das suas solicitações filhas é fechada
      * Inserção de campo na tela de criação de solicitação filha para definição manual do atendente, substituindo opcionalmente o atendente pré-designado
      * Opção de visualizar as movimentações das solicitações filhas ao se exibir o histórico de movimentações da solicitação principal
+     * Criação do estado A Fechar, para indicar solicitações em andamento cujas filhas foram todas fechadas
      * Alterações estruturais e de interface
+
    * Siga-Gc:
      * Recurso para inserir imagens na própria tela de criação/edição do conhecimento, sem necessidade do clique no OK e da troca de tela
      * Possibilidade de restringir visualização e edição de conhecimento a um perfil, além de a lotação e pessoa
