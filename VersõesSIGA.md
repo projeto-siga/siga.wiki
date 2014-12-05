@@ -12,7 +12,8 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   
-   * SIGA-WF: Conversão para VRaptor
+   * SIGA-WF: Conversão para VRaptor;
+   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
 
 ### Versão em testes (sigat) (release-3.15.0) (previsão para produção: 16/12/2014)
 
