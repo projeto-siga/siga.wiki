@@ -24,12 +24,12 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
   * SIGA:    (não-visual) Possibilidade de configurar mais de um servidor de e-mail. 
 
-siga.properties no modo antigo (ainda funciona):
+Configure o siga.properties no modo antigo (ainda funciona):
 
 ```
 servidor.smtp=nome_servidor_email
 ```
-ou
+ou configure no modo novo:
 ```
 servidor.smtp.0=nome_servidor_email_0
 servidor.smtp.1=nome_servidor_email_1
