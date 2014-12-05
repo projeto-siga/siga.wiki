@@ -22,7 +22,19 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA-DOC: Possibilidade de autenticar um documento ou movimentação que foi assinado com senha. 
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
-  * 
+  * SIGA:    (não-visual) Possibilidade de configurar mais de um servidor de e-mail. 
+
+siga.properties no modo antigo (ainda funciona):
+
+```
+servidor.smtp=nome_servidor_email
+```
+ou
+```
+servidor.smtp.0=nome_servidor_email_0
+servidor.smtp.1=nome_servidor_email_1
+```
+
 
 > ## Versões em produção
 
