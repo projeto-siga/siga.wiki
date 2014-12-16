@@ -35,6 +35,18 @@ servidor.smtp.0=nome_servidor_email_0
 servidor.smtp.1=nome_servidor_email_1
 ```
 
+  * SiGA-SR:
+    * Recurso para definição de acordos de nível de serviço / operacional e seus respectivos requisitos e abrangências (prioridade, equipe atendente, solicitante, etc)
+    * Acréscimo de filtro na tela de listagem para busca de solicitações em descumprimento dos acordos configurados
+    * Inserção de uma área nas telas de atendimento e cadastramento para exibir o tempo decorrido de atendimento e o prazo
+    * Criação da contagem da página inicial "Fora do Prazo", referente a solicitações que já passaram do prazo previsto de atendimento
+    * Possibilidade de se escolher escalonar uma solicitação por meio de movimentação ou por solicitação filha
+    * Opção de fechar automaticamente a solicitação principal logo que todas as suas filhas sejam fechadas
+    * Permissão para definir, na criação de solicitação filha, um atendente alternativo ao configurado
+    * Exibição de movimentações de todo o contexto (solicitação principal + filhas) na histórico de eventos
+    * Recursos de juntada, desentranhamento e vinculação de solicitações
+    * Criação de tela para gerenciamento de conhecimentos independentemente de estarem ou não os itens e ações designados para uso
+    * Diversas alterações estruturais e de interface
 
 > ## Versões em produção
 
