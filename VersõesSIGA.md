@@ -16,7 +16,7 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
  
 
-### Versão em testes (sigat) (release-3.15.0) (previsão para produção: 16/12/2014)
+### Versão em testes (sigat) (release-3.x.y) (previsão para produção: sem previsão)
 
   * Sem lançamentos
 
