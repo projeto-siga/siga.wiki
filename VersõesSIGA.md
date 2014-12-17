@@ -12,16 +12,22 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 ### Releases futuros (develop) (sem previsão de lançamento) ##
   
-   * Sem lancamento. 
-   
+  * SIGA-WF: (não-visual)  Conversão para VRaptor;
+  * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
+ 
+
 ### Versão em testes (sigat) (release-3.15.0) (previsão para produção: 16/12/2014)
+
+  * Sem lançamentos
+
+> ## Versões em produção
+
+### Versão 3.15.0 (17/12/2014)
 
   * SIGA-DOC: Alteração para arquivamento automático de documentos pessoais pertencentes a servidores que saíram da instituição. 
   * SIGA-DOC: Alteração do nome do link Assinar Digitalmente para Assinar. 
   * SIGA-DOC: Alteração do nome do link Conferir Cópia para Autenticar. 
   * SIGA-DOC: Possibilidade de autenticar um documento ou movimentação que foi assinado com senha. 
-  * SIGA-WF: (não-visual)  Conversão para VRaptor;
-  * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
   * SIGA:    (não-visual) Possibilidade de configurar mais de um servidor de e-mail. 
 
 Configure o siga.properties no modo antigo (ainda funciona):
@@ -45,8 +51,6 @@ servidor.smtp.1=nome_servidor_email_1
     * Recursos de juntada, desentranhamento e vinculação de solicitações
     * Criação de tela para gerenciamento de conhecimentos independentemente de estarem ou não os itens e ações designados para uso
     * Diversas alterações estruturais e de interface
-
-> ## Versões em produção
 
 ### Versão 3.14.0 (02/12/2014)
 
