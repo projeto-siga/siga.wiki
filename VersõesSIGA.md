@@ -22,6 +22,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.1 (19/12/2014)
+
+  * SIGA-SR: pequenas correções
+
 ### Versão 3.15.0 (17/12/2014)
 
   * SIGA-DOC: Alteração para arquivamento automático de documentos pessoais pertencentes a servidores que saíram da instituição. 
