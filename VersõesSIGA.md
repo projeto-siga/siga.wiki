@@ -22,6 +22,14 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.4 (24/12/2014)
+
+  * SIGA-SR: pequenas correções
+
+### Versão 3.15.0.3 (23/12/2014)
+
+  * SIGA-SR: pequenas correções
+
 ### Versão 3.15.0.2 (22/12/2014)
 
   * SIGA-SR: pequenas correções
