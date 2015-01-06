@@ -22,6 +22,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.4 (06/01/2015)
+
+ * SIGA-SR: pequenas correções: alterada forma de acompanhamento para notificar pelo menos a abertura da solicitação para o solicitante. Criada configuração para restringir o acesso ao menu "Conhecimentos". E resolvendo o problema do botão Pesquisar, na popup de busca de item, que não filtrava por solicitação.
+
 ### Versão 3.15.0.4 (24/12/2014)
 
   * SIGA-SR: pequenas correções
