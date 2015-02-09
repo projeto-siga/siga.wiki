@@ -22,6 +22,10 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.8 (09/02/2015)
+
+ * CORPORATIVO: Inclusão de índice UNIQUE para CP_SERVICO.SIGLA_SERVICO
+
 ### Versão 3.15.0.7 (22/01/2015)
 
  * SIGA-SR: pequenas correções
