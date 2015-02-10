@@ -22,6 +22,11 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.9 (10/02/2015)
+ * SIGA-SR: 
+    * As designações passam a ser gravadas na solicitação e na movimentação; Passa a guardar também a pessoa e lotação que o cadastrante estava substituindo nessas tabelas (não-visual). 
+    * Acertando a ordenação do pessoaPosteriores para os projetos play. As ações passam a poder se repetir caso tenham atendentes diferentes, no momento da criação de uma solicitação ou no escalonamento.
+
 ### Versão 3.15.0.8 (09/02/2015)
 
  * CORPORATIVO: Inclusão de índice UNIQUE para CP_SERVICO.SIGLA_SERVICO
