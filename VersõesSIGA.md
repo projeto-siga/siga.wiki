@@ -22,6 +22,12 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.12 (20/02/2015)
+ * SIGA-DOC: Inclusão do botão voltar na tela de erro (CJF-SR-2014/00245)
+
+### Versão 3.15.0.11 (20/02/2015)
+ * SIGA-WF: Acerta relatório detalhado
+
 ### Versão 3.15.0.9 (10/02/2015)
  * SIGA-SR: 
     * As designações passam a ser gravadas na solicitação e na movimentação; Passa a guardar também a pessoa e lotação que o cadastrante estava substituindo nessas tabelas (não-visual). 
