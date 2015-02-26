@@ -22,6 +22,12 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
+### Versão 3.15.0.14 (26/02/2015)
+ * SIGA: Ajuste no script do modelo inicial 
+
+### Versão 3.15.0.13 (23/02/2015)
+ * SIGA-SR: ajustes
+
 ### Versão 3.15.0.12 (20/02/2015)
  * SIGA-DOC: Inclusão do botão voltar na tela de erro (CJF-SR-2014/00245)
 
