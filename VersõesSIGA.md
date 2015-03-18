@@ -22,7 +22,13 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões em produção
 
-### Versão 3.15.0.17 (03/03/2015)
+### Versão 4.0.3 (jboss6) (17/03/2015)
+ * SIGA: estabilização geral da versão
+
+### Versão 4.0.0 (jboss6) (27/02/2015)
+ * SIGA: lançamento da versão para uso no JBoss6
+
+### Versão 3.15.0.17 (jboss5) (03/03/2015)
  * SIGA-SR: ajustes 
 
 ### Versão 3.15.0.16 (27/02/2015)
