@@ -10,7 +10,7 @@ Esta página está divida nas seguintes seções:
 
 * [Versões futuras](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-futuras)
 * [Versões em testes](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-em-testes)
-* [Versões de produção](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-em-produ%C3%A7%C3%A3o)
+* [Versões de produção](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA#vers%C3%B5es-de-produ%C3%A7%C3%A3o)
 
 
 ***
