@@ -19,6 +19,13 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 ### Versão em testes (homologação jboss6) (release-4.0.4) (previsão para produção: 31/03/2015)
 
   * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
+
+Inclusão de properties:
+```
+#---- webservice com data da próxima data disponível
+siga.ex.prod.dje.servidor.dataDisponivel=
+```
+
   * SIGA-DOC: correção do cadastro de tipos de despacho
 
 
