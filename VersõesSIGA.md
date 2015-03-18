@@ -6,6 +6,15 @@ Esta página lista as principais características das versões do SIGA.
 
 Para obter as versões já compiladas clique [aqui](https://drive.google.com/folderview?id=0B_WTuFAmL6ZEempvcjlWUjlHRU0)
 
+Esta página está divida nas seguintes seções:
+
+* [Versões futuras](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/_edit#vers%C3%B5es-futuras)
+* [Versões em testes](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/_edit#vers%C3%B5es-em-testes)
+* [Versões de produção](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/_edit#vers%C3%B5es-em-produ%C3%A7%C3%A3o)
+
+
+***
+***
 ***
 
 > ## Versões futuras
@@ -15,8 +24,13 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
  
+***
+***
+***
 
-### Versão em testes (homologação jboss6) (release-4.0.4) (previsão para produção: 31/03/2015)
+> ## Versões em testes 
+
+### Homologação (jboss6) (release-4.0.4) (previsão para produção: 31/03/2015)
 
   * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
 
@@ -29,8 +43,11 @@ siga.ex.prod.dje.servidor.dataDisponivel=
   * SIGA-DOC: correção do cadastro de tipos de despacho
 
 
+***
+***
+***
 
-> ## Versões em produção
+> ## Versões de produção
 
 ### Versão 4.0.3.1 (jboss6) (18/03/2015)
  * SIGA-SR: correção na busca de solicitações
@@ -41,9 +58,9 @@ siga.ex.prod.dje.servidor.dataDisponivel=
 ### Versão 4.0.0 (jboss6) (27/02/2015)
  * SIGA: lançamento da versão para uso no JBoss6
 
-
 ***
-
+***
+***
 
 ### Versão 3.15.0.17 (jboss5) (03/03/2015)
  * SIGA-SR: ajustes 
