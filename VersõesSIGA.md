@@ -10,23 +10,33 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 
 > ## Versões futuras
 
-### Releases futuros (develop) (sem previsão de lançamento) ##
+### Releases futuros (versão 5) (sem previsão de lançamento) ##
   
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
  
 
-### Versão em testes (sigat) (release-3.x.y) (previsão para produção: sem previsão)
+### Versão em testes (homologação) (release-4.0.4) (previsão para produção: 31/03/2015)
 
-  * Sem lançamentos
+  * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
+  * SIGA-DOC: correção do cadastro de tipos de despacho
+
+
 
 > ## Versões em produção
+
+### Versão 4.0.3.1 (jboss6) (18/03/2015)
+ * SIGA-SR: correção na busca de solicitações
 
 ### Versão 4.0.3 (jboss6) (17/03/2015)
  * SIGA: estabilização geral da versão
 
 ### Versão 4.0.0 (jboss6) (27/02/2015)
  * SIGA: lançamento da versão para uso no JBoss6
+
+
+***
+
 
 ### Versão 3.15.0.17 (jboss5) (03/03/2015)
  * SIGA-SR: ajustes 
