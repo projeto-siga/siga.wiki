@@ -41,7 +41,17 @@ siga.ex.prod.dje.servidor.dataDisponivel=
 ```
 
   * SIGA-DOC: correção do cadastro de tipos de despacho
-
+  * Siga-Sr: 
+    * possibilidade de buscar solicitações por lista de prioridade
+    * correção na busca de solicitações filhas por sigla.
+    * restrição de associação de atributo com um item e/ou ação por órgão, assim como ocorria com a designação.
+    * exibição do histórico de classificações de uma solicitação no quadro à direita
+    * melhorias no layout da tela de listagem de solicitações
+    * substituição dos campos GUT pelo campo Prioridade, na tela de listagem de solicitações
+    * inclusão do recurso do calendário no campo Data de Criação, na tela de listagem de solicitações
+    * alteração da busca de solicitações por descrição para consultar também as movimentações
+    * correção no funcionamento do campo Interlocutor
+    * outras melhorias e correções de caráter técnico e/ou em telas de administração
 
 ***
 ***
