@@ -43,6 +43,7 @@ siga.ex.prod.dje.servidor.dataDisponivel=
   * SIGA-DOC: correção do cadastro de tipos de despacho
   * Siga-Sr: 
     * possibilidade de buscar solicitações por lista de prioridade
+    * inclusão do tipo de escalonamento "Dados insuficientes" e do tipo de pendência "aguardando resposta do usuário"
     * correção na busca de solicitações filhas por sigla.
     * restrição de associação de atributo com um item e/ou ação por órgão, assim como ocorria com a designação.
     * exibição do histórico de classificações de uma solicitação no quadro à direita
