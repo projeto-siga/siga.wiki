@@ -45,7 +45,7 @@ siga.ex.prod.dje.servidor.dataDisponivel=
     * possibilidade de buscar solicitações por lista de prioridade
     * inclusão do tipo de escalonamento "Dados insuficientes" e do tipo de pendência "aguardando resposta do usuário"
     * correção na busca de solicitações filhas por sigla.
-    * restrição de associação de atributo com um item e/ou ação por órgão, assim como ocorria com a designação.
+    * restrição por órgão de associação de atributo a item e/ou ação, assim como ocorria com a designação.
     * exibição do histórico de classificações de uma solicitação no quadro à direita
     * melhorias no layout da tela de listagem de solicitações
     * substituição dos campos GUT pelo campo Prioridade, na tela de listagem de solicitações
