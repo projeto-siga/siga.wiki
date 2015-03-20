@@ -79,7 +79,25 @@ Exemplo de cron:
     0 2 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -trf2
     0 4 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -url http://127.0.0.1/arquivo.xml
 
-
+# Exemplo simples de XML
+```
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<base orgaoUsuario="AM">
+<cargos>
+<cargo nome="ANALISTA JUDICIARIO" id="240001"/>
+</cargos>
+<funcoes>
+<funcao nome="ASSISTENTE I" id="3"/>
+</funcoes>
+<lotacoes>
+<lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" tipoLotacao="Unidade da Administração" /> 
+<lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" tipoLotacao="Unidade da Administração" /> 
+</lotacoes>
+<pessoas>
+<pessoa nome="ANGELICA" id="148238" funcaoConfianca="" email="angelica@teste.com.br" lotacao="8631" situacao="1" cargo="240001" matricula="32017" grauInstrucao="" tipoSanguineo="A+" naturalidade="SC" nacionalidade="BRASILEIRA" dtNascimento="17091976" sexo="F" cpf="67648659492" rua="" bairro="" cidade="" uf="" cep="" dtInicioExercicio="" atoNomeacao="" dtNomeacao="" dtAtoPublicacao="" dtPosse="" padraoReferencia="" rg="12345678-9" rgOrgao="DIC" rgUf="" rgDtExp="02072008" estCivil="" sigla="AHP" tipo="" />
+</pessoas>
+</base>
+```
 # Referências
 
 [Roteiro de Importação do XML](http://code.google.com/p/projeto-siga/downloads/detail?name=SIGA%20-%20Roteiro%20de%20Importa%C3%A7%C3%A3o.doc&can=2&q=)
