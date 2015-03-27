@@ -92,7 +92,13 @@ Você deve estar usando o Internet Explorer com versão 64 bits.
 
 1) Use uma versão do Internet Explorer 32 bits.
 2) Use um driver de 64 bits para o token
+3) Para computadores de 64 bits, remover a capicom do computador e reinstalar a versão mais recente.  Após a instalação é necessário registra-la.
 
+## Registrando a CAPICOM 
+  Para Registrar a capicom no computador, devemos executar os procedimentos abaixo:
+      - copiar o arquivo de %ProgramFiles%\Microsoft CAPICOM 2.1.0.2 SDK\lib\X86\capicom.dll para a pasta %WINDOWS%\SysWOW64( para a versão de 64 bits) ou %WINDOWS%\system32 ( para a versão de 32 bits)
+      - Abrir um prompt de comando em MODO ELEVADO e executar o comando: 
+               %WINDOWS%\SysWOW64\capicom.dll ( para a versão 64 bits ) ou %WINDOWS%\system32\capicom.dll ( para versão de 32 bits)
 ## Editor de texto não aparece ao editar documentos
 
 **Sintoma**
