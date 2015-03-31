@@ -577,7 +577,7 @@ A sessão do jboss está definida em 30 minutos.
 **Solução**
 
 Altere a seguinte configuração no jboss:
-
+```
    <!-- ==================== Default Session Configuration ================= -->
    <!-- You can set the default session timeout (in minutes) for all newly   -->
    <!-- created sessions by modifying the value below.                       -->
@@ -585,10 +585,13 @@ Altere a seguinte configuração no jboss:
    <session-config>
       <session-timeout>30</session-timeout>
    </session-config>
-
+```
  
+O arquivo está localizado em um desses diretórios:
+```
 JBoss 5: deployers/jbossweb.deployer/web.xml
 JBoss 4.3: deploy/jboss-web.deployer/conf/web.xml
+```
 
 Se quiser alterar para uma aplicação específica, altere o session-timeout no arquivo WEB-INF/web.xml
  
