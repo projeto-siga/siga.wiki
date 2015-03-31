@@ -30,9 +30,10 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões em testes 
 
-### Homologação (jboss6) (release-4.0.4) (previsão para produção: 31/03/2015)
+### Homologação (jboss6) (release-4.2.0) (previsão para produção: 14/04/2015)
 
- 
+ * SIGA: Recuperação de commits perdidos
+ * SIGA-DOC: solicitação de agendamento de matérias para o DJE permitirá a tentativa de agendamento para o dia seguinte (D+1).
 
 ***
 ***
