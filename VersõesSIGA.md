@@ -32,7 +32,17 @@ Esta página está divida nas seguintes seções:
 
 ### Homologação (jboss6) (release-4.0.4) (previsão para produção: 31/03/2015)
 
-  * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
+ 
+
+***
+***
+***
+
+> ## Versões de produção
+
+### Versão 4.1.0 (jboss6) (31/03/2015)
+
+ * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
 
 Inclusão de properties:
 ```
@@ -41,7 +51,8 @@ siga.ex.prod.dje.servidor.dataDisponivel=
 ```
 
   * SIGA-DOC: correção do cadastro de tipos de despacho
-  * Siga-Sr: 
+
+  * Siga-Sr: **(siga-sr ainda não está na produção devido a problemas que serão corrigidos em 06/04/2015)**
     * possibilidade de buscar solicitações por lista de prioridade
     * inclusão do tipo de escalonamento "Dados insuficientes" e do tipo de pendência "aguardando resposta do usuário"
     * correção na busca de solicitações filhas por sigla.
@@ -53,12 +64,6 @@ siga.ex.prod.dje.servidor.dataDisponivel=
     * alteração da busca de solicitações por descrição para consultar também as movimentações
     * correção no funcionamento do campo Interlocutor
     * outras melhorias e correções de caráter técnico e/ou em telas de administração
-
-***
-***
-***
-
-> ## Versões de produção
 
 ### Versão 4.0.3.1 (jboss6) (18/03/2015)
  * SIGA-SR: correção na busca de solicitações
