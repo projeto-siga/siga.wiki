@@ -562,3 +562,33 @@ Instale a [Capicom para Windows 8](https://docs.google.com/file/d/0B_WTuFAmL6ZER
 **Referência**
 
 http://support.microsoft.com/kb/2851628
+
+
+## O SIGA está pedindo para se logar novamente a cada 30 minutos
+
+**Sintoma**
+
+Após 30 minutos de inatividade o sistema pede login novamente.
+
+**Causa**
+
+A sessão do jboss está definida em 30 minutos.
+
+**Solução**
+
+Altere a seguinte configuração no jboss:
+
+   <!-- ==================== Default Session Configuration ================= -->
+   <!-- You can set the default session timeout (in minutes) for all newly   -->
+   <!-- created sessions by modifying the value below.                       -->
+
+   <session-config>
+      <session-timeout>30</session-timeout>
+   </session-config>
+
+ 
+JBoss 5: deployers/jbossweb.deployer/web.xml
+JBoss 4.3: deploy/jboss-web.deployer/conf/web.xml
+
+Se quiser alterar para uma aplicação específica, altere o session-timeout no arquivo WEB-INF/web.xml
+ 
