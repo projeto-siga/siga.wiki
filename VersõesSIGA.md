@@ -53,7 +53,7 @@ siga.ex.prod.dje.servidor.dataDisponivel=
 
   * SIGA-DOC: correção do cadastro de tipos de despacho
 
-  * Siga-Sr: **(siga-sr ainda não está na produção devido a problemas que serão corrigidos em 06/04/2015)**
+  * Siga-Sr: 
     * possibilidade de buscar solicitações por lista de prioridade
     * inclusão do tipo de escalonamento "Dados insuficientes" e do tipo de pendência "aguardando resposta do usuário"
     * correção na busca de solicitações filhas por sigla.
