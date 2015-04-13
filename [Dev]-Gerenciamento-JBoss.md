@@ -23,7 +23,7 @@ Acessar o servidor de desenvolvimento via SSH
 
 ## Gerenciamento de aplicações e recursos
 
-# Deploy
+### Deploy
 
 Deverá ser realizado via interface: ex: _http://nomedoserver:9990_
 
