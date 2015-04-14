@@ -7,7 +7,9 @@ O servidor Apache (ou Servidor HTTP Apache, em inglês: Apache HTTP Server, ou s
 
 O servidor é compatível com o protocolo HTTP versão 1.1. Suas funcionalidades são mantidas através de uma estrutura de módulos, permitindo inclusive que o usuário escreva seus próprios módulos — utilizando a API do software.
 
-Fonte: [Não faz parte do escopo deste documento descrever o processo de instalação do Apache. Neste documento vamos mostrar como foram feitas as configurações dos módulos utilizados no projeto Siga.
+Fonte: http://pt.wikipedia.org/wiki/Servidor_Apache 
+
+Não faz parte do escopo deste documento descrever o processo de instalação do Apache. Neste documento vamos mostrar como foram feitas as configurações dos módulos utilizados no projeto Siga.
 
 # Descrção do Ambiente
 
