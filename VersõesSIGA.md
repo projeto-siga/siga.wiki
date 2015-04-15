@@ -51,6 +51,11 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.0 (jboss6) (14/04/2015)
+
+ * SIGA: Recuperação de commits perdidos
+ * SIGA-DOC: solicitação de agendamento de matérias para o DJE permitirá a tentativa de agendamento para o dia seguinte (D+1).
+
 ### Versão 4.1.0 (jboss6) (31/03/2015)
 
  * SIGA-DOC: solicitação de publicação ao DJE consulta próxima data de publicação automaticamente ao sistema do TRF
