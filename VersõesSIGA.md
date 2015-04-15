@@ -9,6 +9,16 @@ Para obter as versões já compiladas clique [aqui](https://drive.google.com/fol
 Esta página está divida nas seguintes seções:
 
 * [Versões futuras](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-futuras)
+  * SIGA-Sr: 
+    * menus para seleção das colunas e detalhes a serem exibidos na listagem de solicitações
+    * salvamento da configuração da tela de listagem feita pelo usuário (ordenação e exibição/ocultação de colunas)
+    * envio de notificação por e-mail à equipe atendente quando é aberta ou escalonada solicitação destinada àquela equipe, desde que configurada a equipe para recebimento de notificação
+    * inclusão, na lista dos atendentes disponíveis dentro de uma lotação, das pessoas não lotadas ali mas que tenham permissão para substituição
+    * associação de prioridade (alta, média, planejada...) a solicitações por lista de prioridade, sendo cada prioridade representada por uma cor na tela de exibição das solicitações da lista
+    * inclusão de recurso para mover uma solicitação para uma determinada posição numa lista de prioridade
+    * reativação do recurso de inclusão automática de solicitações em listas de prioridade conforme o item, ação, equipe atendente, etc
+    * reestruturações não visuais nos recursos de listas de prioridade e de busca de solicitações
+    * correção de erros em listas de prioridade e em outras funcionalidades
 * [Versões em testes](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-em-testes)
 * [Versões de produção](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA#vers%C3%B5es-de-produ%C3%A7%C3%A3o)
 
