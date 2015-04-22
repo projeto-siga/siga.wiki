@@ -43,7 +43,7 @@ Esta página está divida nas seguintes seções:
     * reestruturações não visuais nos recursos de listas de prioridade e de busca de solicitações
     * correção de erros em listas de prioridade e em outras funcionalidades
 
- * Siga-wf: Permite que todos os usuários do setor executem a tarefa (JFRJ-SR-2015/03620 e JFRJ-SR-2014/00193)
+* Siga-wf: Permite que todos os usuários do setor executem a tarefa (JFRJ-SR-2015/03620 e JFRJ-SR-2014/00193)
 
 ***
 ***
