@@ -31,7 +31,15 @@ Esta página está divida nas seguintes seções:
 > ## Versões em testes 
 
 ### Homologação (jboss6) (release-4.2.1) (previsão para produção: 28/04/2015)
+  * Sem lançamentos
 
+***
+***
+***
+
+> ## Versões de produção
+
+### Versão 4.2.1 (jboss6) (28/04/2015)
   * SIGA-Sr: 
     * menus para seleção das colunas e detalhes a serem exibidos na listagem de solicitações
     * adição de coluna à tela de listagem para informar o prazo para atendimento
@@ -48,12 +56,6 @@ Esta página está divida nas seguintes seções:
     * correção de erros em listas de prioridade e em outras funcionalidades
 
 * Siga-wf: Permite que todos os usuários do setor executem a tarefa (JFRJ-SR-2015/03620 e JFRJ-SR-2014/00193)
-
-***
-***
-***
-
-> ## Versões de produção
 
 ### Versão 4.2.0 (jboss6) (14/04/2015)
 
