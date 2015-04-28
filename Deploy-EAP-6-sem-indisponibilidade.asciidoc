@@ -1,0 +1,40 @@
+. Fazer o upload de todos as aplicações para o Domain Controller
+. Parar o Domain Controller
+
+  root@atron# jboss-sigadoc stop
+  
+. Remover a comunicação da máquina *AROCS* do Jboss
+
+  root@atron# vim /opt/jboss/sigadoc/configuration/mgmt-users.properties
+  comentar a máquina arocs.
+  # arocs=XXXXX
+  
+. Start do Domain Controller
+
+  root@atron# jboss-sigadoc start
+
+TIP: No log devera mostrar apenas as máquinas *accelo* e *acadia* se conectando ao Domain Controller
+
+. Parar o jboss das máquinas *accelo* e *acadia*
+  
+  root@acadia# jboss stop
+  root@accelo# jboss stop
+  
+. Remover o deploy do server grupo e atribuir o novo para todas as instâncias
+. Subir todas instâncias
+
+  root@acadia# jboss start
+  root@accelo# jboss start
+
+. Parar o Domain Controller
+
+  root@atron# jboss-sigadoc stop
+  
+. Descomentar a linha *arocs* do *mgmt-users.properties*
+. Subir o Domain Controller
+
+  root@atron# jboss-sigadoc start
+  
+. Reiniciar o Jboss da arocs
+
+  root@arocs# jboss restart
