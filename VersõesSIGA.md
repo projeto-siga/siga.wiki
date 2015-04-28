@@ -34,12 +34,16 @@ Esta página está divida nas seguintes seções:
 
   * SIGA-Sr: 
     * menus para seleção das colunas e detalhes a serem exibidos na listagem de solicitações
+    * adição de coluna à tela de listagem para informar o prazo para atendimento
     * salvamento da configuração da tela de listagem feita pelo usuário (ordenação e exibição/ocultação de colunas)
     * envio de notificação por e-mail à equipe atendente quando aberta ou escalonada solicitação destinada àquela equipe, desde que configurada a equipe para recebimento de notificação
     * inclusão, na lista dos possíveis atendentes dentro de uma lotação, das pessoas que não fazem parte da lotação mas que possuem permissão de substituição
-    * associação de prioridade (alta, média, planejada...) a solicitações por lista de prioridade, sendo cada prioridade representada por uma cor na tela de exibição das solicitações da lista
+    * associação de prioridade (alta, média, planejada...) a solicitações por lista de prioridade, sendo cada prioridade representada por uma cor na tela de listagem e de exibição das solicitações da lista
     * inclusão de recurso para mover uma solicitação para uma determinada posição numa lista de prioridade
     * reativação do recurso de inclusão automática de solicitações em listas de prioridade conforme o item, ação, equipe atendente, etc
+    * possibilidade de alterar a prioridade da solicitação em cada etapa do atendimento
+    * alteração nas opções disponíveis no campo Gravidade e ocultação dos campos Tendência e Urgência
+    * exibição da coluna Atendente no histórico de movimentações independente de estar marcada a caixa Mais Detalhes
     * reestruturações não visuais nos recursos de listas de prioridade e de busca de solicitações
     * correção de erros em listas de prioridade e em outras funcionalidades
 
