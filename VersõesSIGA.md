@@ -30,7 +30,7 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões em testes 
 
-### Homologação (jboss6) (release-4.2.1) (previsão para produção: 28/04/2015)
+### Homologação (jboss6) (release-4.x.x) (previsão para produção: 28/04/2015)
   * Sem lançamentos
 
 ***
