@@ -30,8 +30,8 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões em testes 
 
-### Homologação (jboss6) (release-4.x.x) (previsão para produção: 28/04/2015)
-  * Sem lançamentos
+### Homologação (jboss6) (release-4.2.2) (previsão para produção: 12/05/2015)
+  * SIGA: Correção da página de monitoramento (testes.action) do siga
 
 ***
 ***
