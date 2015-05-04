@@ -39,6 +39,13 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.1.2 (jboss6) (04/05/2015)
+  * SIGA-SR: Pequenas correções
+  * SIGA-WF: Correção de Nullpointer Exception
+
+### Versão 4.2.1.1 (jboss6) (04/05/2015)
+  * SIGA-SR: Pequenas correções
+
 ### Versão 4.2.1 (jboss6) (28/04/2015)
   * SIGA-Sr: 
     * menus para seleção das colunas e detalhes a serem exibidos na listagem de solicitações
