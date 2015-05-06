@@ -23,6 +23,10 @@ Os seguintes arquivos precisam ser alterados:
   * No assistente de exportação escolha a opção X.509 codificado na base 64 (*.cer)
   * Prossiga até obter o arquivo com a extensão *.cer
 
+## No site da própria autoridade certificadora
+
+ Normalmente, as autoridades certificadoras disponibilizam seus certificados diretamente em seus sites. Basta baixá-los no formato base 64 e seguir o procedimento abaixo.
+
 # Alterando o código
 
   * Abra o arquivo do certificado em base 64 no bloco de notas e você terá algo assim:
