@@ -1,9 +1,9 @@
 # Gerenciando JBoss em modo Domain
 
-# Conectar-se ao CLI
+## Conectar-se ao CLI
 `jboss-sigadoc cli`
 
-# Visualizar logs
+## Visualizar logs
 Os logs estão no diretório: `/var/log/jboss/`
 
 Comando para visualizar o Host Controller Log:
@@ -17,7 +17,7 @@ Comando para visualizar o server log:
 Ex: `jboss log sigadoc-server01`
 
 
-# Deploy com indisponibilidade do sistema
+## Deploy com indisponibilidade do sistema
 
 * Acessar o JBoss pela interface gráfica
 * Acessar *Manage Deployments* no menu *Runtime*
@@ -36,7 +36,7 @@ selecionar o botão "Assign" e atribuir para o grupo em questão.
 * Caso ocorra falha, reabilite o antigo, através do botão *En/Disable* do menu *SERVER GROUPS*.
 
 
-# Deploy sem indisponibilidade
+## Deploy sem indisponibilidade
 
 * Fazer o upload de todos as aplicações para o Domain Controller
 * Parar o Domain Controller
