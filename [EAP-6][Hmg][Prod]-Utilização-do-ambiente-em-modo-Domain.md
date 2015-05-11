@@ -41,43 +41,43 @@ selecionar o botão "Assign" e atribuir para o grupo em questão.
 * Fazer o upload de todos as aplicações para o Domain Controller
 * Parar o Domain Controller
 
-`root@atron# jboss-sigadoc stop`
+`root@domaincontroller# jboss-sigadoc stop`
   
-* Remover a comunicação da máquina *AROCS* do Jboss
+* Remover a comunicação da máquina *hostcontroller1* do Jboss
 
-`root@atron# vim /opt/jboss/sigadoc/configuration/mgmt-users.properties`
+`root@domaincontroller# vim /opt/jboss/sigadoc/configuration/mgmt-users.properties`
 
-* comentar a máquina arocs.
+* comentar a máquina hostcontroller1.
 
-`# arocs=XXXXX`
+`# hostcontroller1=XXXXX`
   
 * Start do Domain Controller
 
-`root@atron# jboss-sigadoc start`
+`root@domaincontroller# jboss-sigadoc start`
 
-TIP: No log devera mostrar apenas as máquinas *accelo* e *acadia* se conectando ao Domain Controller
+TIP: No log devera mostrar apenas as máquinas *hostcontroller2* e *hostcontroller3* se conectando ao Domain Controller
 
-* Parar o jboss das máquinas *accelo* e *acadia*
+* Parar o jboss das máquinas *hostcontroller2* e *hostcontroller3*
 
-`root@acadia# jboss stop`
-`root@accelo# jboss stop`
+`root@hostcontroller3# jboss stop`
+`root@hostcontroller2# jboss stop`
   
 * Remover o deploy do server grupo e atribuir o novo para todas as instâncias
 * Subir todas instâncias
 
-`root@acadia# jboss start`
-`root@accelo# jboss start`
+`root@hostcontroller3# jboss start`
+`root@hostcontroller2# jboss start`
 
 * Parar o Domain Controller
 
-`root@atron# jboss-sigadoc stop`
+`root@domaincontroller# jboss-sigadoc stop`
   
-* Descomentar a linha *arocs* do *mgmt-users.properties*
+* Descomentar a linha *hostcontroller1* do *mgmt-users.properties*
 * Subir o Domain Controller
 
-`root@atron# jboss-sigadoc start`
+`root@domaincontroller# jboss-sigadoc start`
   
-* Reiniciar o Jboss da arocs
+* Reiniciar o Jboss da hostcontroller1
 
-`root@arocs# jboss restart`
+`root@hostcontroller1# jboss restart`
 
