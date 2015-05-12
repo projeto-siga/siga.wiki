@@ -112,17 +112,37 @@ Removendo imagem siga/webserver:build-00002...OK
 Imagem siga/webserver:build-00002 removida com sucesso!
 ```
 ---
-## Gerenciamento de configurações do Apache HTTP Server
-### Adicionando novo contexto as configurações do Apache
+### Adicionando arquivos a imagens
+Para adicionar um ou mais arquivos a uma imagem é preciso gerar uma nova imagem. Para tanto alguns passos devem ser seguidos.
 
-1. Editar o arquivo de configuração do serviço Apache HTTP.
-2. Caso seja um *novo* arquivo de configuração:
-  1. Copiar o arquivo para o diretório de repositório de arquivos de configuração para o ambiente SIGA Web /opt/docker/build/siga-webserver-standalone).
+1. Colocar o arquivo desejado na estrutura de diretório desejada.
+  * `/opt/docker/build/siga-appserver-standalone` para ambiente JBoss EAP (appserver)
+  * `/opt/docker/build/siga-webserver-standalone` para ambiente Apache HTTP (webserver)
+2. Verificar se o arquivo Dockerfile do ambiente desejado contém a instrução de cópia do arquivo desejado para dentro da imagem.
+3. Executar o comando `sigaDocker build` para o ambiente desejado.
+
+Este procedimento também é válido para substituição de arquivos em uma imagem e pode ser utilizado, por exemplo, nas seguintes situações:
+
+**==> Karina, avalie se é preciso estes exemplos ou se somente o que está acima já é suficiente.**
+
+* Adicionar novo contexto as configurações do Apache HTTP para o serviço Siga DOC
+  1. Editar o arquivo de configuração do serviço Apache HTTP, localizado em /opt/docker/build/siga-webserver-standalone/etc/httpd/conf.d/sigadoc.conf.
   2. Verificar se o arquivo com as configurações de novo contexto será copiado para a imagem a ser gerada.
-    * Dentro do arquivo /opt/docker/build/siga-webserver-standalone/Dockerfile deve existir uma linha similar a abaixo para novo arquivo adicionado:
-    ```
-    COPY etc/httpd/conf.d/novoarquivo.conf /etc/httpd/conf.d/novoarquivo.conf
-    ```
-3. Criar uma nova imagem para o ambiente SIGA Web utilizando o comando `sigaDocker build`.
+    * Dentro do arquivo /opt/docker/build/siga-webserver-standalone/Dockerfile deve existir a linha:
+
+      ```
+      COPY etc/httpd/conf.d/sigadoc.conf /etc/httpd/conf.d/sigadoc.conf
+      ```
+  3. Criar uma nova imagem para o ambiente SIGA Web utilizando o comando `sigaDocker build web`.
+
+* Alterando configurações do serviço JBoss EAP
+  1. Editar o arquivo de configuração do JBoss EAP: /opt/docker/build/siga-appserver-standalone/opt/jboss/sigadoc/configuration/standalone.xml.
+  2. Verificar se o arquivo com as configurações de novo contexto será copiado para a imagem a ser gerada.
+    * Dentro do arquivo /opt/docker/build/siga-appserver-standalone/Dockerfile deve existir a linha:
+
+      ```
+      COPY opt/jboss/sigadoc/configuration/standalone.xml /opt/jboss/sigadoc/configuration/standalone.xml
+      ```
+  3. Criar uma nova imagem para o ambiente SIGA Web utilizando o comando `sigaDocker build app`.
 
 ---
