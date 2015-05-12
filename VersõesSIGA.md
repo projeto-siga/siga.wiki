@@ -32,6 +32,9 @@ Esta página está divida nas seguintes seções:
 
 ### Homologação (jboss6) (release-4.2.2) (previsão para produção: 12/05/2015)
   * SIGA: Correção da página de monitoramento (testes.action) do siga
+  * SIGA-WF: Correção das designações em raias
+  * SIGA-WF: Correção da url de upload de processos
+  * SIGA-WF: Ajuste na designação em procedimentos com raias
 
 ***
 ***
