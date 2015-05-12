@@ -124,4 +124,5 @@ Imagem siga/webserver:build-00002 removida com sucesso!
     COPY etc/httpd/conf.d/novoarquivo.conf /etc/httpd/conf.d/novoarquivo.conf
     ```
 3. Criar uma nova imagem para o ambiente SIGA Web utilizando o comando `sigaDocker build`.
+
 ---
