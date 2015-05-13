@@ -123,9 +123,7 @@ Para adicionar um ou mais arquivos a uma imagem é preciso gerar uma nova imagem
 
 Este procedimento também é válido para substituição de arquivos em uma imagem e pode ser utilizado, por exemplo, nas seguintes situações:
 
-**==> Karina, avalie se é preciso estes exemplos ou se somente o que está acima já é suficiente.**
-
-* Adicionar novo contexto as configurações do Apache HTTP para o serviço Siga DOC
+#### Adicionar novo contexto as configurações do Apache HTTP para o serviço Siga DOC
   1. Editar o arquivo de configuração do serviço Apache HTTP, localizado em /opt/docker/build/siga-webserver-standalone/etc/httpd/conf.d/sigadoc.conf.
   2. Verificar se o arquivo com as configurações de novo contexto será copiado para a imagem a ser gerada.
     * Dentro do arquivo /opt/docker/build/siga-webserver-standalone/Dockerfile deve existir a linha:
@@ -135,7 +133,7 @@ Este procedimento também é válido para substituição de arquivos em uma imag
       ```
   3. Criar uma nova imagem para o ambiente SIGA Web utilizando o comando `sigaDocker build web`.
 
-* Alterando configurações do serviço JBoss EAP
+#### Alterando configurações do serviço JBoss EAP
   1. Editar o arquivo de configuração do JBoss EAP: /opt/docker/build/siga-appserver-standalone/opt/jboss/sigadoc/configuration/standalone.xml.
   2. Verificar se o arquivo com as configurações de novo contexto será copiado para a imagem a ser gerada.
     * Dentro do arquivo /opt/docker/build/siga-appserver-standalone/Dockerfile deve existir a linha:
