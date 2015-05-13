@@ -90,7 +90,7 @@ f91ce747220b  siga/webserver:build-00006  "/usr/sbin/httpd -D 3 seconds ago Up 2
 
 Digite o(s) CONTAINER(S) ID(S) que deseja remover (Q = Quit): f91ce747220b
 
-Contêiner ba1b5a681182 removido com sucesso!
+Contêiner f91ce747220b removido com sucesso!
 ```
 ---
 ### Removendo uma imagem
