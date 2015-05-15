@@ -32,7 +32,7 @@ Esta página está divida nas seguintes seções:
 
 ### Homologação (jboss6) (release-4.2.3) (previsão para produção: 25/05/2015)
 
-  * Sem lançamentos
+  * SIGA-DOC: Correção da funcionalidade da transferência de documentos com data de retorno. Quando um documento com prazo para devolução é juntado a outro documento antes de ser devolvido, o sistema atualiza as marcas no documento juntado, eliminando as marcas que indicam pendências de devolução.
 
 ***
 ***
