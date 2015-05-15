@@ -40,6 +40,18 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.2.4 (jboss6) (15/05/2015)
+  * SIGA-DOC: Corrige problema de alteracao orgao ao editar o documento
+
+### Versão 4.2.2.3 (jboss6) (14/05/2015)
+  * SIGA: Altera a verificação do cookie na conversação com o picketlink
+
+### Versão 4.2.2.2 (jboss6) (13/05/2015)
+  * SIGA: Ajusta passagem do parâmetro matricula na caixa de pesquisa de documentos
+
+### Versão 4.2.2.1 (jboss6) (13/05/2015)
+  * SIGA: Liberação no picket link das urls de busca
+
 ### Versão 4.2.2 (jboss6) (12/05/2015)
   * SIGA: Correção da página de monitoramento (testes.action) do siga
   * SIGA-DOC: Correção da caixa de pesquisa de documentos
