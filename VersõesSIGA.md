@@ -30,15 +30,22 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões em testes 
 
-### Homologação (jboss6) (release-4.2.3) (previsão para produção: 25/05/2015)
+### Homologação (jboss6) (release-4.2.4) (previsão para produção: 09/06/2015)
 
-  * SIGA-DOC: Correção da funcionalidade da transferência de documentos com data de retorno. Quando um documento com prazo para devolução é juntado a outro documento antes de ser devolvido, o sistema atualiza as marcas no documento juntado, eliminando as marcas que indicam pendências de devolução.
+  * Sem lançamentos
 
 ***
 ***
 ***
 
 > ## Versões de produção
+
+### Versão 4.2.3 (jboss6) (26/05/2015)
+  * SIGA-DOC: Correção da funcionalidade da transferência de documentos com data de retorno. Quando um documento com prazo para devolução é juntado a outro documento antes de ser devolvido, o sistema atualiza as marcas no documento juntado, eliminando as marcas que indicam pendências de devolução.
+  * SIGA-DOC: Correção funcionalidade de transferência de documentos com data de retorno;
+  * SIGA: Corrige exibição do número da versão na página inicial;
+  * SIGA-PP: Correção na inclusão de peritos.
+
 
 ### Versão 4.2.2.4 (jboss6) (15/05/2015)
   * SIGA-DOC: Corrige problema de alteracao orgao ao editar o documento
