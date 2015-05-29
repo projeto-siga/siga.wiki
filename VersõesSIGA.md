@@ -40,6 +40,12 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.3.1 (jboss6) (29/05/2015)
+  * SIGA-DOC: verificação de movimentacões canceladas ao tratar transferência com retorno.
+
+### Versão 4.2.3.1 (jboss6) (28/05/2015)
+  * Inclusão de commits faltantes
+
 ### Versão 4.2.3 (jboss6) (26/05/2015)
   * SIGA-DOC: Correção da funcionalidade da transferência de documentos com data de retorno. Quando um documento com prazo para devolução é juntado a outro documento antes de ser devolvido, o sistema atualiza as marcas no documento juntado, eliminando as marcas que indicam pendências de devolução.
   * SIGA-DOC: Correção funcionalidade de transferência de documentos com data de retorno;
