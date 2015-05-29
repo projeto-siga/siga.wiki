@@ -40,7 +40,7 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
-### Versão 4.2.3.1 (jboss6) (29/05/2015)
+### Versão 4.2.3.2 (jboss6) (29/05/2015)
   * SIGA-DOC: verificação de movimentacões canceladas ao tratar transferência com retorno.
 
 ### Versão 4.2.3.1 (jboss6) (28/05/2015)
