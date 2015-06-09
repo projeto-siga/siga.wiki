@@ -40,6 +40,9 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.3.3 (jboss6) (02/06/2015)
+  * SIGA: Correção da caixa de pesquisa
+
 ### Versão 4.2.3.2 (jboss6) (29/05/2015)
   * SIGA-DOC: verificação de movimentacões canceladas ao tratar transferência com retorno.
 
