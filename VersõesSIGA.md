@@ -40,6 +40,12 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.3.5 (jboss6) (09/06/2015)
+  * SIGA-SR: apenas Central deve escalonar via solicitacao filha por default (configuravel)
+
+### Versão 4.2.3.4 (jboss6) (09/06/2015)
+  * SIGA-DOC: Correção de modelo
+
 ### Versão 4.2.3.3 (jboss6) (02/06/2015)
   * SIGA: Correção da caixa de pesquisa
 
