@@ -40,6 +40,13 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.3.7 (jboss6) (18/06/2015)
+  * SIGA-SR: criada restrição para "Reabrir" uma solicitação, caso a lotação atendente esteja extinta.
+  * SIGA-DOC: SIGA-DOC: Usa a data atual do servidor em vez da data da movimentacão durante a assinatura (JFRJ-SR-2015/10834 e outros). 
+
+### Versão 4.2.3.6 (jboss6) (12/06/2015)
+  * SIGA-SR: permite escolher local independente do orgao
+
 ### Versão 4.2.3.5 (jboss6) (09/06/2015)
   * SIGA-SR: apenas Central deve escalonar via solicitacao filha por default (configuravel)
 
