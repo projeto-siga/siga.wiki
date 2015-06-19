@@ -435,7 +435,7 @@ ALTER TRIGGER SIGA.EX_DOCUMENTO_BLOCK ENABLE;
 ```
 
 
-=== Selecionar todas as lotações na hierarquia  ===
+###  Selecionar todas as lotações na hierarquia
 ```
 select *
 from corporativo.dp_lotacao
