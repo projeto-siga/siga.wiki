@@ -433,3 +433,14 @@ CREATE SEQUENCE  SIGA.EX_DOCUMENTO_SEQ  MINVALUE 1 MAXVALUE 99999999999999999999
 
 ALTER TRIGGER SIGA.EX_DOCUMENTO_BLOCK ENABLE;
 ```
+
+
+=== Selecionar todas as lotações na hierarquia  ===
+```
+select *
+from corporativo.dp_lotacao
+connect by prior dp_lotacao.id_lotacao = ID_LOTACAO_PAI
+start with id_lotacao_pai = 19499
+union select * from corporativo.dp_lotacao where id_lotacao = 19499;
+
+```
