@@ -40,6 +40,9 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.3.8 (jboss6) (23/06/2015)
+  * SIGA-DOC: Alteração no modelo de Relação de Parentesco.
+
 ### Versão 4.2.3.7 (jboss6) (18/06/2015)
   * SIGA-SR: criada restrição para "Reabrir" uma solicitação, caso a lotação atendente esteja extinta.
   * SIGA-DOC: SIGA-DOC: Usa a data atual do servidor em vez da data da movimentacão durante a assinatura (JFRJ-SR-2015/10834 e outros). 
