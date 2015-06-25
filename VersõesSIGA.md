@@ -23,6 +23,11 @@ Esta página está divida nas seguintes seções:
   
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
+
+  * OBSERVAÇÕES DE IMPLANTAÇÃO:
+  - Os órgãos que possuem cópia do banco de produção da SJRJ deve executar o seguinte script antes de migrar para a versão 5 do SIGA:
+    ```delete from corporativo.cp_configuracao where ID_TP_CONFIGURACAO is null;```
+
  
 ***
 ***
