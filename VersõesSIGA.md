@@ -45,6 +45,15 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.1 (jboss6) (30/06/2015)
+  * SIGA-DOC: Corrige NPE no formulário de Contratos: Atesto de Serviços com Frequência.
+
+### Versão 4.2.4.0 (jboss6) (25/06/2015)
+  * SIGA-SR: Corrige erro ao atribuir solicitacao para atendente especifico.
+
+### Versão 4.2.3.9 (jboss6) (23/06/2015)
+  * SIGA-SR: Substitui Em Andamento por Ativo e  deixa pendente ao criar sol filha
+
 ### Versão 4.2.3.8 (jboss6) (23/06/2015)
   * SIGA-DOC: Alteração no modelo de Relação de Parentesco.
 
