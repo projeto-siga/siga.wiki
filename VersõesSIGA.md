@@ -45,6 +45,9 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.2 (jboss6) (08/07/2015)
+  * SIGA-SR: Corrige acordo que estava sendo automaticamente copiado para as solicitações filhas
+
 ### Versão 4.2.4.1 (jboss6) (30/06/2015)
   * SIGA-DOC: Corrige NPE no formulário de Contratos: Atesto de Serviços com Frequência.
 
