@@ -45,6 +45,9 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.3 (jboss6) (08/07/2015)
+  * SIGA-CP-SINC: Corrige finalizacao fazendo shutdown do cache e nao utiliza cache persistente em disco
+
 ### Versão 4.2.4.2 (jboss6) (08/07/2015)
   * SIGA-SR: Corrige acordo que estava sendo automaticamente copiado para as solicitações filhas
 
