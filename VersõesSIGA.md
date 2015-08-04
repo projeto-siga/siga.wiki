@@ -21,6 +21,8 @@ Esta página está divida nas seguintes seções:
 
 ### Releases futuros (versão 5) (sem previsão de lançamento) ##
   
+  * SIGA-GC: (não-visual)  Melhor integração com Siga-SR, preservando a o link entre conhecimentos e itens/ações mesmo quando os nomes são alterados;
+  * SIGA-WF: (não-visual)  Aceita a designação sem restrições de hierarquia;
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
 
