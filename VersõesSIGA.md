@@ -47,6 +47,9 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.4 (jboss6) (13/08/2015)
+  * SIGA-WF: Corrige erro Array Out of bounds ao transferir tarefas
+
 ### Versão 4.2.4.3 (jboss6) (08/07/2015)
   * SIGA-CP-SINC: Corrige finalizacao fazendo shutdown do cache e nao utiliza cache persistente em disco
 
