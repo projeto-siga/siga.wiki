@@ -30,7 +30,7 @@ Esta página está divida nas seguintes seções:
   - Os órgãos que possuem cópia do banco de produção da SJRJ deve executar o seguinte script antes de migrar para a versão 5 do SIGA:
     ```delete from corporativo.cp_configuracao where ID_TP_CONFIGURACAO is null;```
 
-  - Inclusão de properties no standalone.xml:
+  - Inclusão de properties no standalone.xml: **ATENÇÃO: trocar {colocar-ip-maquina-apache:porta} na primeira linha**
 ```
   <property name="gcservice.endpoint" value="http://{colocar-ip-maquina-apache:porta}/sigagc/servicos/GcService?wsdl"/>
   <property name="gcservice.qname" value="http://impl.service.gc.siga.jfrj.gov.br/"/>
