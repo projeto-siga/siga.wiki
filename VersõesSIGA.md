@@ -37,6 +37,9 @@ Esta página está divida nas seguintes seções:
   <property name="gcservice.servicename" value="GcService"/>
 ```
  
+ #### CASO EXISTA AMBIENTE CANÁRIO:
+
+ - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
 ***
 ***
 ***
