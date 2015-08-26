@@ -23,11 +23,11 @@ Ex: `jboss log sigadoc-server01`
 * Acessar *Manage Deployments* no menu *Runtime*
 * Selecionar o botão *Add*
 * Efetuar o upload do novo arquivo de deploy. Durante o upload aparecerá uma tela com dois campos, *name* e *runtime-name*, o campo *name* deverá ser preenchido obedecendo o padrão: 
-*ddMMyy-nomedodeploy.war* ou *versão-nomedodeploy.war*
+*nomedodeploy-yyyyMMdd* ou *nomedodeploy-versão*
 
-  dd - dia, MM - mês,  yy - ano
+  dd - dia, MM - mês,  yyyy - ano
 
-  Exemplo: Para um deploy realizado no dia 30/05/2015 da aplicação sigaex.war ficaria: 300315-sigaex.war
+  Exemplo: Para um deploy realizado no dia 30/05/2015 da aplicação sigaex.war ficaria: sigaex-20150330
 
 * Selecionar a aba *SERVER GROUPS* e então o grupo em que deseja que o deploy seja feito. 
 * Selecionar o deploy e clicar no botão *En/Disable*.  Isso fará com o que a aplicação seja desabilitada.
