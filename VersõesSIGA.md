@@ -26,6 +26,7 @@ Esta página está divida nas seguintes seções:
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
   * SIGA-WF: (não-visual) Permite download do process definition.
+  * SIGA-DOC: Nova “origem” para tratar documentos capturados pelo protocolo centralizado
 
   #### OBSERVAÇÕES DE IMPLANTAÇÃO:
   - Os órgãos que possuem cópia do banco de produção da SJRJ deve executar o seguinte script antes de migrar para a versão 5 do SIGA:
@@ -38,6 +39,10 @@ Esta página está divida nas seguintes seções:
   <property name="gcservice.servicename" value="GcService"/>
 ```
  
+- Necessário atualizar o banco de dados 
+ * [SIGA_UTF8_V29_0__Description.sql](https://github.com/projeto-siga/siga/blob/vraptor/siga-ex/src/main/resources/db/migration/SIGA_UTF8_V29_0__Description.sql)
+ * [SIGA_UTF8_V30_0__Description.sql](https://github.com/projeto-siga/siga/blob/vraptor/siga-ex/src/main/resources/db/migration/SIGA_UTF8_V30_0__Description.sql)
+
 #### CASO EXISTA AMBIENTE CANÁRIO:
 
  - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
