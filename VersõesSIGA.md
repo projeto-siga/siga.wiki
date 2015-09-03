@@ -19,8 +19,18 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões futuras
 
-### Releases futuros (versão 5) (sem previsão de lançamento) ##
-  
+### Releases futuros (versão 5.0.0) (sem previsão de lançamento) ##
+   
+ * Sem lançamentos
+
+***
+***
+***
+
+> ## Versões em testes 
+
+### Homologação (jboss6) (5.0.0-alfa) (previsão para produção: sem previsão)
+
   * SIGA-GC: (não-visual)  Melhor integração com Siga-SR, preservando a o link entre conhecimentos e itens/ações mesmo quando os nomes são alterados;
   * SIGA-WF: (não-visual)  Aceita a designação sem restrições de hierarquia;
   * SIGA-WF: (não-visual)  Conversão para VRaptor;
@@ -47,15 +57,6 @@ Esta página está divida nas seguintes seções:
 
  - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
 
-***
-***
-***
-
-> ## Versões em testes 
-
-### Homologação (jboss6) (release-4.2.4) (previsão para produção: 09/06/2015)
-
-  * Sem lançamentos
 
 ***
 ***
