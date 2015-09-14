@@ -36,7 +36,9 @@ Informações básicas sobre a implantação no Oracle Database.
           TMOD = TSEG / NDOC = 83.867.759 KB / 519.893 ~= 158KB.
 
 Tabela de ocupação anual estimada do SIGA-DOC 
+
 ```
+
 ||**ANO**||**Documentos**||**Ocupção no ano(KB)**||**Acumulado(KB)**||**Cescimento %**|| 
 ||2006||3.794||599.452||0||0||      
 ||2007||46.086||7.281.588||599.452||1.215%||  
@@ -46,6 +48,7 @@ Tabela de ocupação anual estimada do SIGA-DOC
 ||2011||147.652||23.331.860||58.932.894 ||40%||
 
 ```
+
 - Número de usuários:
 
          Dos 6.182 usuários cadastrados, 4.582 já utilizaram o sistema.
