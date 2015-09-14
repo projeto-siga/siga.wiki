@@ -19,12 +19,12 @@ Informações básicas sobre a implantação no Oracle Database.
 - **Qual o volume inicial, taxa de crescimento anual e número de usuários?**
 
 - Volume de um banco inicial com as tabelas de código:
-       
+```       
 ||**SCHEMA**||**Ocupação(MB)**|| 
 ||CORPORATIVO||            9,4 ||
 ||SIGA||            9,6 ||
 ||SIGAWF||            7,9 ||
-
+`` 
 - Crescimento:
          
          Crescimento com base na data de registro dos documentos para o cálculo de ocupação:
