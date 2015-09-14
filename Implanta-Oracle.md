@@ -19,12 +19,14 @@ Informações básicas sobre a implantação no Oracle Database.
 - **Qual o volume inicial, taxa de crescimento anual e número de usuários?**
 
 - Volume de um banco inicial com as tabelas de código:
+
 ```       
 ||**SCHEMA**||**Ocupação(MB)**|| 
 ||CORPORATIVO||            9,4 ||
 ||SIGA||            9,6 ||
 ||SIGAWF||            7,9 ||
-`` 
+```
+
 - Crescimento:
          
          Crescimento com base na data de registro dos documentos para o cálculo de ocupação:
@@ -38,7 +40,6 @@ Informações básicas sobre a implantação no Oracle Database.
 Tabela de ocupação anual estimada do SIGA-DOC 
 
 ```
-
 ||**ANO**||**Documentos**||**Ocupção no ano(KB)**||**Acumulado(KB)**||**Cescimento %**|| 
 ||2006||3.794||599.452||0||0||      
 ||2007||46.086||7.281.588||599.452||1.215%||  
@@ -46,8 +47,8 @@ Tabela de ocupação anual estimada do SIGA-DOC
 ||2009||116.817||18.457.086||19.100.462||97%|| 
 ||2010||135.287||21.375.346||37.557.548||57%|| 
 ||2011||147.652||23.331.860||58.932.894 ||40%||
-
 ```
+
 
 - Número de usuários:
 
