@@ -467,3 +467,13 @@ select acronimo_orgao_usu, count(*) from ex_documento d, ex_mobil b, ex_moviment
 ```
 select acronimo_orgao_usu, count(*) from ex_documento d, ex_mobil b, ex_movimentacao m, cp_orgao_usuario o where o.id_orgao_usu = d.id_orgao_usu and b.id_doc = d.id_doc and m.id_mobil = b.id_mobil and conteudo_tp_mov = 'application/zip' group by o.id_orgao_usu, o.acronimo_orgao_usu
 ````
+
+### Documentos novos por ano
+```
+select to_char(DT_REG_DOC,'yyyy'), count(id_doc) from ex_documento group by to_char(DT_REG_DOC,'yyyy') order by to_char(DT_REG_DOC,'yyyy');
+```
+
+### Movimentações contendo documentos por ano
+```
+select to_char(DT_INI_MOV,'yyyy'), count(id_mov) from ex_movimentacao where conteudo_tp_mov = 'application/zip' or  conteudo_tp_mov = 'application/pdf' group by to_char(DT_INI_MOV,'yyyy') order by to_char(DT_INI_MOV,'yyyy');
+```
