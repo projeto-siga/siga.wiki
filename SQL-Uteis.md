@@ -444,3 +444,26 @@ start with id_lotacao_pai = 19499
 union select * from corporativo.dp_lotacao where id_lotacao = 19499;
 
 ```
+
+# Estatísticas
+## Gerais
+### Total de Usuários por Órgão:
+```
+select (select acronimo_orgao_usu from cp_orgao_usuario o where o.id_orgao_usu = d.id_orgao_usu) nome, count(*) from cp_identidade d where d.his_dt_fim is null group by id_orgao_usu
+```
+
+## Siga-Doc
+### Total de Documentos por Órgão:
+```
+select (select acronimo_orgao_usu from cp_orgao_usuario o where o.id_orgao_usu = d.id_orgao_usu) nome, count(*) from ex_documento d group by id_orgao_usu
+```
+
+### Total de Movimentações Contendo Zips por Órgão:
+```
+select acronimo_orgao_usu, count(*) from ex_documento d, ex_mobil b, ex_movimentacao m, cp_orgao_usuario o where o.id_orgao_usu = d.id_orgao_usu and b.id_doc = d.id_doc and m.id_mobil = b.id_mobil and conteudo_tp_mov = 'application/zip' group by o.id_orgao_usu, o.acronimo_orgao_usu
+````
+
+### Total de Movimentações Contendo Pdfs por Órgão:
+```
+select acronimo_orgao_usu, count(*) from ex_documento d, ex_mobil b, ex_movimentacao m, cp_orgao_usuario o where o.id_orgao_usu = d.id_orgao_usu and b.id_doc = d.id_doc and m.id_mobil = b.id_mobil and conteudo_tp_mov = 'application/zip' group by o.id_orgao_usu, o.acronimo_orgao_usu
+````
