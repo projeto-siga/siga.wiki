@@ -66,6 +66,12 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.7 (jboss6) (21/09/2015)
+  * SIGA-DOC: Corrige erro de marcadores
+
+### Versão 4.2.4.6 (jboss6) (18/09/2015)
+  * SIGA-SR: desabilitando listas de prioridade na versão Play
+
 ### Versão 4.2.4.5 (jboss6) (21/08/2015)
   * SIGA-DOC:  Alteração do endereço da SGP no modelo. Chamado TRF2-SR-2015/09897.01
 
