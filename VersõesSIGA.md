@@ -66,6 +66,15 @@ Esta página está divida nas seguintes seções:
 
 > ## Versões de produção
 
+### Versão 4.2.4.10 (jboss6) (06/10/2015)
+  * SIGA-DOC:  Atendimento do chamado TRF2-SR-2015/12988.01 (situação funcional 12)
+
+### Versão 4.2.4.9 (jboss6) (01/10/2015)
+  * SIGA-DOC:  Corrige erro de Charset
+
+### Versão 4.2.4.8 (jboss6) (29/09/2015)
+  * SIGA-DOC: Atendimento ao chamado JFRJ-SR-2015/19033
+
 ### Versão 4.2.4.7 (jboss6) (21/09/2015)
   * SIGA-DOC: Corrige erro de marcadores
 
