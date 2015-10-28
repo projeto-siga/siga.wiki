@@ -100,4 +100,4 @@ Exemplo de cron:
 ```
 # Referências
 
-[Roteiro de Importação do XML](http://code.google.com/p/projeto-siga/downloads/detail?name=SIGA%20-%20Roteiro%20de%20Importa%C3%A7%C3%A3o.doc&can=2&q=)
+[Roteiro de Importação do XML](https://drive.google.com/file/d/0B_WTuFAmL6ZENjVaOGExcDNfbkE/view?usp=sharing)
