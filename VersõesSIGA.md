@@ -55,6 +55,8 @@ Esta página está divida nas seguintes seções:
  * [SIGA_UTF8_V29_0__Description.sql](https://github.com/projeto-siga/siga/blob/vraptor/siga-ex/src/main/resources/db/migration/SIGA_UTF8_V29_0__Description.sql)
  * [SIGA_UTF8_V30_0__Description.sql](https://github.com/projeto-siga/siga/blob/vraptor/siga-ex/src/main/resources/db/migration/SIGA_UTF8_V30_0__Description.sql)
 
+- Atualizar os arquivos siga-ext.jar e siga-ext-buscat-textual.jar (caso use a extensão da busca textual) [Por causa do problema descrito na issue #321]
+
 #### CASO EXISTA AMBIENTE CANÁRIO:
 
  - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
