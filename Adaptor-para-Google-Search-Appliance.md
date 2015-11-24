@@ -41,6 +41,7 @@ Aqui constam as propridades e referências dos arquivos de configuração.
 referência: [http://googlegsa.github.io/adaptor/index.html](http://googlegsa.github.io/adaptor/index.html)  
 Propriedades:
 * servidor=desenv (ambiente de execução - desenv, homolo, prod, treina) obs. qualquer valor diferente é considerado como desenv.
+* gsa.hostname (hostname do GSA)
 * url.permalink= (permalink utilizado na URL de exibição)
 * server.queueCapacity=160 (número máximo da fila para o processo de retrieve)
 * server.maxWorkerThreads=16 (número máximo de requisições simultâneas ao retriever)
