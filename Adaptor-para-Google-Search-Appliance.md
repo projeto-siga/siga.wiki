@@ -12,9 +12,12 @@ Para realizar o build do projeto, existem dois profiles ( `doc` e `mov` ).
 
 Através dos comandos abaixo é possível realizar o _build_ dos dois _adaptors_:
 
-`   mvn package -P doc   `
-
-`   mvn package -P doc   `
+```
+   mvn package -P doc   
+```
+```
+   mvn package -P doc
+```
 
 Os adapators serão criados com a seguinte nomenclatura:
 
@@ -30,7 +33,9 @@ Para configurar um adaptor é necessário os arquivos adaptor-config.properties,
 
 Execução do adaptor:  
   
-`java -Dsiga.properties.file=siga.properties -jar [jar do adaptor].jar`  
+``` 
+java -Dsiga.properties.file=siga.properties -jar [jar do adaptor].jar
+```  
   
 
 ### 2.1 Arquivos de configuração:  
