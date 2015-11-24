@@ -74,8 +74,8 @@ Referência: [https://docs.oracle.com/javase/7/docs/api/java/util/logging/packag
 * siga.ex.desenv.c3p0.timeout=300
 * siga.ex.desenv.c3p0.max_statements=50
 * siga.ex.desenv.cache.use_second_level_cache=false (utilizar cache do segundo nível)
-* siga.ex.desenv.cache.use_query_cache=false (utilizar cache do hibernate)
-máscara classificacao documental:
+* siga.ex.desenv.cache.use_query_cache=false (utilizar cache do hibernate)  
+máscara classificacao documental:  
 * siga.ex.classificacao.mascara.entrada=([0-9]{0,2})\\.?([0-9]{0,2})?\\.?([0-9]{0,2})?\\.?([0-9]{0,2})?([A-Z])?
 * siga.ex.classificacao.mascara.saida=%1$02d.%2$02d.%3$02d.%4$02d
 * siga.ex.classificacao.mascara.javascript=99.99.99.99
