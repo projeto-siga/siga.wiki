@@ -34,7 +34,7 @@ Para configurar um adaptor é necessário os arquivos adaptor-config.properties,
 Execução do adaptor:  
   
 ``` 
-java -Dsiga.properties.file=siga.properties -jar [jar do adaptor].jar
+java -Djava.util.logging.config.file=logging.properties -Dsiga.properties.file=siga.properties -jar [jar do adaptor].jar
 ```  
   
 
