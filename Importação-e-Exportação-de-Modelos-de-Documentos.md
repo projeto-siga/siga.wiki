@@ -6,7 +6,7 @@ O SIGA-DOC possui uma base de dados de modelos de documentos que pode ser sincro
 
 Os modelos na base de dados do SIGA-DOC podem ser exportados para um arquivo ZIP através do botão "Exportar Zip" que existe na página de edição de modelos.
 
-Para realizar a importação é necessário executar o programa siga-ex-sinc.onejar.jar. Um ou mais diretórios fonte de modelos devem ser especificados no siga.properties, da seguinte forma:
+Para realizar a importação é necessário executar o programa siga-ex-sinc.one-jar.jar. Um ou mais diretórios fonte de modelos devem ser especificados no siga.properties, da seguinte forma:
 
 ```
 siga.ex.sinc.modelo.diretorio.0=/Users/example/siga-ex-sinc
@@ -15,7 +15,7 @@ siga.ex.sinc.modelo.diretorio.alias.0=modelos-basicos
 
 # O programa siga-ex-sinc.jar
 
-Para gerar esse artefato faça um clone do repositório "siga" e execute "mvn clean install". O siga-ex-sinc.onejar.jar estará disponível no diretório "/target".
+Para gerar esse artefato faça um clone do repositório "siga" e execute "mvn clean install". O siga-ex-sinc.one-jar.jar estará disponível no diretório "siga-ex-sinc/target".
 
 # Exemplo simples de XML de modelo
 ```
