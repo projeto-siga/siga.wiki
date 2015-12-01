@@ -9,7 +9,9 @@ Os modelos na base de dados do SIGA-DOC podem ser exportados para um arquivo ZIP
 Para realizar a importação é necessário executar o programa siga-ex-sinc.one-jar.jar. Um ou mais diretórios fonte de modelos devem ser especificados no siga.properties, da seguinte forma:
 
 ```
-siga.ex.sinc.modelo.diretorio.0=/Users/example/siga-ex-sinc
+siga.ex.sinc.classificacoes=/Users/example/siga-ex-sinc/classificacoes.xml
+siga.ex.sinc.especies=/Users/example/siga-ex-sinc/especies.xml
+siga.ex.sinc.modelo.diretorio.0=/Users/example/siga-ex-sinc/modelos-basicos
 siga.ex.sinc.modelo.diretorio.alias.0=modelos-basicos
 ```
 
