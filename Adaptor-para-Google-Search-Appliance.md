@@ -16,7 +16,7 @@ Através dos comandos abaixo é possível realizar o _build_ dos dois _adaptors_
    mvn package -P doc   
 ```
 ```
-   mvn package -P doc
+   mvn package -P mov
 ```
 
 Os adapators serão criados com a seguinte nomenclatura:
