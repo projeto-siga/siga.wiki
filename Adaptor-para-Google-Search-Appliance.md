@@ -5,7 +5,13 @@ O adaptor de GSA ( [Google Search Appliance](https://www.google.com/work/search/
 realizar pesquisas no SIGA através do GSA.
 ***
 ## 1. _Build_
+### 1.1 Dependências
+Execute o seguinte comando na pasta raiz que contém o pom.xml principal:
+```
+   mvn clean install
+```
 
+### 1.2 Build dos adaptors
 O adaptor está localizado em `siga-ex-gsa`.
 
 Para realizar o build do projeto, existem dois profiles ( `doc` e `mov` ).
@@ -51,6 +57,7 @@ Propriedades:
 * server.queueCapacity=160 (número máximo da fila para o processo de retrieve)
 * server.maxWorkerThreads=16 (número máximo de requisições simultâneas ao retriever)
 * server.useCompression=false (compacta respostas do retriever do adaptor )
+* adaptor.pushDocIdsOnStartup=false (Opção que indica se o adaptor deve ou não enviar a lista completa de IDs para o GSA no início da execução )
 * server.docIdPath=/doc/  (_path_ da url utilizado no processo de _retrieve_)
 * server.fullAccessHosts=localhost (indica quais hosts tem acesso ao adaptor além do GSA)
 * server.reverseProxyPort=80 (Propriedade opcional que indica a porta de um proxy reverso caso seja utilizado)
