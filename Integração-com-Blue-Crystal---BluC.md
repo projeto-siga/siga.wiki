@@ -21,8 +21,19 @@ Uma vez executada a rotina AssinarDocumentos, serão realizados os seguintes pas
 
 1. Verificar se existe alguma assinatura digital para ser produzida com token/smartcart. Isso só tem sentido quando se tratar de assinatura em lote e o usuário puder marcar quais os documentos serão assinados. Nesse caso, é possível que a rotina AssinarDocumentos seja executada, mas que nenhum documento esteja marcado.
 
-1. Selecionar o componente que será utilizado para produzir as assinaturas digitais do lado do cliente. As opções são as seguintes, já em ordem de preferência: BluCRESTSigner, BluCActiveX, Java Applet CAPI, Java Applet P11.
+1. Detectar automaticamente o componente que será utilizado para produzir as assinaturas digitais do lado do cliente. As opções são as seguintes, já em ordem de preferência: BluCRESTSigner, BluCActiveX, Java Applet CAPI, Java Applet P11.
 
+1. Obter o documento PDF ou o pacote assinável.
+
+1. Pedir o PIN quando for necessário e apenas da primeira vez quando se tratar de assinatura em lote.
+
+1. Realizar a assinatura propriamente dita.
+
+1. Enviar a assinatura para que o sistema faça a validaçãomonte a assinatura no padrão ICP-Brasil (se for o caso),  e salve no banco de dados.
+
+1. Voltar para o passo 2 quando se tratar de assinatura em lote, até que todos os documentos estejam assinados.
+
+1. Redirecionar para a página que indica o término da assinatura.
 
 Antes do desenvolvimento dos componentes REST, tanto o signer quanto o server, chegamos a produzir uma apresentação das funcionalidades de assinatura digital. Esse material está desatualizado, mas pode servir para ilustrar alguns detalhes mais gerais sobre o processo. Caso haja interesse a apresentação pode ser visualizada em:
 
