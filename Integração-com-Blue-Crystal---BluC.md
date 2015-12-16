@@ -27,6 +27,18 @@ Este JavaScript pressupõe a existência de alguns campos no documento HTML. Ess
 * **ad_url_post_0**: url que receberá um POST com os dados da assinatura para serem gravados no banco de dados. Ex.: /sigaex/app/expediente/mov/assinar_gravar
 * **ad_url_post_password_0**: url que recebe os dados de uma assinatura apenas com login e senha. Essa não é uma funcionalidade específica da integração com o BluC, mas pode ser usada para permitir que o sistema faça assinaturas digitais mais simples, que não necessitam de token ou smartcard. Ex.: /sigaex/app/expediente/mov/assinar_senha_gravar
 
+Um exemplo de página web para assinar um documento pode ser visto em:
+
+https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/webapp/WEB-INF/page/exMovimentacao/aAssinar.jsp
+
+### Assinatura em lote
+
+Para assinar diversos documentos em uma única operação, basta criar campos adicionais no HTML. Os campos que finalizam com "_0" representam o primeiro documento e outros campos semelhantes podem ser criados finalizando com "_1", "_2", etc. Por exemplo, para assinar dois documentos, além dos campos apresentados anteriormente, acrescente: ad_descr_1, ad_url_pdf_1 e ad_url_post_1.
+
+Um exemplo de página para assinar em lote pode ser visto no link abaixo. Note que essa página é um pouco mais complexa porque ela também dá ao usuário a opção de assinar com login e senha, e tudo isso é controlado por _radio buttons_.
+
+https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/webapp/WEB-INF/page/exMovimentacao/assina_tudo.jsp
+
 ### A rotina de AssinarDocumentos
 
 Além disso, a página em questão precisa ter um botão para iniciar o processo de assinatura. Esse botão deve executar o método JavaScript AssinarDocumentos(fAssinarComLoginESenha, fPolitica). Os dois parâmetros são booleanos, sendo que primeiro indica que desejamos realizar uma assinatura apenas com login e senha (ou false para assinatura com token/smartcard) e o segundo indica se deve ser usada uma política da ICP-Brasil.
