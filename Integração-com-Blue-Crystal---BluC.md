@@ -67,16 +67,26 @@ Três rotinas precisaram ser criadas na aplicação Siga-Doc para a integração
 
 1. **Validação de Assinatura**: recebe uma referência para uma assinatura digital armazenada no banco de dados e chama o Servidor BluC para fazer a validação.
 
-1. **Geração do Pacote Assinável**: recebe o certificado que será usado na assinatura digital e uma referência a um documento PDF armazenado no banco de dados, calcula o hash do documento e submete esses parâmetros ao Servidor BluC para que ele forneça o pacote assinável que será retornado. Caso não seja recebido o certificado, essa rotina retorna o PDF completo para que seja feita uma assinatura sem política.
+A chamada ao BluC REST Server foi codificada usando um cliente REST multiplataforma chamado [UniREST](http://unirest.io/) e pode ser vista no link abaixo:
 
-1. **Gravação de Assinatura**: recebe uma assinatura digital, um certificado, a data da assinatura e uma referência ao documento em questão. Chama o Servidor BluC para completar o pacote no formato especificado pela ICP-Brasil e para validar a assinatura, depois salva no banco de dados. Caso não seja uma assinatura com política, apenas valida o PKCS#7 e salva.
+https://github.com/projeto-siga/siga/blob/vraptor-bluc/siga-ws/src/main/java/br/gov/jfrj/siga/bluc/service/BlucService.java#L120
 
-A gravacão da assinatura está definida no controller do Siga-Doc da seguinte forma: aAssinarGravar(String sigla, Boolean copia, String atributoAssinavelDataHora, String assinaturaB64, String certificadoB64). Isso significa que ela recebe 5 parâmetros em um POST de HTTP. O significado de cada parâmetro pode ser visto abaixo:
+### Geração do Pacote Assinável
+
+Recebe o certificado que será usado na assinatura digital e uma referência a um documento PDF armazenado no banco de dados, calcula o hash do documento e submete esses parâmetros ao Servidor BluC para que ele forneça o pacote assinável que será retornado. Caso não seja recebido o certificado, essa rotina retorna o PDF completo para que seja feita uma assinatura sem política.
+
+### Gravação de Assinatura
+
+Recebe uma assinatura digital, um certificado, a data da assinatura e uma referência ao documento em questão. Chama o Servidor BluC para completar o pacote no formato especificado pela ICP-Brasil e para validar a assinatura, depois salva no banco de dados. Caso não seja uma assinatura com política, apenas valida o PKCS#7 e salva.
+
+A gravacão da assinatura está definida no [controller](https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExMovimentacaoController.java#L2264) do Siga-Doc da seguinte forma: aAssinarGravar(String sigla, Boolean copia, String atributoAssinavelDataHora, String assinaturaB64, String certificadoB64). Isso significa que ela recebe 5 parâmetros em um POST de HTTP. O significado de cada parâmetro pode ser visto abaixo:
 * **sigla**: referência para o documento que está recebendo a assinatura
 * **copia**: informa se a assinatura representa uma assinatura mesmo (false) ou uma autenticação ou conferência de cópia com o original (true)
 * **atributoAssinavelDataHora**: data e hora da assinatura digital. Necessário para recompor o pacote assinável que é parte da assinatura completa no padrão ICP-Brasil. Essa data e hora deve ser exatamente igual a data e hora que foi fornecida no momento da criação do pacote assinável.
 * **assinaturaB64**: a assinatura digial que foi produzida pelo BluCRESTSigner ou outro cliente do BluC. Este campo é um _byte array_ codificado em Base64.
 * **certificadoB64**: o Base64 do certificado que foi utilizado pelo cliente BluC para produzir a assinatura.
+
+A maior parte do código que processa a assinatura está no método assinarDocumento de ExBL.java, que pode ser visto [aqui](https://github.com/projeto-siga/siga/blob/vraptor-bluc/siga-ex/src/main/java/br/gov/jfrj/siga/ex/bl/ExBL.java#L2126).
 
 # Integrando o BluC com uma aplicação desktop
 
