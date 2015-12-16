@@ -65,7 +65,11 @@ Uma vez executada a rotina AssinarDocumentos, serão realizados os seguintes pas
 
 Três rotinas precisaram ser criadas na aplicação Siga-Doc para a integração com o BluC.
 
-1. **Validação de Assinatura**: recebe uma referência para uma assinatura digital armazenada no banco de dados e chama o Servidor BluC para fazer a validação.
+### Validação de Assinatura
+
+Recebe uma referência para uma assinatura digital armazenada no banco de dados e chama o Servidor BluC para fazer a validação.
+
+Está rotina faz parte de [ExMovimentacaoController.java](https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExMovimentacaoController.java#L3329) e é chamada apenas por Ajax pelo Siga-Doc. A maior parte do código está em [ExBL.java](https://github.com/projeto-siga/siga/blob/vraptor-bluc/siga-ex/src/main/java/br/gov/jfrj/siga/ex/bl/ExBL.java#L6437).
 
 A chamada ao BluC REST Server foi codificada usando um cliente REST multiplataforma chamado [UniREST](http://unirest.io/) e pode ser vista no link abaixo:
 
