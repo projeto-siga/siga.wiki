@@ -71,6 +71,13 @@ Três rotinas precisaram ser criadas na aplicação Siga-Doc para a integração
 
 1. **Gravação de Assinatura**: recebe uma assinatura digital, um certificado, a data da assinatura e uma referência ao documento em questão. Chama o Servidor BluC para completar o pacote no formato especificado pela ICP-Brasil e para validar a assinatura, depois salva no banco de dados. Caso não seja uma assinatura com política, apenas valida o PKCS#7 e salva.
 
+A gravacão da assinatura está definida no controller do Siga-Doc da seguinte forma: aAssinarGravar(String sigla, Boolean copia, String atributoAssinavelDataHora, String assinaturaB64, String certificadoB64). Isso significa que ela recebe 5 parâmetros em um POST de HTTP. O significado de cada parâmetro pode ser visto abaixo:
+* **sigla**: referência para o documento que está recebendo a assinatura
+* **copia**: informa se a assinatura representa uma assinatura mesmo (false) ou uma autenticação ou conferência de cópia com o original (true)
+* **atributoAssinavelDataHora**: data e hora da assinatura digital. Necessário para recompor o pacote assinável que é parte da assinatura completa no padrão ICP-Brasil. Essa data e hora deve ser exatamente igual a data e hora que foi fornecida no momento da criação do pacote assinável.
+* **assinaturaB64**: a assinatura digial que foi produzida pelo BluCRESTSigner ou outro cliente do BluC. Este campo é um _byte array_ codificado em Base64.
+* **certificadoB64**: o Base64 do certificado que foi utilizado pelo cliente BluC para produzir a assinatura.
+
 # Integrando o BluC com uma aplicação desktop
 
 Embora este recurso não seja utilizado no Siga-Doc, a integração com uma aplicação Windows seria também bastante simples.
