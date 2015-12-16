@@ -61,9 +61,15 @@ Uma vez executada a rotina AssinarDocumentos, serão realizados os seguintes pas
 
 1. Redirecionar para a página que indica o término da assinatura.
 
-# Servidor BluC
+# Servidor Web
 
+Três rotinas precisaram ser criadas na aplicação Siga-Doc para a integração com o BluC.
 
+1. **Validação de Assinatura**: recebe uma referência para uma assinatura digital armazenada no banco de dados e chama o Servidor BluC para fazer a validação.
+
+1. **Geração do Pacote Assinável**: recebe o certificado que será usado na assinatura digital e uma referência a um documento PDF armazenado no banco de dados, calcula o hash do documento e submete esses parâmetros ao Servidor BluC para que ele forneça o pacote assinável que será retornado. Caso não seja recebido o certificado, essa rotina retorna o PDF completo para que seja feita uma assinatura sem política.
+
+1. **Gravação de Assinatura**: recebe uma assinatura digital, um certificado, a data da assinatura e uma referência ao documento em questão. Chama o Servidor BluC para completar o pacote no formato especificado pela ICP-Brasil e para validar a assinatura, depois salva no banco de dados. Caso não seja uma assinatura com política, apenas valida o PKCS#7 e salva.
 
 # Integrando o BluC com uma aplicação desktop
 
