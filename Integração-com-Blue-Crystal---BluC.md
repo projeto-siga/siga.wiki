@@ -1,3 +1,5 @@
+# Introdução
+
 O Siga-Doc realiza assinaturas digitais através da integração um software open-source e gratuito chamado Blue Crystal - BluC.
 
 https://github.com/bluecrystalsign
@@ -5,6 +7,8 @@ https://github.com/bluecrystalsign
 O principal artefato que foi desenvolvido para essa integração é o arquivo assinatura-digital.js, e ele pode ser utilizado para facilitar a integração do BluC com qualquer outra aplicação web.
 
 https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/webapp/javascript/assinatura-digital.js
+
+# HTML
 
 Este JavaScript pressupõe a existência de alguns campos no documento HTML. Esses campos, geralmente definidos como _input type="hidden"_, serão localizados através de seus nomes e as informações contidas ali serão utilizadas para obter os dados necessários à assinatura. Abaixo descreveremos cada campo e sua função:
 
@@ -14,6 +18,8 @@ Este JavaScript pressupõe a existência de alguns campos no documento HTML. Ess
 * **ad_url_pdf_0**: url onde pode ser obtido o PDF no caso de assinatura PKCS#7 ou o pacote assinável da ICP-Brasil no caso de assinatura com política. Quando se tratar de assinatura com política, o assinatura-digital.js enviará um parâmetro adicional na _query string_ chamado certificadoB64, contendo o certificado que será utilizado na assinatura em codificação Base64. Ex.: /sigaex/app/arquivo/exibir?arquivo=TRF2MEM201500001.pdf
 * **ad_url_post_0**: url que receberá um POST com os dados da assinatura para serem gravados no banco de dados. Ex.: /sigaex/app/expediente/mov/assinar_gravar
 * **ad_url_post_password_0**: url que recebe os dados de uma assinatura apenas com login e senha. Essa não é uma funcionalidade específica da integração com o BluC, mas pode ser usada para permitir que o sistema faça assinaturas digitais mais simples, que não necessitam de token ou smartcard. Ex.: /sigaex/app/expediente/mov/assinar_senha_gravar
+
+# A rotina de AssinarDocumentos
 
 Além disso, a página em questão precisa ter um botão para iniciar o processo de assinatura. Esse botão deve executar o método JavaScript AssinarDocumentos(fAssinarComLoginESenha, fPolitica). Os dois parâmetros são booleanos, sendo que primeiro indica que desejamos realizar uma assinatura apenas com login e senha (ou false para assinatura com token/smartcard) e o segundo indica se deve ser usada uma política da ICP-Brasil.
 
@@ -34,6 +40,8 @@ Uma vez executada a rotina AssinarDocumentos, serão realizados os seguintes pas
 1. Voltar para o passo 2 quando se tratar de assinatura em lote, até que todos os documentos estejam assinados.
 
 1. Redirecionar para a página que indica o término da assinatura.
+
+# Outros Recursos
 
 Antes do desenvolvimento dos componentes REST, tanto o signer quanto o server, chegamos a produzir uma apresentação das funcionalidades de assinatura digital. Esse material está desatualizado, mas pode servir para ilustrar alguns detalhes mais gerais sobre o processo. Caso haja interesse a apresentação pode ser visualizada em:
 
