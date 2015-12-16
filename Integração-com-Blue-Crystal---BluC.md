@@ -35,7 +35,7 @@ https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/webapp/WE
 
 Para assinar diversos documentos em uma única operação, basta criar campos adicionais no HTML. Os campos que finalizam com "_0" representam o primeiro documento e outros campos semelhantes podem ser criados finalizando com "_1", "_2", etc. Por exemplo, para assinar dois documentos, além dos campos apresentados anteriormente, acrescente: ad_descr_1, ad_url_pdf_1 e ad_url_post_1.
 
-Um exemplo de página para assinar em lote pode ser visto no link abaixo. Note que essa página é um pouco mais complexa porque ela também dá ao usuário a opção de assinar com login e senha, e tudo isso é controlado por _radio buttons_.
+Um exemplo de página para assinar em lote pode ser visto no link abaixo. Note que essa página é um pouco mais complexa porque ela também dá ao usuário a opção de assinar com login e senha, e tudo isso é controlado por _check boxes_.
 
 https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/webapp/WEB-INF/page/exMovimentacao/assina_tudo.jsp
 
@@ -55,11 +55,23 @@ Uma vez executada a rotina AssinarDocumentos, serão realizados os seguintes pas
 
 1. Realizar a assinatura propriamente dita.
 
-1. Enviar a assinatura para que o sistema faça a validaçãomonte a assinatura no padrão ICP-Brasil (se for o caso),  e salve no banco de dados.
+1. Enviar a assinatura para que o sistema faça a validação, monte a assinatura no padrão ICP-Brasil (se for o caso), e salve no banco de dados.
 
 1. Voltar para o passo 2 quando se tratar de assinatura em lote, até que todos os documentos estejam assinados.
 
 1. Redirecionar para a página que indica o término da assinatura.
+
+# Servidor BluC
+
+
+
+# Integrando o BluC com uma aplicação desktop
+
+Embora este recurso não seja utilizado no Siga-Doc, a integração com uma aplicação Windows seria também bastante simples.
+
+Basta utilizar o BluC ActiveX, para realizar as operações de assinatura digital exatamente da mesma forma que é feito nesse trecho do assinatura-digital.js, só em que outra linguagem como C#, VB.NET ou Delphi.
+
+As chamadas para o servidor do BluC podem ser realizadas através de REST, ou SOAP, o que for mais conveniente em relação à linguagem escolhida.
 
 # Outros Recursos
 
