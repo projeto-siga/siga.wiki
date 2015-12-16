@@ -79,6 +79,16 @@ https://github.com/projeto-siga/siga/blob/vraptor-bluc/siga-ws/src/main/java/br/
 
 Recebe o certificado que será usado na assinatura digital e uma referência a um documento PDF armazenado no banco de dados, calcula o hash do documento e submete esses parâmetros ao Servidor BluC para que ele forneça o pacote assinável que será retornado. Caso não seja recebido o certificado, essa rotina retorna o PDF completo para que seja feita uma assinatura sem política.
 
+Está rotina está definida em [ExArquivoController.java](https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExMovimentacaoController.java#L2264) do Siga-Doc da seguinte forma: aExibir(String sigla, boolean popup, String arquivo, byte[] certificado, String hash, String HASH_ALGORITHM, String certificadoB64, boolean completo, boolean semmarcas). Ela foi desenvolvida para atender a várias outras necessidades além de fornecer o pacote assinável, por isso é muito mais complexa do que o necessário para nosso entendimento do processo de assinatura digital. Ela é chamada por um POST de HTTP e o significado dos parâmetros relevantes pode ser visto abaixo:
+* **sigla**: referência para o documento que está recebendo a assinatura
+* **certificadoB64**: o Base64 do certificado que foi utilizado pelo cliente BluC para produzir a assinatura.
+
+Além de retornar o pacote assínavel, essa rotina também insere no _Header_ da resposta HTTP a informação de qual foi a data e hora utilizada para a criação deste pacote. Isso é importante pois o próximo método (Gravação da Assinatura) precisará dessa informação para recompor o pacote assinável.
+```
+getResponse().setHeader("Atributo-Assinavel-Data-Hora", Long.toString(dt.getTime()));
+```
+A parte mais relevante desse código pode ser vista [aqui](https://github.com/projeto-siga/siga/blob/vraptor-bluc/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExArquivoController.java#L125).
+
 ### Gravação de Assinatura
 
 Recebe uma assinatura digital, um certificado, a data da assinatura e uma referência ao documento em questão. Chama o Servidor BluC para completar o pacote no formato especificado pela ICP-Brasil e para validar a assinatura, depois salva no banco de dados. Caso não seja uma assinatura com política, apenas valida o PKCS#7 e salva.
