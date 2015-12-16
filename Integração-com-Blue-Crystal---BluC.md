@@ -12,7 +12,7 @@ O BluC simplificou enormemente o tratamento de assinaturas digitais porque passa
 
 # Cliente Web
 
-## HTML
+### HTML
 
 O principal artefato que foi desenvolvido para essa integração é o arquivo assinatura-digital.js, e ele pode ser utilizado para facilitar a integração do BluC com qualquer outra aplicação web.
 
@@ -27,7 +27,7 @@ Este JavaScript pressupõe a existência de alguns campos no documento HTML. Ess
 * **ad_url_post_0**: url que receberá um POST com os dados da assinatura para serem gravados no banco de dados. Ex.: /sigaex/app/expediente/mov/assinar_gravar
 * **ad_url_post_password_0**: url que recebe os dados de uma assinatura apenas com login e senha. Essa não é uma funcionalidade específica da integração com o BluC, mas pode ser usada para permitir que o sistema faça assinaturas digitais mais simples, que não necessitam de token ou smartcard. Ex.: /sigaex/app/expediente/mov/assinar_senha_gravar
 
-## A rotina de AssinarDocumentos
+### A rotina de AssinarDocumentos
 
 Além disso, a página em questão precisa ter um botão para iniciar o processo de assinatura. Esse botão deve executar o método JavaScript AssinarDocumentos(fAssinarComLoginESenha, fPolitica). Os dois parâmetros são booleanos, sendo que primeiro indica que desejamos realizar uma assinatura apenas com login e senha (ou false para assinatura com token/smartcard) e o segundo indica se deve ser usada uma política da ICP-Brasil.
 
