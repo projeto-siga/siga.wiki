@@ -37,6 +37,25 @@ Esta página está divida nas seguintes seções:
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
   * SIGA-WF: (não-visual) Permite download do process definition.
   * SIGA-DOC: Nova “origem” para tratar documentos capturados pelo protocolo centralizado
+  * SIGA-SR: 
+    * Migração do framework (envolvendo todo o Siga)
+    * Ajustes na busca de solicitações, para evitar lentidão nas listagens muito extensas
+    * Exibição do cargo e da lotação do solcitante ao abrir ou exibir solicitação
+    * Exibição das solicitações relacionadas à direita ao cadastrar solicitação
+    * Exibição de pendências e anexos de todo o contexto à direita
+    * Definição de prazos, contados considerando apenas horas úteis de trabalho e com estouro notificado à Central na página inicial. 
+    * Seleção de um motivo ao fechar solicitação
+    * Possibilidade de reclassificar uma solicitação ao fechar
+    * Melhorias na integração com a base de conhecimento
+    * Liberação do recurso das listas de prioridade
+    * Seleção de conhecimento ao fechar a solicitação
+    * Status alternativo para a solicitação principal caso as filhas não tenham sido fechadas com o motivo "Atendimento Concluído"
+    * Itens menores
+      * Abertura da página de cadastro já com campos preenchidos
+      * Inclusão do tipo de pendência "Atendimento Agendado"
+      * Uso da sigla da solicitação na URL em vez do identificador interno
+      * Ajustes diversos
+      * Configuração para exibir o número (temporário) da solicitação logo no início do cadastro
 
   #### OBSERVAÇÕES DE IMPLANTAÇÃO:
   - Os órgãos que possuem cópia do banco de produção da SJRJ deve executar o seguinte script antes de migrar para a versão 5 do SIGA:
