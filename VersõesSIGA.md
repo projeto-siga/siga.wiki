@@ -37,7 +37,7 @@ Esta página está divida nas seguintes seções:
   * SIGA-WF: (não-visual) Verificação de permissão de designação de tarefa.
   * SIGA-WF: (não-visual) Permite download do process definition.
   * SIGA-DOC: Nova “origem” para tratar documentos capturados pelo protocolo centralizado
-  * SIGA-SR: 
+  * SIGA-SR:
     * Ajustes na busca de solicitações, para evitar lentidão nas listagens muito extensas
     * Exibição do cargo e da lotação do solcitante ao abrir ou exibir solicitação
     * Exibição das solicitações relacionadas à direita ao cadastrar solicitação
