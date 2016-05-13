@@ -75,6 +75,8 @@ Esta página está divida nas seguintes seções:
 
 - Atualizar os arquivos siga-ext.jar e siga-ext-buscat-textual.jar (caso use a extensão da busca textual) [Por causa do problema descrito na issue #321]
 
+- Foi alterada a versão do CKEditor. Caso usuários específicos não estejam conseguindo colar textos no editor, provavelmente é por estarem ainda acessando a versão antiga. Seguir o procedimento descrito em https://github.com/projeto-siga/siga/wiki/Resolvendo-problemas-pontuais-de-colagem-de-textos-no-CKEditor. 
+
 #### CASO EXISTA AMBIENTE CANÁRIO:
 
  - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
