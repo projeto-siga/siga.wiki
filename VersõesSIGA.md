@@ -2,34 +2,35 @@
 
 ## Introdução
 
-Esta página lista as principais características das versões do SIGA.
+Esta página trata sobre as versões do SIGA. 
 
-Para obter as versões já compiladas clique [aqui](https://drive.google.com/folderview?id=0B_WTuFAmL6ZEempvcjlWUjlHRU0)
+**A partir da versão 5.x as versões são listadas nos links abaixo**.
 
-Esta página está divida nas seguintes seções:
+## [Versões concluídas](https://github.com/projeto-siga/siga/milestones?state=closed)
 
-* [Versões futuras](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-futuras)
-* [Versões em testes](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA/#vers%C3%B5es-em-testes)
-* [Versões de produção](https://github.com/projeto-siga/siga/wiki/Vers%C3%B5esSIGA#vers%C3%B5es-de-produ%C3%A7%C3%A3o)
+## [Versões em desenvolvimento](https://github.com/projeto-siga/siga/milestones)
 
 
-***
-***
-***
 
-> ## Versões futuras
+Para rodar o siga, veja a [página de distribuição do siga em docker](https://github.com/projeto-siga/docker)
 
-### Releases futuros (versão 5.0.0) (sem previsão de lançamento) ##
-   
- * Sem lançamentos
+
+
 
 ***
-***
+
 ***
 
-> ## Versões em testes 
+***
 
-### Homologação (jboss6) (5.0.0-alfa) (previsão para produção: sem previsão)
+
+
+
+
+
+> ## Versões 
+
+### Versão 5.x 
 
   * SIGA-GC: (não-visual)  Melhor integração com Siga-SR, preservando a o link entre conhecimentos e itens/ações mesmo quando os nomes são alterados;
   * SIGA-WF: (não-visual)  Aceita a designação sem restrições de hierarquia;
@@ -82,11 +83,6 @@ Esta página está divida nas seguintes seções:
  - as configurações do standalone.xml devem apontar apenas para ao ambiente canário (outras configurações também)
 
 
-***
-***
-***
-
-> ## Versões de produção
 
 ### Versão 4.2.4.10 (jboss6) (06/10/2015)
   * SIGA-DOC:  Atendimento do chamado TRF2-SR-2015/12988.01 (situação funcional 12)
@@ -1814,3 +1810,6 @@ da classe HibernateUtil e adição do mesmo nos ThreadFilters Hibernate"TF", Ex"
 - Inclusão da cadeia de certificados AC_RAIZ_ICPBRASIL_V2
 - Retirada do tratamento de páginas que não necessitam de userPrincipal.
 - Versão inicial com código fonte aberto
+***
+
+***
