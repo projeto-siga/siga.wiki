@@ -1,4 +1,3 @@
-# Explica funcionamento do workflow
 
 # Introdução
 
