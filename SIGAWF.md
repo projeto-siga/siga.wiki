@@ -54,6 +54,11 @@ Página que explica alguns detalhes do funcionamento do siga-wf
     wf_titular
     wf_lota_titular
 
+# Como verificar se um processo do Siga-Doc já fez parte de um workflow?
+
+- A tabela SIGAWF.JBPM_PROCESSINSTANCE (usuário sigawf_con) deve ser consultada. Para isso, primeiro, é preciso recuperar o id do processo na tabela JBPM_VARIABLEINSTANCE. O campo processinstance_ recupera o identificador do procedimento. Os campos start_ e end_ da tabela JBPM_PROCESSINSTANCE indicam a data de início e fim do procedimento. Para listar todas as tarefas do procedimento e suas respectivas datas de início e fim, a tabela SIGAWF.JBPM_TASKINSTANCE deve ser consultada. O campo actorid indica quem executou a tarefa. Exemplo de consulta para o processo JFRJ-2014-EOF/00339: 
+select {{{*}}} from SIGAWF.JBPM_VARIABLEINSTANCE where STRINGVALUE_ like ‘%JFRJ%EOF%00339%’; select {{{*}}} from SIGAWF.JBPM_PROCESSINSTANCE where id_ = 241185; select {{{*}}} from SIGAWF.JBPM_TASKINSTANCE where procinst_ = 241185; Caso o procedimento tenha sido encerrado, o campo end_ da tabela JBPM_PROCESSINSTANCE estará preenchido. A data da última tarefa do procedimento contante na tabela JBPM_TASKINSTANCE será igual à data de encerramento do procedimento. Além disso, o campo actorid conterá a matrícula do usuário que encerrou o procedimento (workflow). Obs: Se os milisegundos da data estão todos zerados, provavelmente o encerramento foi feito manualmente pela SESIA a pedido do usuário. [[/sigagc/app/listar?filtro.pesquisa=true&filtro.tag.sigla=SIGAWF|#SIGAWF]][[/sigagc/app/listar?filtro.pesquisa=true&filtro.tag.sigla=Encerramento|#Encerramento]][[/sigagc/app/listar?filtro.pesquisa=true&filtro.tag.sigla=Associacao|#Associacao]] 
+
 ## Referências
 
 - [Manual Jbpm 3](http://docs.jboss.com/jbpm/v3.2/userguide/html_single/)
