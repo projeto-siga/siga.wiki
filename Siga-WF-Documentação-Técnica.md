@@ -3,12 +3,15 @@
 ## Alguns conceitos
 
 - JPDL: linguagem baseada em XML usada para definir os processos (https://docs.jboss.org/jbpm/v3/userguide/jpdl.html)
-- job executor - wfthreadfilter abre threads que ficam o estado atual do processo.
-- Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa
-- Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático
-- Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades.
+- Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático. Um node poderia também iniciar um outro proceso, embora esse recurso não seja usado no Siga-Wf
+- Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades. Cada um desses nodes dá origem a uma tela (/sigawf/app/task, baseada em https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/webapp/WEB-INF/page/app/task.jsp). Para cada saída possível do node, há um botão de confirmação. Quando há uma variável na tarefa que pede o número de um documento, é exibido um campo Seleção na tela. 
 - Task: é uma tarefa, produzida por um task node (embora possa ser produzida por outros meios). Sempre é executada por humanos. Um task node pode possuir mais de uma task. Nesse caso, o fluxo prossegue, saindo da task node, quando essas várias tasks componentes são executadas.
+- Task list: lista de tarefas de cada pessoa. O que o método getTaskList (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/bl/WfBL.java) faz é passar os actorIDs e obter as tarefas alocadas pra essas pessoas. Wf não tem o conceito de lotação. É necessário passar a lista de actorIDs.
+- Decision node - representa uma decisão tomada pelo sistema. Não por uma pessoa pois, nesse caso, seria uma task node com duas saídas.
 - Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. Quando um processo do workflow é iniciado sem associação a um processo do Siga-Doc, o token permanece parado nessa task, aguardando que o responsável (obrigatoriamente) informe o número do documento que será associado ao workflow.
+- Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa
+- Token: representa a execução do processo. Um token transita pelo fluxo e pode conter variáveis (assim como as variáveis do processo). O gestor define as variáveis do processo ao montar o gráfico usando a JPDL e também faz referência a elas em outros pontos do arquivo XML. Essa operação é, naturalmente, sujeita a erros. Um token pode se dividir, nos forks, embora não usemos esse recurso no Siga-WF.
+- job executor - wfthreadfilter abre threads que ficam o estado atual do processo.
 
 # Perguntas e Respostas
 
