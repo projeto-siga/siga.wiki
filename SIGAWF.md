@@ -12,7 +12,19 @@ Esta página explica alguns detalhes do funcionamento do siga-wf
 ## É possível designar uma tarefa para outra equipe?
 - Qualquer pessoa de uma equipe designada para atender a uma tarefa pode direcionar a tarefa para outra equipe. Inicialmente, essa designação podia ser feita apenas na vertical, ou seja, apenas para lotações acima ou abaixo na hierarquia. A partir de uma certa versão, essa restrição foi eliminada, de modo que é possível designar uma tarefa para qualquer lotação.
 
-# Detalhes
+# Documentação Técnica
+
+## Alguns conceitos
+
+- JPDL: linguagem baseada em XML usada para definir os processos (https://docs.jboss.org/jbpm/v3/userguide/jpdl.html)
+- job executor - wfthreadfilter abre threads que ficam o estado atual do processo.
+- Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa
+- Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático
+- Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades.
+- Task: é uma tarefa, produzida por um task node (embora possa ser produzida por outros meios). Sempre é executada por humanos. Um task node pode possuir mais de uma task. Nesse caso, o fluxo prossegue, saindo da task node, quando essas várias tasks componentes são executadas.
+- Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. Quando um processo do workflow é iniciado sem associação a um processo do Siga-Doc, o token permanece parado nessa task, aguardando que o responsável (obrigatoriamente) informe o número do documento que será associado ao workflow.
+
+# Perguntas e Respostas
 
 ## Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) criar um workflow após a assinatura?
 
@@ -44,6 +56,9 @@ Esta página explica alguns detalhes do funcionamento do siga-wf
 
 - Através da classe [WfFunctionMapper.java](https://code.google.com/p/projeto-siga/source/browse/siga-wf/src/br/gov/jfrj/siga/wf/util/WfFunctionMapper.java)
 
+## Como são geradas as tabelas usadas pelo Workflow? 
+
+- As tabelas são geradas pelo script https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql, montado a partir do arquivo constante no pacote do JBPM.
 
 ## Como o siga-wf sabe resolver os e-mails das pessoas/lotações?
 
