@@ -14,7 +14,7 @@ Esta página explica alguns detalhes do funcionamento do siga-wf
 
 ## Referências
 
-- [Documentação Técnica do Siga-WF](http://docs.jboss.com/jbpm/v3.2/userguide/html_single/)
+- [Documentação Técnica do Siga-WF](https://github.com/projeto-siga/siga/wiki/Siga-WF---Documenta%C3%A7%C3%A3o-T%C3%A9cnica)
 - [Manual Jbpm 3](http://docs.jboss.com/jbpm/v3.2/userguide/html_single/)
 - [Manual de procedimento do SIGA-WF](https://projeto-siga.googlecode.com/files/WFManualDeProcedimentoV2.doc)
 - [Estudo de caso de aplicação de workflow](https://docs.google.com/file/d/0B3wJnNJHxdaiNFBHb1REWDBpX28)
