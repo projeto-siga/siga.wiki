@@ -72,6 +72,58 @@ Página que explica alguns detalhes do funcionamento do siga-wf
 - Caso o procedimento tenha sido encerrado, o campo end_ da tabela JBPM_PROCESSINSTANCE estará preenchido. A data da última tarefa do procedimento contante na tabela JBPM_TASKINSTANCE será igual à data de encerramento do procedimento. Além disso, o campo actorid conterá a matrícula do usuário que encerrou o procedimento (workflow). 
 - Obs: Se os milisegundos da data estão todos zerados, provavelmente o encerramento foi feito manualmente a pedido do usuário. 
 
+# Solução de Problemas
+
+## Alterando a designação de tarefas para perfis (gestores, fiscais técnicos e fiscais adminitrativos) após o procedimento ser iniciado
+
+- Quando um processo do Workflow é iniciado (hoje, a partir da assinatura do processo do Siga-Doc), o Siga-Wf pode definir, como pooled actors, as pessoas e lotações que possuem determinados perfis no processo. Se essa informação do processo for alterada após o início do workflow, o sistema não fará a atualização automática. Para fazer isso manualmente, ou seja, alterar a designação de tarefas após o procedimento ser iniciado, devem ser seguidos os seguintes passos: 
+
+1. Verifique quem está designado como responsável pela tarefa 
+	- Clique no menu SIGA/Módulos/Workflow
+	- Clique no menu SIGA/Ferramentas/Designar Tarefas/[nome do procedimento]  
+	- Localize a tarefa e anote a expressão do responsável (Ex: variable(_doc_perfil_fiscal_adm)) 
+
+2. Identifique a variável do perfil localizada no passo 1 (ex variável: _doc_perfil_fiscal_adm, ex doc: JFRJ-TIP-ANO/numero.01) 
+
+	`SELECT id_,PROCESSINSTANCE_,NAME_,STRINGVALUE_ `
+	`FROM JBPM_VARIABLEINSTANCE  `
+	`WHERE  `
+	  `NAME_ = '[nome_da_variavel]'  `
+	  `AND PROCESSINSTANCE_ in  `
+	    `(SELECT DISTINCT PROCESSINSTANCE_  `
+	      `FROM JBPM_VARIABLEINSTANCE  `
+	      `WHERE  `
+	        `STRINGVALUE_ LIKE '%[numero do documento]%' `
+	    `);     `
+
+3. Faça a atualização propriamente dita 
+
+	`UPDATE JBPM_VARIABLEINSTANCE SET STRINGVALUE_ = '[RJsigla_lotacao]' WHERE ID_ = [id_variable_instance]; `
+
+4. Execute esta query: 
+
+	`SELECT *  `
+	`FROM JBPM_POOLEDACTOR  `
+	`WHERE ID_ IN ( `
+		`SELECT POOLEDACTOR_  `
+		`FROM JBPM_TASKACTORPOOL  `
+		`WHERE TASKINSTANCE_ IN ( `
+			`SELECT ID_  `
+			`FROM JBPM_TASKINSTANCE  `
+	                `WHERE END_ IS NULL  `
+			`AND TOKEN_ IN ( `
+				`SELECT TOKEN_  `
+				`FROM JBPM_VARIABLEINSTANCE  `
+				`WHERE NAME_ = '[nome_da_variavel]' `
+	                        `AND PROCESSINSTANCE_ = [id_process_instance] `
+			`) `
+		`) `
+	`); `
+
+5. Execute se o ACTORID_ for igual à lotação original: 
+
+	`UPDATE JBPM_POOLEDACTOR SET ACTORID_ = 'RJ[sigla_lotacao]' WHERE ID_ = [id_pooled_actor]; `
+
 ## Referências
 
 - [Manual Jbpm 3](http://docs.jboss.com/jbpm/v3.2/userguide/html_single/)
