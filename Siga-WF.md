@@ -23,9 +23,9 @@ Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se c
 - Uma observação é que, se a definição da equipe atendente da tarefa não for feita, ocorrerá erro ao instanciar o processo do workflow (etapa que ocorre no momento da assinatura do processo no Siga-Doc). 
 - Além da pré-definição da lotação atendente, quando uma pessoa acessa uma tarefa e clica em Prosseguir, ela é marcada como a responsável por aquela tarefa. Se o fluxo retornar àquele ponto, a pessoa já será automaticamente aceita pelo Siga-Wf como a atendente. 
 
-## É possível definir os atendentes das tarefas diretamente na definição do processo?
+## É possível estabelecer os atendentes das tarefas diretamente na definição do processo?
 
-Seria possível fazer essa associação na própria definição do processo, mas isso o tornaria menos flexível, restrito a um ambiente organizacional específico. Então, não é recomendável fazer essa definição estática, mas sim pela interface do sistema, após ter sido feito o deploy da definição do processo.
+- Seria possível fazer essa associação na própria definição do processo, mas isso o tornaria menos flexível, restrito a um ambiente organizacional específico. Então, não é recomendável fazer essa definição estática, mas sim pela interface do sistema, após ter sido feito o deploy da definição do processo.
 
 ## Um documento cujo fluxo já está em andamento é afetado pelas alterações na definição do processo?
 
@@ -33,7 +33,7 @@ Seria possível fazer essa associação na própria definição do processo, mas
 
 ## É possível dar andamento em tarefa de outra pessoa?
 
-Sim, desde que a tarefa esteja com outra pessoa da mesma lotação. Basta, na página inicial, acessar as tarefas cujo atendente é a lotação e clicar em Prosseguir. 
+- Sim, desde que a tarefa esteja com outra pessoa da mesma lotação. Basta, na página inicial, acessar as tarefas cujo atendente é a lotação e clicar em Prosseguir. 
 
 ## É possível associar um fluxo a um processo do Siga-Doc já existente? 
 
