@@ -57,7 +57,7 @@
 
 ## Como o siga-wf sabe quem deve executar a tarefa?
 
-- Através da classe [WfAddressResolver.java](https://code.google.com/p/projeto-siga/source/browse/siga-wf/src/br/gov/jfrj/siga/wf/util/WfAssignmentHandler.java)
+- Através da classe [WfAssignmentHandler.java](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/util/WfAssignmentHandler.java). Essa classe, que estende um handler do JBPM, é chamada quando uma tarefa é criada, ao ser instanciado o processo. Nessa classe, o actorID é associado a um usuário do Corporativo. No arquivo [jbpmcfg.xml](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/jbpm.cfg.xml) fica a definição de que essa é a classe a ser usada como Handle.
 
 ## Como o siga-wf sabe quem é o titular e o cadastrante do processo?
 
