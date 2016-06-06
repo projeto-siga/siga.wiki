@@ -85,6 +85,14 @@
 - Caso o procedimento tenha sido encerrado, o campo end_ da tabela JBPM_PROCESSINSTANCE estará preenchido. A data da última tarefa do procedimento contante na tabela JBPM_TASKINSTANCE será igual à data de encerramento do procedimento. Além disso, o campo actorid conterá a matrícula do usuário que encerrou o procedimento (workflow). 
 - Obs: Se os milisegundos da data estão todos zerados, provavelmente o encerramento foi feito manualmente a pedido do usuário. 
 
+## Como ficam armazenados os atendentes das tarefas de um processo? 
+
+- A definição feita pela tela Designar Tarefas fica na tabela de configurações. 
+
+## O que deve ser feito se a sigla de uma lotação mudar durante a execução de um processo que a referencia?
+
+- Quando o processo é instanciado, o Siga-Wf já acessa as configurações e verifica se alguma das lotações definidas como atendentes do processo deixou de existir no Corporativo. Mas quando uma lotação tem a sigla alterada no meio da execução do processo, ocorre erro ao exibir a tarja do workflow dentro de um documento. Nesse caso, além de atualizar a definição dos atendentes por meio da tela Designar Tarefas, é necessário executar queries para atualizar as tarefas dos processos já iniciados, conforme a seção abaixo. 
+
 # Solução de Problemas
 
 ## Alterando a designação de tarefas para perfis (gestores, fiscais técnicos e fiscais adminitrativos) após o procedimento ser iniciado
