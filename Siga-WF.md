@@ -9,7 +9,7 @@ Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se c
 
 # Documentação Técnica
 
-- Para acessar a documentação técnica do Siga-Wf, [clique aqui](https://github.com/projeto-siga/siga/wiki/Siga-WF---Documenta%C3%A7%C3%A3o-T%C3%A9cnica)
+- Para acessar a documentação técnica do Siga-Wf, [clique aqui](https://github.com/projeto-siga/siga/wiki/Siga-WF-Documenta%C3%A7%C3%A3o-T%C3%A9cnica)
 
 # Perguntas e respostas
 
