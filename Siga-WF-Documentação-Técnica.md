@@ -19,7 +19,7 @@
 
 ## Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) criar um workflow após a assinatura?
 
-- Através da [chamada](https://code.google.com/p/projeto-siga/source/browse/sigaex/WebContent/paginas/expediente/modelos/sec.jsp#127) da tag [mod:assinatura](https://code.google.com/p/projeto-siga/source/browse/sigaex/WebContent/WEB-INF/tags/mod/assinatura.tag)
+- Através da [chamada](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/paginas/expediente/modelos/sec.jsp) da tag [mod:assinatura](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/WEB-INF/tags/assinatura.tag)
 
 ## E como modelos em freemarker podem chamar o siga-wf?
 
