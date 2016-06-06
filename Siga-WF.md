@@ -44,4 +44,9 @@ Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se c
 - Não, visto que o uso do workflow implica transferência automática de documentos, o que não se adequa à realidade física.
 
 ## É possível designar uma tarefa para outra equipe?
-- Qualquer pessoa de uma equipe designada para atender a uma tarefa pode direcionar a tarefa para outra equipe. Inicialmente, essa designação podia ser feita apenas na vertical, ou seja, apenas para lotações acima ou abaixo na hierarquia. A partir de uma certa versão, essa restrição foi eliminada, de modo que é possível designar uma tarefa para qualquer lotação.
+
+- Qualquer pessoa de uma equipe designada para atender a uma tarefa pode direcionar a tarefa para outra equipe. Inicialmente, essa designação podia ser feita apenas na vertical, ou seja, apenas para lotações acima ou abaixo na hierarquia. A partir de uma certa versão, essa restrição foi eliminada, de modo que é possível designar uma tarefa para qualquer lotação. isso pode ser feito na tela que exibe a tarefa (exibida clicando-se sobre a tarefa na página inicial ou na tarja da parte superior da tela de exibição de um processo do Siga-Doc).
+
+## O que significa, no Siga-Wf, o estado Aguardando Andamento?
+
+- Uma tarefa aparece nesse estado, na tarja do Siga-Wf exibida no processo do Siga-Doc, quando o responsável pela tarefa ainda não está definido, mesmo já estando a tarefa designada para uma equipe. Diferentemente do que ocorre no Siga-Doc, as tarefas Aguardando Andamento não aparecem com essa descrição no quadro do Siga-Wf, na página inicial.
