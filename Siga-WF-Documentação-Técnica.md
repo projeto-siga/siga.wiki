@@ -11,6 +11,8 @@
 - Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. Quando um processo do workflow é iniciado sem associação a um processo do Siga-Doc, o token permanece parado nessa task, aguardando que o responsável (obrigatoriamente) informe o número do documento que será associado ao workflow.
 - Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa
 - Token: representa a execução do processo. Um token transita pelo fluxo e pode conter variáveis (assim como as variáveis do processo). O gestor define as variáveis do processo ao montar o gráfico usando a JPDL e também faz referência a elas em outros pontos do arquivo XML. Essa operação é, naturalmente, sujeita a erros. Um token pode se dividir, nos forks, embora não usemos esse recurso no Siga-WF.
+- Swimlane: é um agrupamento de nodes. Quando uma das tarefas é alocada a uma pessoa (ou seja, é definido o actorID), o workflow memoriza a pessoa alocada, de modo que, caindo novamente o token cair numa outra task do mesmo swimlane, o actorID é o mesmo. O script abaixo, em "Problemas e Soluções", já leva em conta os swimlanes ao redefinir pessoas designadas.
+- Event: Dentro de uma task pode haver um event (node-live, por exemplo, representando o momento da saída do nodo). Um event pode executar um script. Ver processDefinition.xml. É possível também inserir uma tag <action>, dentro da definição de uma transição.
 - job executor - wfthreadfilter abre threads que ficam o estado atual do processo.
 
 # Perguntas e Respostas
