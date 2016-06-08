@@ -2,14 +2,14 @@
 
 ## Alguns conceitos
 
-- JPDL: linguagem baseada em XML usada para definir os processos (https://docs.jboss.org/jbpm/v3/userguide/jpdl.html)
+- JPDL: linguagem baseada em XML usada para definir os processos ([documentação jPDL](https://docs.jboss.org/jbpm/v3/userguide/jpdl.html))
 - Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático. Um node poderia também iniciar um outro proceso, embora esse recurso não seja usado no Siga-Wf
-- Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades. Cada um desses nodes dá origem a uma tela (/sigawf/app/task, baseada em https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/webapp/WEB-INF/page/app/task.jsp). Para cada saída possível do node, há um botão de confirmação. Quando há uma variável na tarefa que pede o número de um documento, é exibido um campo Seleção na tela. Essa tela possui também uma seção "Comentários", que lista as wftaskinstances anteriores, uma parte contendo campos para definição da pessoa responsável (actorId) e da lotação (pooled actors), e uma área que permite referenciar um conhecimento contendo orientações ao usuário sobre como executar a tarefa.
+- Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades. Cada um desses nodes dá origem a uma tela (/sigawf/app/task, baseada em [task.jsp] (https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/webapp/WEB-INF/page/app/task.jsp)). Para cada saída possível do node, há um botão de confirmação. Quando há uma variável na tarefa que pede o número de um documento, é exibido um campo Seleção na tela. Essa tela possui também uma seção "Comentários", que lista as wftaskinstances anteriores, uma parte contendo campos para definição da pessoa responsável (actorId) e da lotação (pooled actors), e uma área que permite referenciar um conhecimento contendo orientações ao usuário sobre como executar a tarefa.
 - Task: é uma tarefa, produzida por um task node (embora possa ser produzida por outros meios). Sempre é executada por humanos. Um task node pode possuir mais de uma task. Nesse caso, o fluxo prossegue, saindo da task node, quando essas várias tasks componentes são executadas. 
-- Task list: lista de tarefas de cada pessoa. O que o método getTaskList (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/bl/WfBL.java) faz é passar os actorIDs e obter as tarefas alocadas pra essas pessoas. Wf não tem o conceito de lotação. É necessário passar a lista de actorIDs.
+- Task list: lista de tarefas de cada pessoa. O que o método [getTaskList] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/bl/WfBL.java) faz é passar os actorIDs e obter as tarefas alocadas pra essas pessoas. Wf não tem o conceito de lotação. É necessário passar a lista de actorIDs.
 - Decision node - representa uma decisão tomada pelo sistema. Não por uma pessoa pois, nesse caso, seria uma task node com duas saídas.
 - Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. Quando um processo do workflow é iniciado sem associação a um processo do Siga-Doc, o token permanece parado nessa task, aguardando que o responsável (obrigatoriamente) informe o número do documento que será associado ao workflow.
-- Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa. Quando uma instância do processo é criada, são geradas as task instances. o Siga-Wf então verifica se há informações suficientes pra se saber de quem serão todas as tarefas. Quando cada tarefa é instanciada, o pooled actors é preenchido. Apenas quando se clica em prosseguir (ou em Pegar) é que se define o actorID da tarefa.
+- Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa. Quando uma instância do processo é criada, são geradas as task instances. o Siga-Wf então verifica se há informações suficientes pra se saber de quem serão todas as tarefas. Quando cada tarefa é instanciada, o pooled actors é preenchido. Apenas quando se clica em prosseguir (ou em Pegar) é que se define o actorID da tarefa. 
 - Token: representa a execução do processo. Um token transita pelo fluxo e pode conter variáveis (assim como as variáveis do processo). O gestor define as variáveis do processo ao montar o gráfico usando a JPDL e também faz referência a elas em outros pontos do arquivo XML. Essa operação é, naturalmente, sujeita a erros. Um token pode se dividir, nos forks, embora não usemos esse recurso no Siga-WF.
 - Swimlane: é um agrupamento de nodes. Quando uma das tarefas é alocada a uma pessoa (ou seja, é definido o actorID), o workflow memoriza a pessoa alocada, de modo que, caindo novamente o token cair numa outra task do mesmo swimlane, o actorID é o mesmo. O script abaixo, em "Problemas e Soluções", já leva em conta os swimlanes ao redefinir pessoas designadas.
 - Event: Dentro de uma task pode haver um event (node-live, por exemplo, representando o momento da saída do nodo). Um event pode executar um script. Ver processDefinition.xml. É possível também inserir uma tag <action>, dentro da definição de uma transição.
@@ -17,19 +17,20 @@
 
 # Perguntas e Respostas
 
-## Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) criar um workflow após a assinatura?
+## Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) cria um workflow após a assinatura?
 
 - Através da [chamada](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/paginas/expediente/modelos/sec.jsp) da tag [mod:assinatura](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/WEB-INF/tags/assinatura.tag)
 
 ## E como modelos em freemarker podem chamar o siga-wf?
 
-- Definindo a macro pre_assinatura no modelo geral que é processada em [ExMovimentacaoAction.java](https://code.google.com/p/projeto-siga/source/browse/sigaex/src/br/gov/jfrj/webwork/action/ExMovimentacaoAction.java#1077)
-
+- Definindo a macro pre_assinatura no modelo geral que é processada em [ExMovimentacaoController.java](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExMovimentacaoController.java)
+```
     [#macro pre_assinatura]
         [#if gerar_pre_assinatura!false]
             [#nested]
         [/#if]
     [/#macro]
+```
 
 ## Como chamar um webservice do SIGA-DOC a partir do SIGA-WF
 
@@ -49,7 +50,7 @@
 
 ## Como são geradas as tabelas usadas pelo Workflow? 
 
-- As tabelas são geradas pelo script https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql, montado a partir do arquivo constante no pacote do JBPM.
+- As tabelas são geradas pelo [script] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql), montado a partir do arquivo constante no pacote do JBPM.
 
 ## Como o siga-wf sabe resolver os e-mails das pessoas/lotações?
 
@@ -76,7 +77,7 @@
 	`where STRINGVALUE_ like ‘<código do processo do Siga-Doc>’; `
 
 	`select * from SIGAWF.JBPM_PROCESSINSTANCE `
-	`where id_ = NNNNN; 
+	`where id_ = NNNNN;` 
 
 	`select * `
 	`from SIGAWF.JBPM_TASKINSTANCE `
@@ -84,6 +85,12 @@
 
 - Caso o procedimento tenha sido encerrado, o campo end_ da tabela JBPM_PROCESSINSTANCE estará preenchido. A data da última tarefa do procedimento contante na tabela JBPM_TASKINSTANCE será igual à data de encerramento do procedimento. Além disso, o campo actorid conterá a matrícula do usuário que encerrou o procedimento (workflow). 
 - Obs: Se os milisegundos da data estão todos zerados, provavelmente o encerramento foi feito manualmente a pedido do usuário. 
+
+## Como identificar as tarefas que ainda não foram executadas no Siga-Wf?
+
+- `select *`
+`from SIGAWF.JBPM_TASKINSTANCE `
+`where actorid_ is null;`
 
 ## Como ficam armazenados os atendentes das tarefas de um processo? 
 
