@@ -1,9 +1,9 @@
 
 # Introdução
 
-Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se consultar as seguintes fontes:
+Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se também consultar as seguintes fontes:
 
-- [Manual Jbpm 3](https://docs.jboss.org/jbpm/v3.2/userguide/html/)
+- [Manual Jbpm 3 (engine que serve de base para o Siga-Wf)](https://docs.jboss.org/jbpm/v3.2/userguide/html/)
 - [Manual de procedimento do SIGA-WF](https://projeto-siga.googlecode.com/files/WFManualDeProcedimentoV2.doc)
 - [Estudo de caso de aplicação de workflow](https://docs.google.com/file/d/0B3wJnNJHxdaiNFBHb1REWDBpX28)
 
@@ -11,25 +11,23 @@ Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se c
 
 - Para acessar a documentação técnica do Siga-Wf, [clique aqui](https://github.com/projeto-siga/siga/wiki/Siga-WF-Documenta%C3%A7%C3%A3o-T%C3%A9cnica)
 
-# Perguntas e respostas
+# Utilização do Siga-Wf
 
-## Como inserir ou atualizar um fluxo no Siga-Wf? 
+## Elaborando fluxos
 
-- Pode ser usada uma ferramenta como o plugin GPD, para o Eclipse. A ferramenta deve estar configurada para fazer deploy da definição do processo apontando para a URL que direciona para o UploaderServlet, do Siga-Wf (.../sigawf/upload). O endereço completo dependerá da configuração do ambiente. Isso guardará, na base de dados do Siga-Wf, a nova definição. Após isso, deverão ser associados os atendentes às tarefas do processo, pela interface do sistema.
+- A criação dos fluxos em uso no Siga-Doc foi feita por meio da [ferramenta GPD](http://docs.jboss.org/jbpm/v3/gpd/index.html), que é um plugin do JBPM para a IDE Eclipse e possibilita a geração gráfica do fluxo, gerando o arquivo XML necessário a partir do desenho.
+- Após desenhado o fluxo, deve ser feito o deploy da definição do prcocesso para dentro do Siga-Wf. A ferramenta deve estar configurada para fazer deploy apontando para a URL .../sigawf/upload (o endereço completo dependerá da configuração do ambiente). o deploy guardará, na base de dados do Siga-Wf, a nova definição. 
+- Um novo deploy de um fluxo não causa a alteração na execução dos processos do Siga-Wf já iniciados. Quando uma instância de um processo do Siga-Wf inicia, ela prossegue usando a mesma definição de processo até o seu fim. Apenas os fluxos iniciados a partir do momento em que a definição for alterada (ou seja, a partir do deploy) correrão sob a nova definição.
 
-## Como são definidos os atendentes das tarefas?
+## Definindo os atendentes das tarefas do fluxo
 
-- Após ter sido feito o deploy da definição do processo, acessa-se a opção Ferramentas -> Designar Tarefas para se definir o executor de cada tarefa, que não necessariamente é uma lotação - pode ser um papel, por exemplo, o o gestor do processo do Siga-Doc. Nesse caso, quando o processo do Siga-Doc for assinado e o workflow for disparado, será verificado quem é o o gestor. Esse valor será então inserido na instância do processo do workflow. Assim, se, no fluxo, uma equipe é dona de uma tarefa, é porque foi usado esse recurso para defini-la como tal, seja diretamente ou por meio de um papel referenciado pelo fluxo. 
+- Após ter sido feito o deploy da definição do processo, acessa-se a opção Ferramentas -> Designar Tarefas para se definir o executor de cada tarefa. O atendente não necessariamente é uma lotação - pode ser um papel (por exemplo, o gestor do processo do Siga-Doc). Nesse caso, quando o processo do Siga-Doc for assinado e o processo do workflow for disparado, será verificado quem é o o gestor no Siga-Doc. Esse valor será então inserido na instância do processo do workflow. Assim, se, no fluxo, uma equipe é dona de uma tarefa, é porque foi usado esse recurso para defini-la como tal, seja diretamente ou por meio de um papel referenciado pelo fluxo. 
 - Uma observação é que, se a definição da equipe atendente da tarefa não for feita, ocorrerá erro ao instanciar o processo do workflow (etapa que ocorre no momento da assinatura do processo no Siga-Doc). 
 - Além da pré-definição da lotação atendente, quando uma pessoa acessa uma tarefa e clica em Prosseguir, ela é marcada como a responsável por aquela tarefa. Se o fluxo retornar àquele ponto, a pessoa já será automaticamente aceita pelo Siga-Wf como a atendente. 
 
 ## É possível estabelecer os atendentes das tarefas diretamente na definição do processo?
 
 - Seria possível fazer essa associação na própria definição do processo, mas isso o tornaria menos flexível, restrito a um ambiente organizacional específico. Então, não é recomendável fazer essa definição estática, mas sim pela interface do sistema, após ter sido feito o deploy da definição do processo.
-
-## Um documento cujo fluxo já está em andamento é afetado pelas alterações na definição do processo?
-
-- Não. Quando uma instância de um processo inicia, ela prossegue usando a mesma definição de processo até o seu fim. Apenas os fluxos iniciados a partir do momento em que a definição for alterada correrão sob a nova definição.
 
 ## É possível dar andamento em tarefa de outra pessoa?
 
