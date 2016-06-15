@@ -1,6 +1,10 @@
 
 # Introdução
 
+explicar que o siga-doc e o wf são separados e que um gera o outro
+explicar o swimlane na definição das tarefas
+mencionar que bnão é só siga-doc. É só exemplo
+
 Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se também consultar as seguintes fontes:
 
 - [Manual Jbpm 3 (engine que serve de base para o Siga-Wf)](https://docs.jboss.org/jbpm/v3.2/userguide/html/)
