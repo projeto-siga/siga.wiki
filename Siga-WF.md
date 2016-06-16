@@ -1,13 +1,12 @@
 
 # Introdução
 
-explicar que o siga-doc e o wf são separados e que um gera o outro
-explicar o swimlane na definição das tarefas
-mencionar que bnão é só siga-doc. É só exemplo
+O Siga-Wf é um módulo do Siga que usa a ferramenta [JBMP 3](https://docs.jboss.org/jbpm/v3.2/userguide/html/) para orquestrar a execução de tarefas. Essas tarefas são alocadas para pessoas e lotações conforme um mapa de tarefas, representando um fluxo predefinido, sendo cada tarefa designada a uma pessoa ou lotação. Na página inicial, são exibidas as tarefas alocadas para a pessoa ou lotação que está utilizando o sistema.
 
-Esta página explica alguns detalhes do funcionamento do siga-wf. Recomenda-se também consultar as seguintes fontes:
+O Siga-Wf independe do módulo que o utiliza. Por exemplo, um documento do Siga-Doc pode estar associado a um processo do Siga-Wf. Ambos os módulos podem ser configurados de modo que um movimento no documento dispare uma ação no workflow, e vice-versa. Vários exemplos práticos dados nesta página se referem à integração entre o Siga-Doc e o Siga-Wf, mas poderiam também aludir à associação do workflow com outros módulos.
 
-- [Manual Jbpm 3 (engine que serve de base para o Siga-Wf)](https://docs.jboss.org/jbpm/v3.2/userguide/html/)
+Recomenda-se também consultar as seguintes fontes:
+
 - [Manual de procedimento do SIGA-WF](https://projeto-siga.googlecode.com/files/WFManualDeProcedimentoV2.doc)
 - [Estudo de caso de aplicação de workflow](https://docs.google.com/file/d/0B3wJnNJHxdaiNFBHb1REWDBpX28)
 
