@@ -40,20 +40,22 @@ Os demais personagens terão acesso ao documento conforme a seguinte tabela:
 Personagem | Público | Limitado Órgão | Entre Lotações | Entre Pessoas | Pessoa p/ Sub. | Sub p/ Pessoa
 ---------- | ------- | -------------- | -------------- | ------------- | ---------------| -------------
 Lotação cadastrante|V|V|V|-|-|V
-Lotação destinatária|V|V|V|-<sup>*1</sup>|V|V
-Lotações atendentes <sup>*2</sup>|V|V|V|V|V|V
-Órgão Cadastrante <sup>*3</sup>|V|V|-|-|-|-
-Órgão destinatário <sup>*4</sup>|V|-|-|-|-|-
+Lotação destinatária|V|V|V|-<sup>*1</sup>|V|V<sup>*2</sup>
+Lotações atendentes <sup>*3</sup>|V|V|V|V|V|V
+Órgão Cadastrante <sup>*4</sup>|V|V|-|-|-|-
+Órgão destinatário <sup>*5</sup>|V|-|-|-|-|-
 Órgãos Atendentes |V|V|-|-|-|-
-Subsecretaria cadastrante <sup>*5</sup>|V|V|-|-|-|V
+Subsecretaria cadastrante <sup>*6</sup>|V|V|-|-|-|V
 Subsecretaria destinatária|V|-|-|-|V|-
 
 <sup>*1</sup>: Se uma lotação (não só uma pessoa) for definida como destinatária de um documento limitado entre pessoas, essa lotação, mesmo assim, não terá acesso ao documento. Caso isso seja necessário, deverá ser feita uma transferência do documento para toda a lotação. Verificar se essa regra precisa de revisão.
 
-<sup>*2</sup>: Como se pode observar, as lotações atendentes (por exemplo, em transferências feitas para lotações em vez de pessoas específicas) terão sempre acesso ao documento, mesmo estando limitado entre pessoas (ou tornando-se por posterior redefinição de sigilo). Não há uma forma de impedir que essas lotações percam o acesso ao documento.
+<sup>*2</sup>: Apenas se uma lotação for definida como destinatária em vez de uma pessoa.
 
-<sup>*3</sup>: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente. O mesmo conceito vale para o cadastrante e o destinatário.
+<sup>*3</sup>: Como se pode observar, as lotações atendentes (por exemplo, em transferências feitas para lotações em vez de pessoas específicas) terão sempre acesso ao documento, mesmo estando limitado entre pessoas (ou tornando-se por posterior redefinição de sigilo). Não há uma forma de impedir que essas lotações percam o acesso ao documento.
 
-<sup>*4</sup>: Se o documento for limitado ao órgão, o acesso não será automaticamente estendido ao órgão a que pertence a lotação ou pessoa destinatária. Caso isso seja necessário, deverá ser feita uma transferência do documento a lotação ou pessoa.
+<sup>*4</sup>: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente. O mesmo conceito vale para o cadastrante e o destinatário.
 
-<sup>*5</sup>: Entende-se como subsecretaria a lotação cuja sigla possui três letras e que está no topo da hierarquia em que se encontra a lotação ou pessoa referenciada como atendente, cadastrante ou destinatária. 
+<sup>*5</sup>: Se o documento for limitado ao órgão, o acesso não será automaticamente estendido ao órgão a que pertence a lotação ou pessoa destinatária. Caso isso seja necessário, deverá ser feita uma transferência do documento a lotação ou pessoa.
+
+<sup>*6</sup>: Entende-se como subsecretaria a lotação cuja sigla possui três letras e que está no topo da hierarquia em que se encontra a lotação ou pessoa referenciada como atendente, cadastrante ou destinatária. 
