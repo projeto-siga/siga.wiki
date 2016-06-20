@@ -2,7 +2,7 @@
 
 ## Introdução
 
-- - - - - 
+O Siga-Doc é o módulo do Siga para gestão documental. 
 
 ## Conteúdo
 
