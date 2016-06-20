@@ -2,7 +2,7 @@
 
 ## Introdução
 
-O Siga-Doc permite o acesso a um documento conforme o estado em que ele se encontra e obedecendo às regras predefinidas para cada nível de acesso. 
+O Siga-Doc permite o acesso a um documento conforme o estado em que ele se encontra, obedecendo às regras predefinidas para cada nível de acesso. 
 
 O nível de acesso de um documento é estabelecido combinando-se o nível de acesso do documento atual e dos seus pais, ou seja, dos documentos aos quais as vias e volumes do documento em questão estão juntados. Assim, juntar um documento limitado entre pessoas a um outro público fará com que o primeiro se torne público. O contrário, porém, não acontece. Um documento limitado entre pessoas que tenha um público juntado a si não se tornará público.
 
@@ -24,7 +24,7 @@ Se o documento tiver sido cancelado ou tornado sem efeito, ele poderá ser visua
 - Subscritor
 - Titular
 
-Após a assinatura, os seguintes personagens do documento têm permissão para acessá-lo, independentemente do nível de acesso:
+Após a assinatura, os seguintes personagens do documento terão permissão para acessá-lo, independentemente do nível de acesso:
 - Subscritor
 - Titular
 - Subscritores das movimentações de despacho
@@ -40,20 +40,20 @@ Os demais personagens terão acesso ao documento conforme a seguinte tabela:
 Personagem | Público | Limitado Órgão | Entre Lotações | Entre Pessoas | Pessoa p/ Sub. | Sub p/ Pessoa
 ---------- | ------- | -------------- | -------------- | ------------- | ---------------| -------------
 Lotação cadastrante|V|V|V|-|-|V
-Lotação destinatária|V|V|V|-*1|V|V
-Lotações atendentes *2|V|V|V|V|V|V
-Órgão Cadastrante *3|V|V|-|-|-|-
-Órgão destinatário *4|V|-|-|-|-|-
+Lotação destinatária|V|V|V|-<sup>*1</sup>|V|V
+Lotações atendentes <sup>*2</sup>|V|V|V|V|V|V
+Órgão Cadastrante <sup>*3</sup>|V|V|-|-|-|-
+Órgão destinatário <sup>*4</sup>|V|-|-|-|-|-
 Órgãos Atendentes |V|V|-|-|-|-
-Subsecretaria cadastrante *5
+Subsecretaria cadastrante <sup>*5</sup>|V|V|-|-|-|V
 Subsecretaria destinatária|V|-|-|-|V|-
 
-*1: Se uma lotação (não só uma pessoa) for definida como destinatária de um documento limitado entre pessoas, essa lotação, mesmo assim, não terá acesso ao documento. Caso isso seja necessário, deverá ser feita uma transferência do documento para toda a lotação. Verificar se essa regra precisa de revisão.
+<sup>*1</sup>: Se uma lotação (não só uma pessoa) for definida como destinatária de um documento limitado entre pessoas, essa lotação, mesmo assim, não terá acesso ao documento. Caso isso seja necessário, deverá ser feita uma transferência do documento para toda a lotação. Verificar se essa regra precisa de revisão.
 
-*2: Como se pode observar, as lotações atendentes (por exemplo, em transferências feitas para lotações em vez de pessoas específicas) terão sempre acesso ao documento, mesmo estando limitado entre pessoas (ou tornando-se por posterior redefinição de sigilo). Não há uma forma de impedir que essas lotações percam o acesso ao documento.
+<sup>*2</sup>: Como se pode observar, as lotações atendentes (por exemplo, em transferências feitas para lotações em vez de pessoas específicas) terão sempre acesso ao documento, mesmo estando limitado entre pessoas (ou tornando-se por posterior redefinição de sigilo). Não há uma forma de impedir que essas lotações percam o acesso ao documento.
 
-*3: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente. O mesmo conceito vale para o cadastrante e o destinatário.
+<sup>*3</sup>: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente. O mesmo conceito vale para o cadastrante e o destinatário.
 
-*4: Se o documento for limitado ao órgão, o acesso não será automaticamente estendido ao órgão a que pertence a lotação ou pessoa destinatária. Caso isso seja necessário, deverá ser feita uma transferência do documento a lotação ou pessoa.
+<sup>*4</sup>: Se o documento for limitado ao órgão, o acesso não será automaticamente estendido ao órgão a que pertence a lotação ou pessoa destinatária. Caso isso seja necessário, deverá ser feita uma transferência do documento a lotação ou pessoa.
 
-*5: Entende-se como subsecretaria a lotação cuja sigla possui três letras e que está no topo da hierarquia em que se encontra a lotação ou pessoa referenciada como atendente, cadastrante ou destinatária. 
+<sup>*5</sup>: Entende-se como subsecretaria a lotação cuja sigla possui três letras e que está no topo da hierarquia em que se encontra a lotação ou pessoa referenciada como atendente, cadastrante ou destinatária. 
