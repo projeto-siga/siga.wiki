@@ -1,22 +1,23 @@
-# Descreve o processo de liberação de versões.
-
-<font color="red" size="5"><b>Atenção!<br> </br></b></font> <font color="red" size="4">Este documento ainda não é válido e está sendo elaborado. Desconsidere o seu conteúdo!</font>
-
-
-
-
+# Processo de liberação de versões.
 
 # Introdução
 
-Este documento visa orientar os desenvolvedores no momento de colocar uma versão do siga em produção de modo que haja um controle de versão definido.
-
+Esta página visa explicar o versionamento do Siga e orientar os desenvolvedores na liberação de versão do siga em produção, de modo que haja um controle de versão definido.
  
-## Quando uma versão está prestes a entrar em produção. O que fazer?
+## Numeração das versões
 
-Quando estamos prontos para liberar uma versão, criamos um branch abaixo de "/releases" (ex: "/releases/1.5") partindo do branch "master" com o propósito de correção de bugs relacionados à versão a ser liberada. O desenvolvimento de novas características continua no branch "master".
+Os números de versão no Siga seguem o formato A.B.C.D, em que cada parte significa o seguinte:
+- A: versão do sistema (modifica-se quando altera totalmente o modo de funcionamento do sistema seja interna ou externamente. Por exemplo: troca de tecnologias ou mudanças radicais na interface do usuário ou API);
+- B: liberações maiores (periódica, exigem modificações de configuração. Incompatível com a versão anterior. Por exemplo: novas configurações no servidor de aplicação, mudança no bd, criação de diretórios, etc.);
+- C: liberações menores (periódica, não exigem modificações de configuração. Pode-se utilizar a versão anterior sem prejuízo);
+- D: liberações emergenciais (hotfix. Correções de incidentes impeditivos);
 
-## E após entrar em produção. Como proceder?
+# Conteúdo das versões
 
-Assim que a versão entrar em produção, é importante marcar a versão com uma "tag" (ex: "/tags/1.5.0") para que se saiba exatamente qual versão foi feita deploy no servidor.
+Para acessar a lista de correções e melhorias liberadas numa versão, acesse a página https://github.com/projeto-siga/siga/milestones?state=closed e selecione uma das milestones, que correspondem às versões, para listar as issues resolvidas.
 
-No git, via eclipse, quando é criado um branch ou tag, todos os projetos são colocados são incluídos no branch ou tag (não se trabalha com um projeto em branches diferentes ao mesmo tempo)
+## Processo de liberação de versões
+
+Quando uma versão está pronta para ser liberada, é criado um branch com nome no formato release-A.B.C.D, onde as letras A a D representam o número da versão, conforme explicado acima. Esse branch é formado a partir do ponto em que o branch develop se encontra no momento do fechamento da versão. Nesse instante, as issues previstas para a versão que ainda não tenham sido fechadas são direcionadas para a milestone referente à versão seguinte.
+
+Ao liberar a versão em produção, ocorre o fechamento da milestone correspondente à versão. Os commits do branch release são então levados para o branch master. É gerada também uma tag com o número da versão.
