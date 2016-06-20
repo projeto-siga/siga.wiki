@@ -39,14 +39,14 @@ Os demais personagens terão acesso ao documento conforme a seguinte tabela:
 
 Personagem | Público | Limitado Órgão | Entre Lotações | Entre Pessoas | Pessoa p/ Sub. | Sub p/ Pessoa
 ---------- | ------- | -------------- | -------------- | ------------- | ---------------| -------------
-Lotação cadastrante|V|V|V|-|-|V
-Lotação destinatária|V|V|V|-<sup>*1</sup>|V|V<sup>*2</sup>
-Lotações atendentes <sup>*3</sup>|V|V|V|V|V|V
-Órgão Cadastrante <sup>*4</sup>|V|V|-|-|-|-
-Órgão destinatário <sup>*5</sup>|V|-|-|-|-|-
-Órgãos Atendentes |V|V|-|-|-|-
-Subsecretaria cadastrante <sup>*6</sup>|V|V|-|-|-|V
-Subsecretaria destinatária|V|-|-|-|V|-
+Lotação cadastrante| V | V | V | - | - | V
+Lotação destinatária| V | V | V | - <sup>*1</sup> | V | V <sup>*2</sup>
+Lotações atendentes <sup>*3</sup>| V | V | V | V | V | V
+Órgão Cadastrante <sup>*4</sup>| V | V | - | - | - | -
+Órgão destinatário| V | - <sup>*5</sup> | - | - | - | -
+Órgãos Atendentes | V | V | - | - | - | -
+Subsecretaria cadastrante <sup>*6</sup>| V | V | - | - | - | V
+Subsecretaria destinatária| V | - | - | - | V | -
 
 <sup>*1</sup>: Se uma lotação (não só uma pessoa) for definida como destinatária de um documento limitado entre pessoas, essa lotação, mesmo assim, não terá acesso ao documento. Caso isso seja necessário, deverá ser feita uma transferência do documento para toda a lotação. Verificar se essa regra precisa de revisão.
 
