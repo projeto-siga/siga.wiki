@@ -13,6 +13,10 @@ O Siga é um projeto open-source desenvolvido pelo TRF da 2ª Região e consiste
 - Siga-IDP
 - Siga-GI
 
+## Controle de versões do Siga
+
+- Clique [aqui] (https://github.com/projeto-siga/siga/wiki/Controle-De-Versao) para conhecer o processo de liberação de versões do Siga
+
 ## Outras documentações
 
 * [Javadoc](http://projeto-siga.github.io/siga/javadoc/)
