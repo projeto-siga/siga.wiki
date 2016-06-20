@@ -1,34 +1,10 @@
-## Descreve as versões do siga.
+# Versões antigas do Siga
 
 ## Introdução
 
-Esta página trata sobre as versões do SIGA. 
+Esta página lista as versões do Siga anteriores ao processo de liberação de versões, que usa as milestones e as respectivas issues para representar as versões e seu conteúdo
 
-**A partir da versão 5.x as versões são listadas nos links abaixo**.
-
-## [Versões concluídas](https://github.com/projeto-siga/siga/milestones?state=closed)
-
-## [Versões em desenvolvimento](https://github.com/projeto-siga/siga/milestones)
-
-
-
-Para rodar o siga, veja a [página de distribuição do siga em docker](https://github.com/projeto-siga/docker)
-
-
-
-
-***
-
-***
-
-***
-
-
-
-
-
-
-> ## Versões 
+## Versões
 
 ### Versão 5.x 
 
