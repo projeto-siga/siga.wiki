@@ -56,7 +56,7 @@ Subsecretaria destinatária| V | - | - | - | V | -
 
 <sup>*3</sup>: Como se pode observar, as lotações atendentes (por exemplo, em transferências feitas para lotações em vez de pessoas específicas) terão sempre acesso ao documento, mesmo estando limitado entre pessoas (ou tornando-se por posterior redefinição de sigilo). Não há uma forma de impedir que essas lotações percam o acesso ao documento.
 
-<sup>*4</sup>: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente. O mesmo conceito vale para o cadastrante e o destinatário.
+<sup>*4</sup>: Entende-se como órgão atendente o órgão a que pertence a pessoa ou lotação referenciada como atendente, cadastrante ou destinatária.
 
 <sup>*5</sup>: Se o documento for limitado ao órgão, o acesso não será automaticamente estendido ao órgão a que pertence a lotação ou pessoa destinatária. Caso isso seja necessário, deverá ser feita uma transferência do documento a lotação ou pessoa.
 
