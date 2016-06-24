@@ -1,6 +1,10 @@
-# Documentação Técnica
+# Siga-Wf: Documentação Técnica
 
-## Alguns conceitos
+## Introdução
+
+Esta página dá detalhes técnicos a respeito do Siga-Wf. Caso queira visualizar a documentação para o usuário, acesse esta página (Edson: link).
+
+## Conceitos
 
 - JPDL: linguagem baseada em XML usada para definir os processos ([documentação jPDL](https://docs.jboss.org/jbpm/v3/userguide/jpdl.html))
 - Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático. Um node poderia também iniciar um outro proceso, embora esse recurso não seja usado no Siga-Wf
@@ -11,17 +15,46 @@
 - Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. Quando um processo do workflow é iniciado sem associação a um processo do Siga-Doc, o token permanece parado nessa task, aguardando que o responsável (obrigatoriamente) informe o número do documento que será associado ao workflow.
 - Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa. Quando uma instância do processo é criada, são geradas as task instances. o Siga-Wf então verifica se há informações suficientes pra se saber de quem serão todas as tarefas. Quando cada tarefa é instanciada, o pooled actors é preenchido. Apenas quando se clica em prosseguir (ou em Pegar) é que se define o actorID da tarefa. 
 - Token: representa a execução do processo. Um token transita pelo fluxo e pode conter variáveis (assim como as variáveis do processo). O gestor define as variáveis do processo ao montar o gráfico usando a JPDL e também faz referência a elas em outros pontos do arquivo XML. Essa operação é, naturalmente, sujeita a erros. Um token pode se dividir, nos forks, embora não usemos esse recurso no Siga-WF.
-- Swimlane: é um agrupamento de nodes. Quando uma das tarefas é alocada a uma pessoa (ou seja, é definido o actorID), o workflow memoriza a pessoa alocada, de modo que, caindo novamente o token cair numa outra task do mesmo swimlane, o actorID é o mesmo. O script abaixo, em "Problemas e Soluções", já leva em conta os swimlanes ao redefinir pessoas designadas.
+- Swimlane: é um agrupamento de nodes. Quando uma das tarefas é alocada a uma pessoa (ou seja, é definido o actorID), o workflow memoriza a pessoa alocada, de modo que, caindo novamente o token cair numa outra task do mesmo swimlane, o actorID é o mesmo. 
 - Event: Dentro de uma task pode haver um event (node-live, por exemplo, representando o momento da saída do nodo). Um event pode executar um script. Ver processDefinition.xml. É possível também inserir uma tag <action>, dentro da definição de uma transição.
-- job executor - wfthreadfilter abre threads que ficam o estado atual do processo.
 
-# Perguntas e Respostas
+## Estrutura
 
-## Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) cria um workflow após a assinatura?
+O Siga-Wf consiste num conjunto de classes que encapsulam a ferramenta JBPM3 (Edson: incluir link) e em tabelas geradas (Edson: incluir link) para uso por essa ferramenta. Além das tabelas do JBPM3, foram criadas também as tabelas WF_CONFIGURACAO (Edson: incluir link) e WF_CONHECIMENTO (Edson: incluir link; verificar se ainda está em uso).
+
+No diretório (Edson: rever) siga-wf/tools está o pacote com todos os artefatos do JBPM3 baixados (manual, bibliotecas não importadas pelo Siga, código fonte do JBPM3, arquivos-modelo de configuração e também, na pasta db, o script usado como base para gerar as tabelas do JBPM). 
+
+## Funcionalidades do Siga-Wf
+
+### Elaboração de Fluxos
+
+A classe UploadServlet recebe o pacote com os dados do processo a ser incluso no sistema. É feita então uma chamada para JBPM, que gera o process definition (Edson: link). Com base em mapeamentos do Hibernate feitos pelo JBPM (o JBPM depende do Hibernate), as entradas são criadas nas tabelas, especialmente JBPM_PROCESSDEFINITION. 
+
+O controle de versão das definições de processo é feito com base no nome do processo, definido no arquivo XML com a definição enviado para o servlet, e num número de versão sequencial.
+
+### Definição de Tarefas
+
+A associação das tarefas à definição do processo, feita por meio da tela Ferramentas -> Designar Tarefas, é armazenada como WfConfiguracao, ligando cada processo/tarefa à pessoas, lotação ou expressão definida como atendente.
+
+Se uma pessoa for definida como atendente designada de uma tarefa, ela será automaticamente atribuída como actorId (Edson: link) (não só inclusa nos pooled actors (Edson: link)) das task instances geradas para a tarefa.
+
+### Iniciação de Processos
+
+A criação de processos no Siga-Wf dá origem (Edson: link) ao registro correspondente nas tabela JBPM_PROCESSINSTANCE.
+
+### Execução de Tarefas
+
+Quando uma task instance é criada, o pooled actors é definido com a informação de todas as pessoas da lotação designada, ou seja todos os possíveis atendentes da tarefa. Quando um deles clica no botão Prosseguir, o actorId da task instance é preenchido, referenciando a pessoa que clicou. 
+
+Caso a mesma tarefa torne a ser executada novamente (em razão de o fluxo levar o token novamente à mesma tarefa num momento futuro da tramitação), outro task instance será criado, e o actorId *não* estará definido conforme a task instance anterior da mesma tarefa. Uma exceção a essa regra está relacionada ao uso de swimlanes. Caso a tarefa faça parte de uma swimlane, as variáveis pooled actors e actorId serão definidas na swimlane, não na task instance. Haveria a possibilidade de a definição ser feita na task instance, caso em que as variáveis da swimlane seriam desconsideradas. Mas o Siga-Wf não faz uso desse recurso.
+
+## Perguntas e Respostas
+
+### Como o modelo sec.jsp (Solicitação Eletrônica de Contratação) cria um workflow após a assinatura?
 
 - Através da [chamada](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/paginas/expediente/modelos/sec.jsp) da tag [mod:assinatura](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/webapp/WEB-INF/tags/assinatura.tag)
 
-## E como modelos em freemarker podem chamar o siga-wf?
+### E como modelos em freemarker podem chamar o siga-wf?
 
 - Definindo a macro pre_assinatura no modelo geral que é processada em [ExMovimentacaoController.java](https://github.com/projeto-siga/siga/blob/master/sigaex/src/main/java/br/gov/jfrj/siga/vraptor/ExMovimentacaoController.java)
 ```
@@ -32,7 +65,7 @@
     [/#macro]
 ```
 
-## Como chamar um webservice do SIGA-DOC a partir do SIGA-WF
+### Como chamar um webservice do SIGA-DOC a partir do SIGA-WF
 
 - Insira um elemento evento em um Task Node
 
@@ -44,23 +77,23 @@
     		</event>
     
 
-## Como criar métodos (funções/rotinas) que podem ser chamadas a partir de uma definição de processos?
+### Como criar métodos (funções/rotinas) que podem ser chamadas a partir de uma definição de processos?
 
 - Através da classe [WfFunctionMapper.java](https://code.google.com/p/projeto-siga/source/browse/siga-wf/src/br/gov/jfrj/siga/wf/util/WfFunctionMapper.java)
 
-## Como são geradas as tabelas usadas pelo Workflow? 
+### Como são geradas as tabelas usadas pelo Workflow? 
 
 - As tabelas são geradas pelo [script] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql), montado a partir do arquivo constante no pacote do JBPM.
 
-## Como o siga-wf sabe resolver os e-mails das pessoas/lotações?
+### Como o siga-wf sabe resolver os e-mails das pessoas/lotações?
 
 - Através da classe [WfAddressResolver.java](https://code.google.com/p/projeto-siga/source/browse/siga-wf/src/br/gov/jfrj/siga/wf/util/WfAddressResolver.java)
 
-## Como o siga-wf sabe quem deve executar a tarefa?
+### Como o siga-wf sabe quem deve executar a tarefa?
 
 - Através da classe [WfAssignmentHandler.java](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/util/WfAssignmentHandler.java). Essa classe, que estende um handler do JBPM, é chamada quando uma tarefa é criada, ao ser instanciado o processo. Nessa classe, o actorID é associado a um usuário do Corporativo. No arquivo [jbpmcfg.xml](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/jbpm.cfg.xml) fica a definição de que essa é a classe a ser usada como Handle.
 
-## Como o siga-wf sabe quem é o titular e o cadastrante do processo?
+### Como o siga-wf sabe quem é o titular e o cadastrante do processo?
 
 - No momento da criação da instância do processo WfBL.createProcessInstance() são defindas as variáveis :
     wf_cadastrante
@@ -68,7 +101,7 @@
     wf_titular
     wf_lota_titular
 
-## Como consultar os dados de um processo do Wf (incluindo as tarefas) a partir de um processo do Siga-Doc?
+### Como consultar os dados de um processo do Wf (incluindo as tarefas) a partir de um processo do Siga-Doc?
 
 - A tabela SIGAWF.JBPM_PROCESSINSTANCE deve ser consultada. Para isso, primeiro, é preciso recuperar o id do processo do Siga-Doc na tabela JBPM_VARIABLEINSTANCE. Caso não haja resultados, o workflow não foi iniciado para o processo do Siga-Doc. O campo processinstance_ recupera o identificador do procedimento. Os campos start_ e end_ da tabela JBPM_PROCESSINSTANCE indicam a data de início e fim do procedimento. Para listar todas as tarefas do procedimento e suas respectivas datas de início e fim, a tabela SIGAWF.JBPM_TASKINSTANCE deve ser consultada. O campo actorid indica quem executou a tarefa. Exemplo de consulta para o processo JFRJ-2014-EOF/00339: 
 
@@ -92,62 +125,10 @@
 `from SIGAWF.JBPM_TASKINSTANCE `
 `where actorid_ is null;`
 
-## Como ficam armazenados os atendentes das tarefas de um processo? 
+### Como ficam armazenados os atendentes das tarefas de um processo? 
 
 - A definição feita pela tela Designar Tarefas fica na tabela de configurações. 
 
-## O que deve ser feito se a sigla de uma lotação mudar durante a execução de um processo que a referencia?
+### O que deve ser feito se a sigla de uma lotação mudar durante a execução de um processo que a referencia?
 
 - Quando o processo é instanciado, o Siga-Wf já acessa as configurações e verifica se alguma das lotações definidas como atendentes do processo deixou de existir no Corporativo. Mas quando uma lotação tem a sigla alterada no meio da execução do processo, ocorre erro ao exibir a tarja do workflow dentro de um documento. Nesse caso, além de atualizar a definição dos atendentes por meio da tela Designar Tarefas, é necessário executar queries para atualizar as tarefas dos processos já iniciados, conforme a seção abaixo. 
-
-# Solução de Problemas
-
-## Alterando a designação de tarefas para perfis (gestores, fiscais técnicos e fiscais adminitrativos) após o procedimento ser iniciado
-
-- Quando um processo do Workflow é iniciado (hoje, a partir da assinatura do processo do Siga-Doc), o Siga-Wf pode definir, como pooled actors, as pessoas e lotações que possuem determinados perfis no processo. Se essa informação do processo for alterada após o início do workflow, o sistema não fará a atualização automática. Para fazer isso manualmente, ou seja, alterar a designação de tarefas após o procedimento ser iniciado, devem ser seguidos os seguintes passos: 
-
-1. Verifique quem está designado como responsável pela tarefa 
-	- Clique no menu SIGA/Módulos/Workflow
-	- Clique no menu SIGA/Ferramentas/Designar Tarefas/[nome do procedimento]  
-	- Localize a tarefa e anote a expressão do responsável (Ex: variable(_doc_perfil_fiscal_adm)) 
-
-2. Identifique a variável do perfil localizada no passo 1 (ex variável: _doc_perfil_fiscal_adm, ex doc: JFRJ-TIP-ANO/numero.01) 
-
-	`SELECT id_,PROCESSINSTANCE_,NAME_,STRINGVALUE_ `
-	`FROM JBPM_VARIABLEINSTANCE  `
-	`WHERE  `
-	  `NAME_ = '[nome_da_variavel]'  `
-	  `AND PROCESSINSTANCE_ in  `
-	    `(SELECT DISTINCT PROCESSINSTANCE_  `
-	      `FROM JBPM_VARIABLEINSTANCE  `
-	      `WHERE  `
-	        `STRINGVALUE_ LIKE '%[numero do documento]%' `
-	    `);     `
-
-3. Faça a atualização propriamente dita 
-
-	`UPDATE JBPM_VARIABLEINSTANCE SET STRINGVALUE_ = '[RJsigla_lotacao]' WHERE ID_ = [id_variable_instance]; `
-
-4. Execute esta query: 
-
-	`SELECT *  `
-	`FROM JBPM_POOLEDACTOR  `
-	`WHERE ID_ IN ( `
-		`SELECT POOLEDACTOR_  `
-		`FROM JBPM_TASKACTORPOOL  `
-		`WHERE TASKINSTANCE_ IN ( `
-			`SELECT ID_  `
-			`FROM JBPM_TASKINSTANCE  `
-	                `WHERE END_ IS NULL  `
-			`AND TOKEN_ IN ( `
-				`SELECT TOKEN_  `
-				`FROM JBPM_VARIABLEINSTANCE  `
-				`WHERE NAME_ = '[nome_da_variavel]' `
-	                        `AND PROCESSINSTANCE_ = [id_process_instance] `
-			`) `
-		`) `
-	`); `
-
-5. Execute se o ACTORID_ for igual à lotação original: 
-
-	`UPDATE JBPM_POOLEDACTOR SET ACTORID_ = 'RJ[sigla_lotacao]' WHERE ID_ = [id_pooled_actor]; `
