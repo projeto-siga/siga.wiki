@@ -14,7 +14,7 @@ Recomenda-se também consultar as seguintes fontes:
 
 - Para acessar a documentação técnica do Siga-Wf, [clique aqui](https://github.com/projeto-siga/siga/wiki/Siga-WF-Documenta%C3%A7%C3%A3o-T%C3%A9cnica)
 
-# Utilização do Siga-Wf
+# Funcionalidades do Siga-Wf
 
 ## Elaborando fluxos
 
