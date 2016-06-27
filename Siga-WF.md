@@ -1,6 +1,7 @@
 
-# Siga-Wf: documentação do usuário
+# Siga-Wf
 
+[Siga](https://github.com/projeto-siga/siga/wiki/Siga) &rarr; Siga-Wf
 ## Introdução
 
 O Siga-Wf é um módulo do Siga que usa a ferramenta [JBMP 3](https://docs.jboss.org/jbpm/v3.2/userguide/html/) para orquestrar a execução de tarefas. Essas tarefas são alocadas para pessoas e lotações conforme um mapa de tarefas, representando um fluxo predefinido, sendo cada tarefa designada a uma pessoa ou lotação. Na página inicial, são exibidas as tarefas alocadas para a pessoa ou lotação que está utilizando o sistema.
