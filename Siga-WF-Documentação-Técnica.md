@@ -2,7 +2,7 @@
 
 ## Introdução
 
-Esta página dá detalhes técnicos a respeito do Siga-Wf. Caso queira visualizar a documentação para o usuário, acesse esta página (Edson: link).
+Esta página dá detalhes técnicos a respeito do Siga-Wf. Caso queira visualizar a documentação para o usuário, acesse [esta página](https://github.com/projeto-siga/siga/wiki/Siga-WF).
 
 ## Conceitos
 
@@ -10,7 +10,7 @@ Esta página dá detalhes técnicos a respeito do Siga-Wf. Caso queira visualiza
 - Node: Caixa com uma atividade a ser executada por um sistema, seja manual ou automático. Um node poderia também iniciar um outro proceso, embora esse recurso não seja usado no Siga-Wf
 - Task Node: Caixa a ser executada por um ser humano. Existem também outros tipos de node, como mail-node, action-node, entre outros. Pode-se também criar tipos personalizados de nodo, plugando-se funcionalidades. 
 - Task: é uma tarefa, produzida por um task node (embora possa ser produzida por outros meios). Sempre é executada por humanos. Um task node pode possuir mais de uma task. Nesse caso, o fluxo prossegue, saindo da task node, quando essas várias tasks componentes são executadas. 
-- Decision node - representa uma decisão tomada pelo sistema. Não por uma pessoa pois, nesse caso, seria uma task node com duas saídas.
+- Decision node: representa uma decisão tomada pelo sistema. Não por uma pessoa pois, nesse caso, seria uma task node com duas saídas.
 - Start state: ponto inicial do processo. É um node, que pode conter uma task. No Siga-Wf, essa task contém a informação de quem iniciou o processo do workflow, ou seja, quem assinou o processo do Siga-Doc. 
 - Pooled Actors: tabela associada à task instance que indica os possíveis executores de uma tarefa. 
 - Token: representa a execução do processo. Um token transita pelo fluxo e pode conter variáveis (assim como as variáveis do processo). O gestor define as variáveis do processo ao montar o gráfico usando a JPDL e também faz referência a elas em outros pontos do arquivo XML. Essa operação é, naturalmente, sujeita a erros. Um token pode se dividir, nos forks, embora não usemos esse recurso no Siga-WF.
@@ -19,9 +19,9 @@ Esta página dá detalhes técnicos a respeito do Siga-Wf. Caso queira visualiza
 
 ## Estrutura
 
-O Siga-Wf consiste num conjunto de classes que encapsulam a ferramenta JBPM3 (Edson: incluir link) e em tabelas geradas (Edson: incluir link) para uso por essa ferramenta. Além das tabelas do JBPM3, foram criadas também as tabelas WF_CONFIGURACAO (Edson: incluir link) e WF_CONHECIMENTO (Edson: incluir link; verificar se ainda está em uso).
+O Siga-Wf consiste num conjunto de classes que encapsulam a ferramenta JBPM3 (Edson: incluir link) e em tabelas geradas ([clique aqui para ver o script]((https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql))) para uso por essa ferramenta. Além das tabelas do JBPM3, foram criadas também as tabelas [WF_CONFIGURACAO](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/WfConfiguracao.java) e [WF_CONHECIMENTO](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/WfConhecimento.java).
 
-No diretório (Edson: rever) siga-wf/tools está o pacote com todos os artefatos do JBPM3 baixados (manual, bibliotecas não importadas pelo Siga, código fonte do JBPM3, arquivos-modelo de configuração e também, na pasta db, o código SQL usado como base para o script [script que gera as tabelas do JBPM] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/db/migration/SIGAWF_UTF8_V1_0__Description.sql). 
+No diretório [siga-wf/tools](https://github.com/projeto-siga/siga/tree/master/siga-wf) está o pacote com todos os artefatos do JBPM3 baixados (manual, bibliotecas não importadas pelo Siga, código fonte do JBPM3, arquivos-modelo de configuração e também, na pasta db, o código SQL usado como base para o script acima. 
 
 ## Funcionalidades do Siga-Wf
 
