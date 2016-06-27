@@ -59,7 +59,7 @@ O trecho de código delimitado pela tag assinatura (ou pela macro pre_assinatura
 
 **Criação do processo do Siga-Wf**
 
-A criação de processos no Siga-Wf dá origem (Edson: link) ao registro correspondente nas tabela JBPM_PROCESSINSTANCE.
+A criação de processos no Siga-Wf dá origem ao registro correspondente nas tabela JBPM_PROCESSINSTANCE.
 
 No momento da criação da instância do processo WfBL.createProcessInstance() são definidas as variáveis wf_cadastrante, wf_lota_cadastrante, wf_titular e wf_lota_titular, que armazenam a informação sobre o cadastrante e o titular do processo. As variáveis definidas não ficam visíveis ao usuário; são apenas internas. Seus valores, acessados e/ou alterados pelas tasks, são obtidos invocando-se o execution context (ctx.getContextInstance().getVariable()).
 
@@ -93,7 +93,7 @@ Quando cada tarefa é instanciada, o pooled actors é preenchido. Quando uma tas
 
 **Tarefas da lotação**
 
-Não existe o conceito de lotação no JBPM3, para a qual tarefas possam ser alocadas. O método [getTaskList] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/bl/WfBL.java), chamado ao se acessar a inbox - método inbox, da classe AppController - passa os actorIDs e obter as tarefas alocadas pra essas pessoas. Wf não tem o conceito de lotação. É necessário passar a lista de actorIDs.
+Não existe o conceito de lotação no JBPM3, para a qual tarefas possam ser alocadas. O método [getTaskList] (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf/bl/WfBL.java), chamado ao se acessar a inbox - método inbox, da classe [AppController](https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/java/br/gov/jfrj/siga/wf/vraptor/AppController.java) - passa os actorIDs e obtém as tarefas alocadas pra essas pessoas. Wf não tem o conceito de lotação. É necessário passar a lista de actorIDs.
 
 **Geração dos campos da tela de exibição da tarefa**
 
@@ -115,7 +115,7 @@ Conforme mencionado no início, neste ponto, o actorId da taskInstance é defini
 
 **Chamada aos outros módulos do Siga a partir do Siga-Wf**
 
-Durante a transição, é verificado, via webservice, se o documento correspondente no Siga-Doc pode ser transferido. (Edson: link) A não ser que haja predefinição na task de que a transição não implicará transferência automática do documento. É possível também arquivar um documento do Siga-Doc automaticamente.
+Durante a transição, é verificado, via webservice, se o documento correspondente no Siga-Doc pode ser transferido. A não ser que haja predefinição na task de que a transição não implicará transferência automática do documento. Ver o método assertPodeTransferirDocumentosVinculados, da classe [WfUtil](https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/java/br/gov/jfrj/siga/wf/vraptor/WfUtil.java). É possível também arquivar um documento do Siga-Doc automaticamente.
 
 Em adição à chamada ao Siga-Doc por webservice no código Java que realiza a transição de nodos, pode haver, na própria definição do nodo, no arquivo xml, uma chamada ao Siga-Doc por webservice. Chamadas desse tipo são feitas inserindo-se um elemento evento em um Task Node
     		<event type="node-leave">
