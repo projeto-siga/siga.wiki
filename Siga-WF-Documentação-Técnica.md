@@ -46,7 +46,17 @@ A criação de processos no Siga-Wf dá origem (Edson: link) ao registro corresp
 
 Quando uma task instance é criada, o pooled actors é definido com a informação de todas as pessoas da lotação designada, ou seja todos os possíveis atendentes da tarefa. Quando um deles clica no botão Prosseguir, o actorId da task instance é preenchido, referenciando a pessoa que clicou. 
 
-Caso a mesma tarefa torne a ser executada novamente (em razão de o fluxo levar o token novamente à mesma tarefa num momento futuro da tramitação), outro task instance será criado, e o actorId *não* estará definido conforme a task instance anterior da mesma tarefa. Uma exceção a essa regra está relacionada ao uso de swimlanes. Caso a tarefa faça parte de uma swimlane, as variáveis pooled actors e actorId serão definidas na swimlane, não na task instance. Haveria a possibilidade de a definição ser feita na task instance, caso em que as variáveis da swimlane seriam desconsideradas. Mas o Siga-Wf não faz uso desse recurso.
+Caso a mesma tarefa torne a ser executada (em razão de o fluxo levar o token novamente à mesma tarefa num momento futuro da tramitação), outro task instance será criado, e o actorId *não* estará definido conforme a task instance anterior da mesma tarefa. Uma exceção a essa regra está relacionada ao uso de swimlanes. Caso a tarefa faça parte de uma swimlane, as variáveis pooled actors e actorId serão definidas na swimlane, não na task instance. Haveria a possibilidade de a definição ser feita na task instance, caso em que as variáveis da swimlane seriam desconsideradas. Mas o Siga-Wf não faz uso desse recurso.
+
+As variáveis definidas no process definition não ficam visíveis ao usuário; são apenas internas. Seus valores, acessados alterados pelas tasks, são obtidos invocando-se o execution context, do process definition. (Edson: link)
+
+Os comentários feitos durante a execução da task são armazenados na tabela JBPM_COMMENT. A seção que lista os comentários já realizados traz informações baseadas nas task instances anteriores e nessa tabela. (Edson: link)
+
+Os botões exibidos para término da task (e passagem à task seguinte) são gerados conforme as saídas predefinidas para o nodo. Quando o botão é pressionado, o Siga-Wf obtém a transição associada ao botão (o que já causou erros de encoding, visto que o teste é feito pelo nome). (Edson: link)
+
+Durante a transição, é verificado, via webservice, se o documento correspondente no Siga-Doc pode ser transferido. (Edson: link) A não ser que haja predefinição na task de que a transição não implicará transferência automática do documento. É possível também arquivar um documento do Siga-Doc automaticamente. (Edson: link)
+
+Em adição à chamada ao Siga-Doc por webservice no código Java que realiza a transição de nodos, pode haver, na própria definição do nodo, no arquivo xml, uma chamada ao Siga-Doc por webservice. Poderia ser feita também uma chamada para uma função do WfFunctionMapper (definido no arquivo jbpm.xml).
 
 ## Perguntas e Respostas
 
