@@ -64,3 +64,5 @@ Quanto ao uso de swimlanes, é interessante ressaltar que já houve dificuldades
 ### Redesignação de tarefas específicas
 
 Qualquer pessoa de uma equipe designada para atender a uma tarefa pode direcionar a tarefa para outra equipe. Inicialmente, essa designação podia ser feita apenas na vertical, ou seja, apenas para lotações acima ou abaixo na hierarquia. A partir de uma certa versão, essa restrição foi eliminada, de modo que é possível designar uma tarefa para qualquer lotação. isso pode ser feito na tela que exibe a tarefa (exibida clicando-se sobre a tarefa na página inicial ou na tarja da parte superior da tela de exibição de um processo do Siga-Doc).
+
+[Siga](https://github.com/projeto-siga/siga/wiki) &rarr; Siga-Wf
