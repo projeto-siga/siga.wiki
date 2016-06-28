@@ -1,6 +1,6 @@
 # Siga-Wf: Documentação Técnica
 
-[Siga](https://github.com/projeto-siga/siga/wiki) &rarr; [Siga-Wf](https://github.com/projeto-siga/siga/wiki/Siga-WF) &rarr; Documentação Técnica
+<sup>[Siga](https://github.com/projeto-siga/siga/wiki) &rarr; [Siga-Wf](https://github.com/projeto-siga/siga/wiki/Siga-WF) &rarr; Documentação Técnica</sup>
 
 ## Introdução
 
