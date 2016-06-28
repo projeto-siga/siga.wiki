@@ -28,7 +28,7 @@ Após desenhado o fluxo, deve ser feito o deploy da definição do prcocesso par
 
 Um novo deploy de um fluxo não causa a alteração na execução dos processos do Siga-Wf já iniciados. Quando uma instância de um processo do Siga-Wf inicia, ela prossegue usando a mesma definição de processo até o seu fim. Apenas os fluxos iniciados a partir do momento em que a definição for alterada (ou seja, a partir do deploy) correrão sob a nova definição.
 
-O menu Ferramentas -> Editar Procedimentos foi criado para eliminar a exigência do plugin do Eclipse na geração do fluxo. A definição do processo seria feita pela própria interface do sistema. Esse recurso ainda está em desenvolvimento.
+O menu Ferramentas -> Editar Procedimentos foi criado para eliminar a exigência do plugin do Eclipse na geração do fluxo. A definição do processo seria feita pela própria interface do sistema. Esse recurso ainda está em desenvolvimento (https://github.com/projeto-siga/siga/issues/955).
 
 ### Definição dos atendentes das tarefas do fluxo
 
