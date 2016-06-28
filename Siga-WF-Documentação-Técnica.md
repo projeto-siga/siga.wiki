@@ -148,3 +148,5 @@ O [WfJobExecutorServlet](https://github.com/projeto-siga/siga/blob/master/sigawf
 No arquivo [jbpm.cfg.xml](https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/jbpm.cfg.xml), fica definida a classe WfMail como responsável por essas notificações. Para cálculo do tempo decorrido, existem properties no formato do JBPM (https://github.com/projeto-siga/siga/blob/master/siga-wf/src/main/resources/jbpm.business.calendar.properties), que definem os feriados e horários de expediente.
 
 O Siga-Wf resolve os e-mails das pessoas e lotações por meio da classe [WfAddressResolver.java](https://code.google.com/p/projeto-siga/source/browse/siga-wf/src/br/gov/jfrj/siga/wf/util/WfAddressResolver.java)
+
+[Siga](https://github.com/projeto-siga/siga/wiki) &rarr; [Siga-Wf](https://github.com/projeto-siga/siga/wiki/Siga-WF) &rarr; Documentação Técnica
