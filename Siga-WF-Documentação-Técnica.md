@@ -33,6 +33,8 @@ A classe [UploadServlet](https://github.com/projeto-siga/siga/blob/master/sigawf
 
 O controle de versão das definições de processo é feito com base no nome do processo, definido no arquivo XML com a definição enviado para o servlet, e num número de versão sequencial.
 
+A opção Ferramentas -> Editar Procedimento, que possibilita editar a definição do processo pela interface ou diretamente pela edição do arquivo XML, usa a classe [EdicaoController](https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/java/br/gov/jfrj/siga/wf/vraptor/EdicaoController.java) e a página [form.jsp](https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/webapp/WEB-INF/page/edicao/form.jsp).
+
 ### Definição de Tarefas
 
 A associação das tarefas à definição do processo, feita por meio da tela Ferramentas -> Designar Tarefas e gravada pelo método gravar(), da classe [DesignacaoController](https://github.com/projeto-siga/siga/blob/master/sigawf/src/main/java/br/gov/jfrj/siga/wf/vraptor/DesignacaoController.java), é armazenada como [WfConfiguracao](https://github.com/projeto-siga/siga/tree/master/siga-wf/src/main/java/br/gov/jfrj/siga/wf), ligando cada processo/tarefa à pessoa, lotação ou expressão definida como atendente.
