@@ -65,4 +65,22 @@ Quanto ao uso de swimlanes, é interessante ressaltar que já houve dificuldades
 
 Qualquer pessoa de uma equipe designada para atender a uma tarefa pode direcionar a tarefa para outra equipe. Inicialmente, essa designação podia ser feita apenas na vertical, ou seja, apenas para lotações acima ou abaixo na hierarquia. A partir de uma certa versão, essa restrição foi eliminada, de modo que é possível designar uma tarefa para qualquer lotação. isso pode ser feito na tela que exibe a tarefa (exibida clicando-se sobre a tarefa na página inicial ou na tarja da parte superior da tela de exibição de um processo do Siga-Doc).
 
+### Task Controller
+
+O task controller é responsável por transferir as variáveis disponíveis no fluxo (process instance) para a tarefa e vice-versa. Quando uma tarefa é criada (task instance), o task controller lê as variáveis do fluxo (process instance) e as copia para o task instance. Quando uma tarefa (task instance) é finalizada (prossegue), as varíaveis são transferidas para o fluxo (process instance) via task controller. A task instance é utilizada para ler/apresentar os dados aos usuários (via página web, email, chamada a web service, etc.) e o task controller é responsável por traduzir ou transformar essa leitura/escrita. 
+
+A tabela SIGAWF.VARIABLEACCESS contém o mapeamento das variáveis e como ela deve ser lida/escrita entre o processo e a tarefa (campo ACESS_ que pode ser read, write ou required).
+A tabela SIGAWV.VARIABLEINSTANCE contém os valores das variáveis para o processo ou tarefa em execução.
+                                                                                                                                                                                                          
+-- localizar Process Definition
+SELECT distinct PROCESSDEFINITION_ FROM SIGAWF.JBPM_PROCESSINSTANCE WHERE ID_ in (SELECT PROCESSINSTANCE_ FROM SIGAWF.JBPM_VARIABLEINSTANCE WHERE STRINGVALUE_ LIKE '%TRF2-SEC-2016/00054%');
+
+-- listar variáveis definidas nas tasks
+select TASK.ID_ AS TASK_ID,VA.ID_ AS VA_ID,TASK.NAME_, VA.VARIABLENAME_,VA.ACCESS_, VA.MAPPEDNAME_ from SIGAWF.JBPM_TASK TASK INNER JOIN SIGAWF.JBPM_VARIABLEACCESS VA ON (VA.TASKCONTROLLER_ = TASK.TASKCONTROLLER_) WHERE TASK.PROCESSDEFINITION_ = 404375;
+
+-- atualizar variableaccess
+update SIGAWF.JBPM_VARIABLEACCESS SET MAPPEDNAME_ = 'doc_a' WHERE ID_ IN (404455,404633) -- ERA doc_document
+
+(Referência: http://docs.jboss.org/jbpm/v3/userguide/taskmanagement.html#taskcontrollers)
+
 [Siga](https://github.com/projeto-siga/siga/wiki) &rarr; Siga-Wf
