@@ -68,7 +68,7 @@ Este documento reúne instruções SQL que podem ser úteis na manutenção do S
       d.ano_emissao = 2012 and
       d.num_expediente = 12345;
 
- === Consultar movimentações de um documento ===
+# Consultar movimentações de um documento 
 
     /*MOVIMENTACOES DE UM DOCUMENTO*/
     select tpMov.descr_tipo_movimentacao, mov.* from (ex_movimentacao mov inner join ex_tipo_movimentacao tpMov on mov.id_tp_mov = tpmov.id_tp_mov) where id_mobil in (
