@@ -11,7 +11,7 @@ O Siga-Wf independe do módulo que o utiliza. Por exemplo, um documento do Siga-
 Recomenda-se também consultar as seguintes fontes:
 
 - [Apresentação sobre o Siga-Wf](http://rawgit.com/projeto-siga/siga/tree/master/siga-wf/doc/slides/siga-wf.html#1)
-- [Manual de procedimento do SIGA-WF](https://drive.google.com/drive/u/2/folders/0B_WTuFAmL6ZEcjFqOHpRamJRMGc)
+- [Manual de procedimento do SIGA-WF](https://drive.google.com/open?id=0B_WTuFAmL6ZEQ3poUjIwcEV0LWc)
 - [Estudo de caso de aplicação de workflow](https://docs.google.com/file/d/0B3wJnNJHxdaiNFBHb1REWDBpX28)
 
 ## Documentação Técnica
