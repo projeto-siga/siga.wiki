@@ -356,7 +356,7 @@ A instalação do repositório do SIGA, por comodidade, corresponde à extraçã
 1. Selecione todos os projetos;
 1. Clique no botão **Finish**;
 1. No Eclipse Luna IDE, abra o arquivo **pom.xml**, do projeto **siga-doc**;
-1. No **Maven POM Editor**, clique na aba **pom.xml**;
+1. No editor de arquivos POM, clique na aba **pom.xml**;
 1. Localize o seguinte código:
   * `<plugin>`
   * `<groupId>org.apache.maven.plugins</groupId>`
