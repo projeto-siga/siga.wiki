@@ -112,7 +112,8 @@ Módulo Sigadoc Signer - Informações Técnicas - Assinador Externo
 
 12. Referências adicionais 
 
-      Diagrama de sequência com interação entre os componentes
-      O código fonte está armazenado no github, mais especificamente na classe ExAssinadorExternoController.java
+      - Diagrama de sequência com interação entre os componentes
+      - O código fonte está armazenado no github, mais especificamente na classe ExAssinadorExternoController.java
       os webservices “signers” estão protegidos por senhas que devem ser informadas para acessá-los. A senha é definida na 
       propriedade sigadocsigner.password=xxxxxxx
+      - Estas considerações estão descritas no conhecimento TRF2-GC-2016/00156 (http://siga.jfrj.jus.br/sigagc/app/exibir/TRF2GC201600156)
