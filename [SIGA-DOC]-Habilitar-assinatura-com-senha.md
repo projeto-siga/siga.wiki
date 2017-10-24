@@ -1,5 +1,8 @@
 1. Clique no menu documentos 
 
+![opcao1](https://user-images.githubusercontent.com/5268745/31952233-e674e07c-b8be-11e7-985d-bc598ca395ee.png)
+
+
 2. Clique no menu cadastro de configurações
 
 3. Clique em incluir configurações
