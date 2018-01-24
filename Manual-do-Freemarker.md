@@ -1,6 +1,10 @@
 ### Manual da Linguagem Freemarker
 https://freemarker.apache.org/docs/index.html
 
+### Variáveis internas
+
+Documento: https://github.com/projeto-siga/siga/blob/master/siga-ex/src/main/java/br/gov/jfrj/siga/ex/AbstractExDocumento.java
+
 ### Arquivo interno [default.ftl](https://github.com/projeto-siga/siga/blob/master/siga-ex/src/main/resources/br/gov/jfrj/siga/ex/util/default.ftl)
 
 Cria as principais macros que estarão disponíveis para todos os modelos.
