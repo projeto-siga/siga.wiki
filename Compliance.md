@@ -1,8 +1,8 @@
 # Proposta de níveis de maturidade em gestão documental utilizando o Siga-Doc:
 
-Os documentos refletem as atividades que uma organização desempenha, portanto, sua autenticidade e guarda é fator fundamental probatório destes atos.
+Os documentos refletem as atividades que uma organização desempenha. Acesso, autenticidade e guarda dos documentos são fatores fundamentais para a capacidade probatória das atividades realizadas.
 
-Muitas organizações vivem um momento delicado em relação à gestão de seus acervos de documentos físicos e digitais. Visando a ajudá-las a identificar suas deficiências e caminhar em direção a melhores práticas, propomos um modelo de níveis de maturidade, que descrevemos a seguir.
+Muitas organizações vivem um momento delicado em relação à gestão de seus acervos de documentos digitais. Visando a ajudá-las a identificar suas deficiências e caminhar em direção a melhores práticas, propomos um modelo de níveis de maturidade, que descrevemos a seguir.
 
 ### Nível 0 - Inaceitável
 
