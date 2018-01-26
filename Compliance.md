@@ -1,21 +1,22 @@
 # Proposta de níveis de maturidade em gestão documental utilizando o Siga-Doc:
 
-Os documentos refletem as atividades que uma organização desempenha. Acesso, autenticidade e guarda dos documentos são fatores fundamentais para a capacidade probatória das atividades realizadas.
+Os documentos refletem as atividades que uma organismo desempenha. A adequada produção, acesso e guarda dos documentos são fatores fundamentais para a capacidade probatória das atividades realizadas. Ao longo dos anos, ainda que de forma empírica, essas ações foram se consolidando nos fazeres diários e práticas foram sendo adotadas e transmitidas visando preservar a autenticidade, a confiabilidade, a precisão e a integridade das informações registradas em papel. Com o advento da produção de documentos em formato digital, surge a necessidade de se fazer novas reflexões, desta vez com foco na captura e na produção de documentos neste novo formato, a fim de assegurar o acesso e a preservação das informações produzidas.
 
-Muitas organizações vivem um momento delicado em relação à gestão de seus acervos de documentos digitais. Visando a ajudá-las a identificar suas deficiências e caminhar em direção a melhores práticas, propomos um modelo de níveis de maturidade, que descrevemos a seguir.
+O uso das novas tecnologias sem que ocorra a reflexão acima mencionada faz com que muitas organizações vivam um momento delicado em relação à gestão de seus acervos de documentos digitais. Visando a ajudá-las a identificar suas dificuldades e a caminhar em direção a melhores práticas, propomos um modelo de níveis de maturidade, que descrevemos a seguir.
 
-### Nível 0 - Inaceitável
+### Nível 0 - A caminho do Caos 
 
-Sem que haja um investimento sólido em práticas de gestão documental e sistemas informatizados de documentos digitais, é de se esperar que a organização corra um risco muito grande em relação ao acesso, a autenticidade e a preservação de seus documentos. O Nível 0 de maturidade representa a situação atual de muitas organizações e deve ser evitado a todo custo.
+Sem que haja um investimento sólido em práticas de gestão documental e sistemas informatizados de documentos digitais, é de se esperar que a organização corra um risco muito grande em relação ao acesso, a autenticidade e a preservação de seus documentos. O Nível 0 de maturidade representa a situação atual de muitas organizações e deve ser combatido sem demora, sob pena de inviabilizar a finalidade dos documentos, que é servir como prova da atividade que ensejou a sua criação.
 
-Consideramos inaceitável um ambiente digital que apresente:
+Um ambiente digital a caminho do caos pode ser identificado a partir dos seguintes parâmetros:
 1. Documentos não organizados em séries
-1. Documentos sem forma estável (múltiplos formatos de arquivo em vez de padronização com PDF)
-1. Liberdade para o usuário definir a classificação dos documentos que produz, gerando uma base com baixíssima confiabilidade
-1. Falta de controle de temporalidade e destinação
-1. Documentos espalhados por diferentes sistemas
+1. Documentos sem forma fixa e conteúdo estável. O uso de múltiplos formatos de arquivo ao invés do PDF e a falta de conteúdo estável possibilita sua modificação, comprometendo sua integridade e precisão, não servindo como prova inequívoca de uma atividade 
+1. Liberdade para o usuário definir se aplica e qual a classificação considera adequada para os documentos que produz, gerando uma base com baixíssima confiabilidade
+1. Falta de controle de temporalidade, o que impede a separação de documentos que se encontram em tramitação daqueles que já cumpriram sua finalidade e que estão aguardando ou já deveriam ter sido encaminhados para sua destinação final
+1. Documentos espalhados por diferentes sistemas e informações inseridas por todos os usuários cadastrados, comprometendo a confiabilidade das informações
 1. Ausência de práticas básicas de gestão documental como a diferenciação entre expediente e processo, operações de juntada, desentranhamento, apensação, trâmite, controle de acesso (sigilo), assinatura e autenticação digital e por senha, etc.
 1. Dificuldade na pesquisa e recuperação de documentos do acervo
+1. Falta de controle da criticidade das informações produzidas, que resulta na aplicação de normas gerais para todos os documentos produzidos e impedindo a maior proteção daqueles que são mais críticos para a continuidade das atividades da organização em caso de incidentes variados
 1. Uso de recursos tecnológicos inadequados, falta de política de backup, etc.
 
 ### Nível 1 - Inicial - Identificação de Tipologias
