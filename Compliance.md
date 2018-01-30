@@ -26,6 +26,7 @@ Objetivo: garantir que os documentos que serão inseridos no sistema estarão or
 Requisitos iniciais: 
 1. Distinção entre documentos produzidos, internos capturados e externos capturados
 1. Produção apenas de tipologias previamente cadastradas
+1. Tipologias organizadas por competência
 1. Documentos produzidos no sistema utilizando basicamente o recurso do editor de textos
 1. Descrições baseadas em metadados como tipologia, subscritor, número original e data de documento capturado
 1. Inclusão de documentos como despachos, pareceres e informações genéricos, sem tipologias específicas
@@ -44,7 +45,7 @@ Benefícios esperados:
 Objetivo: Restringir o uso e configurar a relação orgânica entre as tipologias.
 
 Requisitos adicionais:
-1. Configuração de quais unidades e usuários são tem permissão para criar e assinar cada tipologia
+1. Configuração de quais unidades e usuários têm permissão para criar e assinar cada tipologia
 1. Configuração da relação entre as tipologias de modo a indicar como expedientes e processos devem ser estruturados
 
 Benefícios esperados:
