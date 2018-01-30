@@ -1,4 +1,4 @@
-# Proposta de níveis de maturidade em gestão documental utilizando o Siga-Doc:
+# Proposta de níveis de maturidade em gestão documental utilizando o Siga-Doc
 
 Os documentos refletem as atividades que um organismo desempenha. A adequada produção, acesso e guarda dos documentos são fatores fundamentais para a capacidade probatória das atividades realizadas. Ao longo dos anos, ainda que de forma empírica, essas ações foram se consolidando nos fazeres diários e práticas foram sendo adotadas e transmitidas visando preservar a autenticidade, a confiabilidade, a precisão e a integridade das informações registradas em papel. Com o advento da produção de documentos em formato digital, surge a necessidade de se fazer novas reflexões, desta vez com foco na captura e na produção de documentos neste novo formato, a fim de assegurar o acesso e a preservação das informações produzidas.
 
