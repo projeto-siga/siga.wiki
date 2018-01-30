@@ -26,7 +26,7 @@ Objetivo: garantir que os documentos que serão inseridos no sistema estarão or
 Requisitos iniciais: 
 1. Distinção entre documentos produzidos, internos capturados e externos capturados
 1. Produção apenas de tipologias previamente cadastradas
-1. Tipologias organizadas por competência
+1. Tipologias organizadas por competência, função e atividade
 1. Documentos produzidos no sistema utilizando basicamente o recurso do editor de textos
 1. Descrições baseadas em metadados como tipologia, subscritor, número original e data de documento capturado
 1. Inclusão de documentos como despachos, pareceres e informações genéricos, sem tipologias específicas
