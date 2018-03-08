@@ -55,7 +55,23 @@ O programa importador espera como entrada um arquivo XML com dados a serem inser
 		</pessoas>
 	</base>
 
-# Agendando o programa importador
+# Defina as configurações
+
+É necessário criar um arquivo de propriedades contendo as configurações de conexão ao banco e servidor de e-mail para enviar as notificações de importação. Segue exemplo de arquivo de propriedade chamado siga.properties:
+
+	######################## 
+	### siga.cp.sinc.xml  ## 
+	######################## 
+
+	#Envio de Email
+	siga.cp.sinc.xml.servidor.smtp=SERVIDOR_DE_EMAIL
+	siga.cp.sinc.xml.servidor.debug=false
+	siga.cp.sinc.xml.servidor.usuario.remetente=Administrador do SIGA<no-reply@jfrj.jus.br>
+
+	# Destinatário dos emails
+	siga.cp.sinc.xml.lista.destinatario=EMAIL_1, EMAIL_2
+
+# Executando o programa importador
 
 O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
 
@@ -82,7 +98,7 @@ ou
 
     java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -homolo -trf2
 
-
+# Agendando o programa importador
 
 Configure o cron (através do comando `crontab -e` no linux) para executar periodicamente o siga-cp-sinc.one-jar.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
 
@@ -93,21 +109,6 @@ Exemplo de cron:
     0 1 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -sjes
     0 2 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -trf2
     0 4 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -url http://127.0.0.1/arquivo.xml
-
-# Exemplo simples do siga.properties
-
-	######################## 
-	### siga.cp.sinc.xml  ## 
-	######################## 
-
-	#Envio de Email
-	siga.cp.sinc.xml.servidor.smtp=SERVIDOR_DE_EMAIL
-	siga.cp.sinc.xml.servidor.debug=false
-	siga.cp.sinc.xml.servidor.usuario.remetente=Administrador do SIGA<no-reply@jfrj.jus.br>
-
-	# Destinatário dos emails
-	siga.cp.sinc.xml.lista.destinatario=EMAIL_1, EMAIL_2
-
 	
 
 
