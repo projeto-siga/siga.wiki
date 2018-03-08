@@ -50,6 +50,7 @@ O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
 **OBS:** Se o arquivo siga.properties estiver no mesmo diretório do siga-cp-sinc.one-jar.jar, o parâmetro -Dsiga.properties.file pode ser omitido.
 
 Exemplo 1 (Arquivo no file system)
+
     java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url file:///arquivo.xml
 
 Exemplo 2:
