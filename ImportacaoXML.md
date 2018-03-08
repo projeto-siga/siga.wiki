@@ -1,4 +1,8 @@
-# Descrição da importação de arquivos XML para a base corporativa
+# Descrição da importação de arquivos XML para a base corporativa 
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS NO JAVA 7`
+
+
 
 # Introdução
 
