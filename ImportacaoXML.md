@@ -30,25 +30,16 @@ onde
     ACRONIMO_ORGAO_USU - corresponde ao campo *orgaoUsuario* do XML
     
 
-# O programa importarxml.jar
+# O programa importador XML
 
-Faça o donwload do importador de XML na página [Versoes do Siga](https://code.google.com/p/projeto-siga/wiki/VersoesSIGA). A última versão do importador está na versão 3.4.0 com o nome siga-cp-sinc-one.jar
+Faça o donwload do importador de XML na página [Versoes do Siga](https://github.com/projeto-siga/siga/releases). A última versão do importador está na versão [5.4.12.2](https://github.com/projeto-siga/siga/releases/download/5.4.12.2/siga-cp-sinc.one-jar.jar) com o nome siga-cp-sinc-one.jar
 
-## OU
+# Agendando o programa importador
 
-Para você gerar o importarxml.jar:
-
-1. No eclipse, clique no botão direito do mouse no projeto [siga-cp-sinc](http://code.google.com/p/projeto-siga/source/browse) e clique em "export...";
-1. Escolha a opção "Runnable Jar file";
-1. Selecione a opção "Package required libraries into generated JAR" para enviar as bibiotecas dentro do arquivo .jar que será exportado;
-1. Clique no botão "Export"
-
-# Agendando o ImportarXML
-
-O importarxml.jar deve ser executado da seguinte maneira:
+O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
 
     
-    java [-Dsiga.properties.file=CAMINHO_DO_ARQUIVO_siga.properties] -jar [CAMINHO_DO_ARQUIVO_importarxml]/importarxml.jar -[ambiente] -[localidade]
+    java [-Dsiga.properties.file=CAMINHO_DO_ARQUIVO_siga.properties] -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -[ambiente] -[localidade]
     
     onde:
     
@@ -56,20 +47,20 @@ O importarxml.jar deve ser executado da seguinte maneira:
     localidade --> sjrj,trf2, sjes ou -url=ENDEREÇO_DE_UM_XML
     
 
-**OBS:** Se o arquivo siga.properties estiver no mesmo diretório do importarxml.jar, o parâmetro -Dsiga.properties.file pode ser omitido.
+**OBS:** Se o arquivo siga.properties estiver no mesmo diretório do siga-cp-sinc.one-jar.jar, o parâmetro -Dsiga.properties.file pode ser omitido.
 
 Exemplo1:
 
-    java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -homolo -trf2
+    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -homolo -trf2
 
 ou 
 
-    java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -desenv -url http://127.0.0.1/arquivo.xml
+    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url http://127.0.0.1/arquivo.xml
 
 Exemplo 2 (Arquivo no file system)
-    java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -desenv -url file:///arquivo.xml
+    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url file:///arquivo.xml
 
-Configure o cron (através do comando `crontab -e` no linux) para executar periodicamente o importarxml.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
+Configure o cron (através do comando `crontab -e` no linux) para executar periodicamente o siga-cp-sinc.one-jar.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
 
 
 Exemplo de cron:
@@ -78,6 +69,22 @@ Exemplo de cron:
     0 1 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -sjes
     0 2 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -trf2
     0 4 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -url http://127.0.0.1/arquivo.xml
+
+# Exemplo simples do siga.properties
+
+	######################## 
+	### siga.cp.sinc.xml  ## 
+	######################## 
+
+	#Envio de Email
+	siga.cp.sinc.xml.servidor.smtp=SERVIDOR_DE_EMAIL
+	siga.cp.sinc.xml.servidor.debug=false
+	siga.cp.sinc.xml.servidor.usuario.remetente=Administrador do SIGA<no-reply@jfrj.jus.br>
+
+	# Destinatário dos emails
+	siga.cp.sinc.xml.lista.destinatario=EMAIL_1, EMAIL_2
+
+	
 
 # Exemplo simples de XML
 ```
