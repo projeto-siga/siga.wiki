@@ -34,7 +34,7 @@ onde
 
 Faça o donwload do importador de XML na página [Versoes do Siga](https://github.com/projeto-siga/siga/releases). A última versão do importador está na versão [5.4.12.2](https://github.com/projeto-siga/siga/releases/download/5.4.12.2/siga-cp-sinc.one-jar.jar) com o nome siga-cp-sinc-one.jar
 
-# Crie um arquivo XML com os dados a serem importados
+# Criando um arquivo XML com os dados a serem importados
 
 O programa importador espera como entrada um arquivo XML com dados a serem inseridos no banco de dados. Será necessário montá-lo (exportar o XML com os dados de algum sistema existente ou construí-lo manualmente), conforme exemplo abaixo:
 
@@ -55,7 +55,7 @@ O programa importador espera como entrada um arquivo XML com dados a serem inser
 		</pessoas>
 	</base>
 
-# Defina as configurações
+# Definindo as configurações
 
 É necessário criar um arquivo de propriedades contendo as configurações de conexão ao banco e servidor de e-mail para enviar as notificações de importação. Segue exemplo de arquivo de propriedade chamado siga.properties:
 
