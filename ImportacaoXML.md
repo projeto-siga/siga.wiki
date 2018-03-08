@@ -34,6 +34,27 @@ onde
 
 Faça o donwload do importador de XML na página [Versoes do Siga](https://github.com/projeto-siga/siga/releases). A última versão do importador está na versão [5.4.12.2](https://github.com/projeto-siga/siga/releases/download/5.4.12.2/siga-cp-sinc.one-jar.jar) com o nome siga-cp-sinc-one.jar
 
+# Crie um arquivo XML com os dados a serem importados
+
+O programa importador espera como entrada um arquivo XML com dados a serem inseridos no banco de dados. Será necessário montá-lo (exportar o XML com os dados de algum sistema existente ou construí-lo manualmente), conforme exemplo abaixo:
+
+	<?xml version="1.0" encoding="ISO-8859-1"?>
+	<base orgaoUsuario="AM">
+		<cargos>
+			<cargo nome="ANALISTA JUDICIARIO" id="240001"/>
+		</cargos>
+		<funcoes>
+			<funcao nome="ASSISTENTE I" id="3"/>
+		</funcoes>
+		<lotacoes>
+			<lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" tipoLotacao="Unidade da Administração" /> 
+			<lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" tipoLotacao="Unidade da Administração" /> 
+		</lotacoes>
+		<pessoas>
+			<pessoa nome="ANGELICA" id="148238" funcaoConfianca="" email="angelica@teste.com.br" lotacao="8631" situacao="1" cargo="240001" matricula="32017" grauInstrucao="" tipoSanguineo="A+" naturalidade="SC" nacionalidade="BRASILEIRA" dtNascimento="17091976" sexo="F" cpf="67648659492" rua="" bairro="" cidade="" uf="" cep="" dtInicioExercicio="" atoNomeacao="" dtNomeacao="" dtAtoPublicacao="" dtPosse="" padraoReferencia="" rg="12345678-9" rgOrgao="DIC" rgUf="" rgDtExp="02072008" estCivil="" sigla="AHP" tipo="" />
+		</pessoas>
+	</base>
+
 # Agendando o programa importador
 
 O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
@@ -89,25 +110,8 @@ Exemplo de cron:
 
 	
 
-# Exemplo simples de XML
-```
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<base orgaoUsuario="AM">
-<cargos>
-<cargo nome="ANALISTA JUDICIARIO" id="240001"/>
-</cargos>
-<funcoes>
-<funcao nome="ASSISTENTE I" id="3"/>
-</funcoes>
-<lotacoes>
-<lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" tipoLotacao="Unidade da Administração" /> 
-<lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" tipoLotacao="Unidade da Administração" /> 
-</lotacoes>
-<pessoas>
-<pessoa nome="ANGELICA" id="148238" funcaoConfianca="" email="angelica@teste.com.br" lotacao="8631" situacao="1" cargo="240001" matricula="32017" grauInstrucao="" tipoSanguineo="A+" naturalidade="SC" nacionalidade="BRASILEIRA" dtNascimento="17091976" sexo="F" cpf="67648659492" rua="" bairro="" cidade="" uf="" cep="" dtInicioExercicio="" atoNomeacao="" dtNomeacao="" dtAtoPublicacao="" dtPosse="" padraoReferencia="" rg="12345678-9" rgOrgao="DIC" rgUf="" rgDtExp="02072008" estCivil="" sigla="AHP" tipo="" />
-</pessoas>
-</base>
-```
+
+
 # Referências
 
 [Roteiro de Importação do XML](https://drive.google.com/file/d/0B_WTuFAmL6ZENjVaOGExcDNfbkE/view?usp=sharing)
