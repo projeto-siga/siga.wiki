@@ -49,16 +49,18 @@ O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
 
 **OBS:** Se o arquivo siga.properties estiver no mesmo diretório do siga-cp-sinc.one-jar.jar, o parâmetro -Dsiga.properties.file pode ser omitido.
 
-Exemplo1:
+Exemplo 1 (Arquivo no file system)
+    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url file:///arquivo.xml
 
-    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -homolo -trf2
-
-ou 
+Exemplo 2:
 
     java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url http://127.0.0.1/arquivo.xml
 
-Exemplo 2 (Arquivo no file system)
-    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -desenv -url file:///arquivo.xml
+ou 
+
+    java -Dsiga.properties.file=[CAMINHO_DO_ARQUIVO]/siga.properties -jar [CAMINHO_DO_ARQUIVO]/siga-cp-sinc.one-jar.jar -homolo -trf2
+
+
 
 Configure o cron (através do comando `crontab -e` no linux) para executar periodicamente o siga-cp-sinc.one-jar.jar. (Se você não sabe o que é o cron, tente começar por [aqui](http://pt.wikipedia.org/wiki/Crontab))
 
