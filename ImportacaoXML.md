@@ -42,8 +42,10 @@ Faça o donwload do importador de XML na página [Versoes do Siga](https://githu
 
 O programa importador espera como entrada um arquivo XML com os dados a serem inseridos no banco de dados. Então, será necessário montá-lo (exportar o XML com os dados de algum sistema existente ou construí-lo manualmente). Apenas como exemplo, salve o XML abaixo com o nome arquivo.xml:
 
+OBS: **Altere o campo** _orgaoUsuario="ZZ"_ pelo valor definido em _SIGLA_ORGAO_USU _ (descrito na seção "Criando o seu órgão no banco de dados" acima)
+
 	<?xml version="1.0" encoding="ISO-8859-1"?>
-	<base orgaoUsuario="AM">
+	<base orgaoUsuario="ZZ">
 		<cargos>
 			<cargo nome="ANALISTA JUDICIARIO" id="240001"/>
 		</cargos>
@@ -51,8 +53,8 @@ O programa importador espera como entrada um arquivo XML com os dados a serem in
 			<funcao nome="ASSISTENTE I" id="3"/>
 		</funcoes>
 		<lotacoes>
-			<lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" tipoLotacao="Unidade da Administração" /> 
-			<lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" tipoLotacao="Unidade da Administração" /> 
+			<lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" /> 
+			<lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" /> 
 		</lotacoes>
 		<pessoas>
 			<pessoa nome="ANGELICA" id="148238" funcaoConfianca="" email="angelica@teste.com.br" lotacao="8631" situacao="1" cargo="240001" matricula="32017" grauInstrucao="" tipoSanguineo="A+" naturalidade="SC" nacionalidade="BRASILEIRA" dtNascimento="17091976" sexo="F" cpf="67648659492" rua="" bairro="" cidade="" uf="" cep="" dtInicioExercicio="" atoNomeacao="" dtNomeacao="" dtAtoPublicacao="" dtPosse="" padraoReferencia="" rg="12345678-9" rgOrgao="DIC" rgUf="" rgDtExp="02072008" estCivil="" sigla="AHP" tipo="" />
