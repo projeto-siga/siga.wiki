@@ -104,6 +104,7 @@ Configure o cron (através do comando `crontab -e` no linux) para executar perio
 
 
 Exemplo de cron:
+
     #Prod - manhã----------------------------------------------
     0 3 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -sjrj
     0 1 * * * java -Dsiga.properties.file=/usr/local/jboss4/server/default/conf/siga.properties -jar /home/tomcat/importarxml.jar -prod -sjes
