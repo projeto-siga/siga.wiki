@@ -44,7 +44,7 @@ O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
     onde:
     
     ambiente   --> desenv, prod ou homolo
-    localidade --> sjrj,trf2, sjes ou -url=ENDEREÇO_DE_UM_XML
+    localidade --> sjrj,trf2, sjes ou -url=ENDEREÇO_DE_UM_XML_A_SER_IMPORTADO
     
 
 **OBS:** Se o arquivo siga.properties estiver no mesmo diretório do siga-cp-sinc.one-jar.jar, o parâmetro -Dsiga.properties.file pode ser omitido.
