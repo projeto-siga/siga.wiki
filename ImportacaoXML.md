@@ -36,7 +36,7 @@ Faça o donwload do importador de XML na página [Versoes do Siga](https://githu
 
 # Criando um arquivo XML com os dados a serem importados
 
-O programa importador espera como entrada um arquivo XML com dados a serem inseridos no banco de dados. Será necessário montá-lo (exportar o XML com os dados de algum sistema existente ou construí-lo manualmente), conforme exemplo abaixo:
+O programa importador espera como entrada um arquivo XML com os dados a serem inseridos no banco de dados. Então, será necessário montá-lo (exportar o XML com os dados de algum sistema existente ou construí-lo manualmente). Apenas como exemplo, salve o XML abaixo com o nome arquivo.xml:
 
 	<?xml version="1.0" encoding="ISO-8859-1"?>
 	<base orgaoUsuario="AM">
