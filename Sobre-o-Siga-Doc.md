@@ -4,8 +4,6 @@ Com o surgimento dos primeiros computadores pessoais – e com eles a facilidade
 
 Visando suprir essas necessidades, a Seção Judiciária do Rio de Janeiro – SJRJ iniciou em janeiro de 2006 o desenvolvimento do SIGA-DOC, um sistema de gestão de documentos em meio físico ou digitais. O SIGA-DOC foi implantado em janeiro de 2007 na SJRJ, em setembro de 2007 no Tribunal Regional Federal da Segunda Região – TRF2 e em novembro de 2007 na Seção Judiciária do Espírito Santo – SJES. Em janeiro de 2012, o SIGA-DOC foi adotado pelo CJF – Conselho da Justiça Federal.
    
-Este artigo está organizado em cinco seções, sendo a primeira essa introdução. Na segunda seção apresentamos as principais características técnicas do SIGA-DOC. A terceira seção descreve os avanços que obtivemos recentemente. A quarta seção expõem estatísticas de uso e o resultado de avaliações realizadas. A última seção apresenta as considerações finais e os trabalhos futuros.
-
 #### Principais características técnicas
 O SIGA-DOC suporta expedientes e processos administrativos. Os documentos podem ser produzidos no próprio sistema, podem ser importados a partir de um documentos produzidos por outro órgão, ou podem ser importados documentos antigos, produzidos antes da implantação do SIGA-DOC.
 
