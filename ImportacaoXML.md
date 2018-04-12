@@ -77,6 +77,18 @@ OBS: **Altere o campo** _orgaoUsuario="ZZ"_ pelo valor definido em _SIGLA_ORGAO_
 	# Destinatário dos emails
 	siga.cp.sinc.xml.lista.destinatario=EMAIL_1, EMAIL_2
 
+	#Configurações de conexão
+	hibernate.connection.url=jdbc:oracle:thin:@[servidor]:1521:[instancia]
+	hibernate.connection.username=[usuario]
+	hibernate.connection.password=[senha]
+	hibernate.connection.driver_class=oracle.jdbc.driver.OracleDriver
+
+	c3p0.min_size=5
+	c3p0.max_size=20
+	c3p0.timeout=300
+	c3p0.max_statements=50
+
+
 # Executando o programa importador
 
 O siga-cp-sinc.one-jar.jar deve ser executado da seguinte maneira:
