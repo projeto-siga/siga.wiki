@@ -2,6 +2,8 @@ O Siga espera encontrar vários parâmetros definidos como variáveis de ambient
 
 A lista completa de parâmetros pode ser vista abaixo:
 
+# Parâmetros incluídos na versão 7.0
+
 ### GraphViz
 
 Recebe a URL do método /svg do microserviço que gera gráficos SVG a partir de definições no padrão "Dot", como por exemplo:
