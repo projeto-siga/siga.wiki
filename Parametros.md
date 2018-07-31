@@ -15,7 +15,7 @@ Mais detalhes podem ser vistos em [GraphViz](GraphViz).
 
 ### Autenticação JWT
 
-O Siga não utiliza mais autenticação SAML e Picketlink. Em substituição, foi desenvolvido um sistema de autenticação JWT e passou a ser obrigatório informar uma senha que será utilizada para assinar os tokens JWT, garantindo a segurança da autenticação. Essa senha, bem como as demais propriedades configuradas para o Siga, deve ser sigilosas pois qualquer pessoa em posse dessa informação poderia forjar um login ou extrair dados sigilosos do sistema. Recomenda-se o preenchimento com uma GUID [aleatória](https://www.guidgenerator.com/), pois é uma string longa e complexa.
+O Siga não utiliza mais autenticação SAML e Picketlink. Em substituição, foi desenvolvido um sistema de autenticação JWT e passou a ser obrigatório informar uma senha que será utilizada para assinar os tokens JWT, garantindo a segurança. Essa senha, bem como as demais propriedades configuradas para o Siga, deve ser mantida em segredo pois qualquer pessoa em posse dessa informação poderia forjar um login ou extrair dados sigilosos do sistema. Recomenda-se o preenchimento com uma GUID [aleatória](https://www.guidgenerator.com/), pois é uma string longa e complexa.
 
 ```XML
 <property name="idp.jwt.modulo.pwd.sigaidp" value="***GUID***"/>
@@ -23,17 +23,23 @@ O Siga não utiliza mais autenticação SAML e Picketlink. Em substituição, fo
 
 ### Página de Autenticação de Documentos
 
-A página de autenticação requer um cuidado especial, pois ela pode expor documentos - inclusive sigilosos - para usuário não logados no sistema. Para garantir a segurança, o Siga passou a se valer de um serviço web chamado [Google Recaptcha](https://www.google.com/recaptcha). Antes de preencher as propriedades abaixo, será necessário se cadastrar no Recaptcha e obter uma chave (key) e uma senha (passward). Depois, basta informá-las nas propriedades abaixo. Além disso, o Siga também cria um token JWT especial para proteger o documento, e precisa de uma senha para manter a segurança, esta senha deve ser preenchida com uma GUID [aleatória](https://www.guidgenerator.com/).
+A página de autenticação requer um cuidado especial, já que ela pode expor documentos - inclusive sigilosos - para usuário não logados no sistema. Para garantir a segurança, o Siga se vale de um serviço web chamado [Google Recaptcha](https://www.google.com/recaptcha). 
+
+Antes de preencher as propriedades abaixo, será necessário se cadastrar no Recaptcha e obter uma chave (key) e uma senha (passward). Depois, basta informá-las nas propriedades abaixo. 
 
 ```XML
 <property name="siga.ex.autenticacao.recaptcha.key" value="***KEY***/>
 <property name="siga.ex.autenticacao.recaptcha.pwd" value="***PASSWORD***"/>
+```
+
+Além disso, o Siga também cria um token JWT especial para proteger o documento, e precisa de uma senha para manter a segurança, esta senha deve ser preenchida com uma GUID [aleatória](https://www.guidgenerator.com/).
+```XML
 <property name="siga.ex.autenticacao.pwd" value="***GUID***"/>
 ```
 
 ### X-Jus
 
-Uma funcionalidade importante para um sistema de gestão de documentos eletrônicos é a busca textual. Para realizá-la, precisamos de uma estrutura de dados chamada "índice-invertido" e de bibliotecas específicas. Não é objetivo do Siga implementar essas funcionalidades, mas sim se integrar - via webservices - com um sistema de busca textual. É nesse ponto que entra o X-jus, um sistema desenvolvido especificamente para completar essa lacuna.
+Uma funcionalidade importante para um sistema de gestão de documentos eletrônicos é a busca textual. Para realizá-la, precisamos de uma estrutura de dados chamada "índice-invertido" e de bibliotecas específicas. Não é objetivo do Siga implementar essas funcionalidades, mas sim interoperar - via webservices - com um sistema de busca textual. É nesse ponto que entra o X-jus, um sistema desenvolvido especificamente para preencher essa lacuna.
 
 Para que o Siga possa exportar seus documentos para o X-jus, é necessário configurar uma senha que o X-jus utilizará para acessar o webservice do Siga e também o prefixo da URL do permalink.
 
