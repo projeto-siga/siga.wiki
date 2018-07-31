@@ -41,7 +41,7 @@ Além disso, o Siga também cria um token JWT especial para proteger o documento
 
 ### X-Jus
 
-Uma funcionalidade importante para um sistema de gestão de documentos eletrônicos é a busca textual. Para realizá-la, precisamos de uma estrutura de dados chamada "índice-invertido" e de bibliotecas específicas. Não é objetivo do Siga implementar essas funcionalidades, mas sim interoperar - via webservices - com um sistema de busca textual. É nesse ponto que entra o X-jus, um sistema desenvolvido especificamente para preencher essa lacuna.
+Uma funcionalidade importante para um sistema de gestão de documentos eletrônicos é a busca textual. Para realizá-la, precisamos de uma estrutura de dados chamada "índice-invertido" e de bibliotecas específicas. Não é objetivo do Siga implementar essas funcionalidades, mas sim interoperar - via webservices - com um sistema de busca textual. É nesse ponto que entra o [X-jus](https://github.com/x-jus/x-jus), um sistema desenvolvido pelo TRF2 especificamente para preencher essa lacuna.
 
 Para que o Siga possa exportar seus documentos para o X-jus, é necessário configurar uma senha que o X-jus utilizará para acessar o webservice do Siga e também o prefixo da URL do permalink.
 
