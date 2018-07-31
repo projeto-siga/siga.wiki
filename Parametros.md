@@ -33,9 +33,18 @@ A página de autenticação requer um cuidado especial, pois ela pode expor docu
 
 ### X-Jus
 
+Uma funcionalidade importante para um sistema de gestão de documentos eletrônicos é a busca textual. Para realizá-la, precisamos de uma estrutura de dados chamada "índice-invertido" e de bibliotecas específicas. Não é objetivo do Siga implementar essas funcionalidades, mas sim se integrar - via webservices - com um sistema de busca textual. É nesse ponto que entra o X-jus, um sistema desenvolvido especificamente para completar essa lacuna.
+
+Para que o Siga possa exportar seus documentos para o X-jus, é necessário configurar uma senha que o X-jus utilizará para acessar o webservice do Siga e também o prefixo da URL do permalink.
+
+```XML
+<property name="xjus.password" value="***GUID***"/>
+<property name="xjus.permalink.url" value="https://siga.jfrj.jus.br/siga/permalink/"/>
+```
+
+Para que o Siga possa chamar um webservice do X-jus para realizar a busca textual, deve ser informada a URL onde está instalado o método de busca do X-jus, e também uma senha que o Siga utilizará para assinar um token JWT que contém informações sobre quais documentos sigilosos aquele usuário tem acesso.
+
 ```XML
 <property name="xjus.url" value="https://x-jus-trf2.appspot.com/api/v1/index/sigat/query"/>
 <property name="xjus.jwt.secret" value="***GUID***"/>
-<property name="xjus.permalink.url" value="/siga/permalink/"/>
-<property name="xjus.password" value="***GUID***"/>
 ```
