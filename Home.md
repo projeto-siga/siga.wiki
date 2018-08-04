@@ -1,22 +1,19 @@
-# Projeto Siga
+# Nome do Projeto
 
 ## Introdução
 
-O Siga é um projeto open-source desenvolvido pelo TRF da 2ª Região e consiste num conjunto de módulos para gestão de diversas atividades administrativas.
+O Projeto desenvolvido pela turma de Redes e Telecomunicação.
 
-## Módulos do Siga
+## Módulos do Projeto com Links
 
-- [Siga-DOC](https://github.com/projeto-siga/siga/wiki/Siga-Doc)
-- [Siga-WF](https://github.com/projeto-siga/siga/wiki/Siga-Wf)
-- Siga-SR
-- Siga-GC
-- Siga-IDP
-- Siga-GI
+- [Exercício-1](https://github.com/gp-ti/timwood/issues/12)
+- [HOME-PAGE-DA-WIKI](https://github.com/gp-ti/timwood/issues/7)
+- Exercício-1
 
-## Controle de versões do Siga
+## Controle de Revisão
 
-- Clique [aqui] (https://github.com/projeto-siga/siga/wiki/Siga-Vers%C3%B5es) para conhecer o processo de liberação de versões do Siga
+- Clique [aqui] (https://github.com/gp-ti/timwood/projects/1) para conhecer o projeto
 
-## Outras documentações
+## Outras informações
 
-* [Javadoc](http://projeto-siga.github.io/siga/javadoc/)
+* [Home do Projeto](https://github.com/gp-ti/timwood)
