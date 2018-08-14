@@ -82,11 +82,12 @@ A lista completa de parâmetros pode ser vista abaixo:
 <property name="prod.c3p0.max_size" value="20"/>
 <property name="prod.c3p0.timeout" value="300"/>
 <property name="prod.c3p0.max_statements" value="50"/>
+```
 
+### Outras propriedades
 
-
-<property name="siga.properties.versao" value="1"/>
-
+```XML
+        <property name="siga.properties.versao" value="1"/>
         <property name="siga.use.datasource" value="true"/>
         <property name="siga.base.welcome.title" value="AUTENTICADOR"/>
         <property name="siga.base.welcome.heading" value="Bem Vindo!"/>
@@ -246,6 +247,8 @@ Link para confirmar autenticidade
         <property name="siga.sgp.cst.prod.url" value="/sigarhdadosdadastrais"/>
         <property name="sigapp.url" value="http://app.server:8080/sigapp/"/>
         <property name="org.apache.catalina.connector.URI_ENCODING" value="UTF-8"/>
+```
+
 
 # Parâmetros incluídos na versão 7.0
 
