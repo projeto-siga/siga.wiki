@@ -304,3 +304,15 @@ Para que o Siga possa chamar um webservice do X-jus para realizar a busca textua
 <property name="xjus.url" value="https://x-jus-trf2.appspot.com/api/v1/index/sigat/query"/>
 <property name="xjus.jwt.secret" value="***GUID***"/>
 ```
+
+### Dados R.H.
+
+Existe uma rotina no Siga-SR que gera o XML de dados corporativos para a importação no siga-cp-sinc a partir de uma view no esquema do banco. Essa funcionalidade só faz sentido no ambiente do TRF2.
+
+Para ativar o serviço e proteger o acesso é necessário configurar uma senha. 
+
+```XML
+<property name="siga.sr.corporativo.dadosrh.password" value="***GUID***"/>
+```
+
+Este parâmetro é específico para o TRF2 e não deve ser configurado em nenhum outro órgão.
