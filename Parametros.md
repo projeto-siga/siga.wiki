@@ -316,3 +316,14 @@ Para ativar o serviço e proteger o acesso é necessário configurar uma senha.
 ```
 
 Este parâmetro é específico para o TRF2 e não deve ser configurado em nenhum outro órgão.
+
+### Carimbo de Tempo em JWT
+
+Para melhorar a confiabilidade da assinatura com senha, é possível obter um "Carimbo de Tempo" de um sistema externo confiável. Esse carimbo é um token JWT que será armazenado no próprio registro da assinatura e que poderá ser validado posteriormente no caso de uma auditoria.
+
+Para ativar o carimbo de tempo é necessário parametrizar a URL e o nome de sistema.
+
+```XML
+<property name="timestamp.url" value="https://ittrufusion.appspot.com/api/v1/timestamp"/>
+<property name="timestamp.system" value="br.com.suaempresa.siga"/>
+```
