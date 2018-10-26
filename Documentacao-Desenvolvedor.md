@@ -4,28 +4,28 @@
 
 O Desenvolvimento do SIGA é coordenado pela Seção Judiciário do Rio de Janeiro. Esta página reúne as informações necessárias para que os desenvolvedores possam iniciar suas atividades no projeto.
 
-Para ver todos os arquivos de ajuda disponíveis, clique [aqui](http://code.google.com/p/projeto-siga/w/list)
+Para ver todos os arquivos de ajuda disponíveis, clique [aqui](https://github.com/projeto-siga/siga/wiki)
 
 
 # Início Rápido
 
 Para iniciar o desenvolvimento do SIGA você precisa dos seguintes softwares:
 - IDE baseado no Eclipse
-- [Plugin do git](DocumentacaoDesenvolvedor#Instalando_plugin_do_git)
+- [Plugin do git](#instalando-plugin-do-git)
 - JBoss 4.2.2 GA
 - Banco de dados Oracle
 
 Os seguintes passos devem ser realizados para executar o SIGA no ambiente de desenvolvimento:
 
-1. [Importar](DocumentacaoDesenvolvedor#Importando_do_Git) os [projetos do SIGA](ProjetosSIGA) para a sua máquina
+1. [Importar](#importando-do-git) os [projetos do SIGA](../Projetos-SIGA) para a sua máquina
 1. Configurar o Eclipse para utilizar o JBoss
 
 
 # Importando do Git
 
- Se você nunca usou o git leia o [[Resumo Git|resumo sobre o Git]].
+ Se você nunca usou o git leia o [Resumo Git](h../resumo%20sobre%o%git).
 
- Para fazer a importação, certifique-se que seu eclipse possui o [plugin EGit  instalado.](DocumentacaoDesenvolvedor#Instalando_plugin_do_git)
+ Para fazer a importação, certifique-se que seu eclipse possui o [plugin EGit  instalado.](#instalando-plugin-do-git)
 
 ## Git do repositório de código aberto
 
@@ -66,7 +66,7 @@ Os seguintes passos devem ser realizados para executar o SIGA no ambiente de des
 1. Expanda o item "Eclipse Git Team Provider" e desmarque "EGit Mylyn" (a não ser que voce tenha certeza que o Mylyn está instalado, caso contrário a instalação dá erro).
 1. Clique em Next
   
-**Observação:** Se ocorrer algum erro para fazer o download do plugin, [altere as configuração de rede do eclipse](DocumentacaoDesenvolvedor#Configurando_a_rede_do_eclipse).
+**Observação:** Se ocorrer algum erro para fazer o download do plugin, [altere as configuração de rede do eclipse](#configurando-a-rede-do-eclipse).
 
 # Configurando a rede do eclipse
 
@@ -79,7 +79,7 @@ Para fazer o eclispe usar as configuração do navegador:
 
 # Como proceder para enviar uma correção de bug ou nova funcionalidade ao projeto SIGA?
 
-Se você pretende atuar enviando códigos ao projeto SIGA, você precisa [fazer um clone do projeto SIGA](ClonarOProjetoSIGA) no próprio servidor do google. Esse repositório clone permite que você relize operações de push para disponibilizar seu código, da mesma forma que os mantenedores fazem no repositório oficial.
+Se você pretende atuar enviando códigos ao projeto SIGA, você precisa [fazer um clone do projeto SIGA](../Clonar-O-Projeto-SIGA) no próprio servidor do google. Esse repositório clone permite que você relize operações de push para disponibilizar seu código, da mesma forma que os mantenedores fazem no repositório oficial.
 
 ## E depois que meu código estiver no repositório clone?
 
@@ -87,12 +87,12 @@ Entre em contato através do [grupo do projeto](http://groups.google.com/group/p
 
 # Mais informações
 
-[Fazendo deploy dos projetos](DeployPassoAPasso#)
+[Fazendo deploy dos projetos](../Deploy-Passo-A-Passo)
 
-[Importação do XML](http://code.google.com/p/projeto-siga/wiki/ImportacaoXML)
+[Importação do XML](../ImportacaoXML)
 
-[Procedimento de como fazer atualização de código-fonte](CodificandoSolicitacoes#) 
+[Procedimento de como fazer atualização de código-fonte](../Codificando-Solicitacoes) 
 
-[Instalando o BouncyCastle](BouncyCastle#)
+[Instalando o BouncyCastle](../Bouncy-Castle)
 
-[Lista de erros conhecidos](ErrosConhecidos#)
+[Lista de erros conhecidos](../Erros-Conhecidos)
