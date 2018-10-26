@@ -15,28 +15,28 @@ Finalmente, as etapas que terminam em comandos a serem executados, identificados
 # Sumário
 
 1. [Informações Gerais](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#informa%C3%A7%C3%B5es-gerais)
- 1. [Objetivo](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#objetivo)
- 1. [Introdução](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#introdu%C3%A7%C3%A3o)
+    1. [Objetivo](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#objetivo)
+    1. [Introdução](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#introdu%C3%A7%C3%A3o)
 1. [Java Development Kit](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#java-development-kit)
- 1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o)
- 1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o)
- 1. [Teste da Instalação e Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#teste-da-instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o)
+    1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o)
+    1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o)
+    1. [Teste da Instalação e Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#teste-da-instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o)
 1. [Apache Maven](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#apache-maven)
- 1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-1)
- 1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-1)
- 1. [Teste da Instalação e Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#teste-da-instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-1)
+    1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-1)
+    1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-1)
+    1. [Teste da Instalação e Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#teste-da-instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-1)
 1. [Instalação do Git](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-do-git)
 1. [Instalação do JBoss EAP](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-do-jboss-eap)
 1. [Eclipse Luna IDE](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#eclipse-luna-ide)
-  1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-2)
-  1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-2)
-    1. [Configuração do JDK no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-jdk-no-eclipse)
-    1. [Configuração do JBoss EAP no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-jboss-eap-no-eclipse)
-    1. [Configuração do Apache Maven no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-apache-maven-no-eclipse)
+    1. [Instalação](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-2)
+    1. [Configuração](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-2)
+        1. [Configuração do JDK no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-jdk-no-eclipse)
+        1. [Configuração do JBoss EAP no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-jboss-eap-no-eclipse)
+        1. [Configuração do Apache Maven no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-apache-maven-no-eclipse)
 1. [Instalação e Configuração do SIGA](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-siga)
-  1. [Instalação do Repositório do SIGA](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-do-reposit%C3%B3rio-do-siga)
-  1. [Configuração do Repositório do SIGA no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-reposit%C3%B3rio-do-siga-no-eclipse)
-  1. [Importação e Configuração do SIGA no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#importa%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-siga-no-eclipse)
+    1. [Instalação do Repositório do SIGA](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-do-reposit%C3%B3rio-do-siga)
+    1. [Configuração do Repositório do SIGA no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#configura%C3%A7%C3%A3o-do-reposit%C3%B3rio-do-siga-no-eclipse)
+    1. [Importação e Configuração do SIGA no Eclipse](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#importa%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-siga-no-eclipse)
 1. [Instalação do Navegador Web](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#instala%C3%A7%C3%A3o-do-navegador-web)
 1. [Conclusão](https://github.com/projeto-siga/siga/wiki/Ambiente-de-Desenvolvimento-Linux#conclus%C3%A3o)
 
@@ -82,9 +82,11 @@ A variável de ambiente do Java, `JAVA_HOME`, deve ser configurada e seu diretó
 
 1. No **Terminal**, execute: `gedit /etc/profile.d/java.sh`
 1. No editor de texto, **gedit**, insira as seguintes informações:
-  * `JAVA_HOME=/usr/java/jdk1.7.0_71`
-  * `export JAVA_HOME`
-  * `export PATH=$PATH:$JAVA_HOME/bin`
+
+        JAVA_HOME=/usr/java/jdk1.7.0_71
+        export JAVA_HOME
+        export PATH=$PATH:$JAVA_HOME/bin
+
 1. Salve as alterações feitas no arquivo e feche o editor de texto;
 1. No **Terminal**, execute: `source /etc/profile`
 
@@ -114,10 +116,12 @@ A configuração do Apache Maven corresponde à criação das variáveis de sist
 
 1. No **Terminal**, execute: `gedit /etc/profile.d/maven.sh`
 1. No editor de texto, **gedit**, insira as seguintes informações:
-  * `M2_HOME=/opt/apache/maven/apache-maven-3.2.1`
-  * `export M2_HOME`
-  * `M2=$M2_HOME/bin`
-  * `export PATH=$PATH:$M2`
+
+        M2_HOME=/opt/apache/maven/apache-maven-3.2.1
+        export M2_HOME
+        M2=$M2_HOME/bin
+        export PATH=$PATH:$M2
+
 1. Salve as alterações feitas no arquivo e feche o editor de texto;
 1. Execute: `chmod +x /opt/apache/maven/apache-maven-3.2.1/bin/*`
 1. No **Terminal**, execute: `source /etc/profile`
@@ -179,30 +183,34 @@ O Eclipse Luna é o ambiente de desenvolvimento integrado (em inglês, _Integrat
 1. Crie um _link_ simbólico para o aplicativo; execute: `ln -s /opt/eclipse/eclipse-jee-luna-SR2-linux-gtk-x86_64/eclipse /opt/eclipse/eclipse-luna`
 1. Em seguida, crie o arquivo lançador do aplicativo; execute: `gedit /usr/share/applications/eclipse-luna.desktop`
 1. Insira o seguinte conteúdo no arquivo:
-  * `[Desktop Entry]`
-  * `Encoding=UTF-8`
-  * `Name=Eclipse Luna IDE`
-  * `Comment=Integrated Development Environment`
-  * `Exec=/opt/eclipse/eclipse-luna %F`
-  * `Icon=/opt/eclipse/eclipse-jee-luna-SR2-linux-gtk-x86_64/icon.xpm`
-  * `NoDisplay=false`
-  * `Terminal=false`
-  * `Type=Application`
-  * `Categories=Application;`
-  * `MimeType=application/x-java;`
+
+        [Desktop Entry]
+        Encoding=UTF-8
+        Name=Eclipse Luna IDE
+        Comment=Integrated Development Environment
+        Exec=/opt/eclipse/eclipse-luna %F
+        Icon=/opt/eclipse/eclipse-jee-luna-SR2-linux-gtk-x86_64/icon.xpm
+        NoDisplay=false
+        Terminal=false
+        Type=Application
+        Categories=Application;
+        MimeType=application/x-java;
+
 1. Edite as configurações de memória; execute: `gedit /opt/eclipse/eclipse-jee-luna-SR2-linux-gtk-x86_64/eclipse.ini`
 1. Altere os valores conforme abaixo:
-  * `org.eclipse.platform`
-  * `--launcher.XXMaxPermSize`
-  * `1042m`
-  * `--launcher.defaultAction`
-  * `openFile`
-  * `--launcher.appendVmargs`
-  * `-vmargs`
-  * `-Dosgi.requiredJavaVersion=1.6`
-  * `-XX:MaxPermSize=1024m`
-  * `-Xms1024m`
-  * `-Xmx2048m`
+
+        org.eclipse.platform
+        --launcher.XXMaxPermSize
+        1042m
+        --launcher.defaultAction
+        openFile
+        --launcher.appendVmargs
+        -vmargs
+        -Dosgi.requiredJavaVersion=1.6
+        -XX:MaxPermSize=1024m
+        -Xms1024m
+        -Xmx2048m
+
 1. Então, execute: `chown -R desenvolvedor:desenvolvedor /opt/eclipse/eclipse-jee-luna-SR2-linux-gtk-x86_64`
 
 ## Configuração
@@ -258,27 +266,31 @@ A configuração do Eclipse Luna IDE compreende a instalação do adaptador de s
 1. Então, clique no botão **Replace All**.
 1. Localize a configuração do _datasource_ **SigaGcDS**;
 1. Altere o conteúdo da tag `<security>`, da seguinte forma:
-  * `<security>`
-  * `<user-name>sigagc</user-name>`
-  * `<password>sigagc</password>`
-  * `</security>`
+
+        <security>
+            <user-name>sigagc</user-name>
+            <password>sigagc</password>
+        </security>
+
 1. Após o _datasource_ **SigaGcDS**, configure o _datasource_ **SigaPpDS**; digite:
-  * `<datasource jta="false" jndi-name="java:/jboss/datasources/SigaPpDS" pool-name="SigaPpDS" enabled="true" use-ccm="false">`
-  * `<connection-url>jdbc:oracle:thin:@//192.168.99.100:49161/xe</connection-url>`
-  * `<driver-class>oracle.jdbc.OracleDriver</driver-class>`
-  * `<driver>ojdbc6.jar</driver>`
-  * `<security>`
-  * `<user-name>sigapmp</user-name>`
-  * `<password>sigapmp</password>`
-  * `</security>`
-  * `<validation>`
-  * `<validate-on-match>false</validate-on-match>`
-  * `<background-validation>false</background-validation>`
-  * `</validation>`
-  * `<statement>`
-  * `<share-prepared-statements>false</share-prepared-statements>`
-  * `</statement>`
-  * `</datasource>`
+
+        <datasource jta="false" jndi-name="java:/jboss/datasources/SigaPpDS" pool-name="SigaPpDS" enabled="true" use-ccm="false">
+            <connection-url>jdbc:oracle:thin:@//192.168.99.100:49161/xe</connection-url>
+            <driver-class>oracle.jdbc.OracleDriver</driver-class>
+            <driver>ojdbc6.jar</driver>
+            <security>
+                <user-name>sigapmp</user-name>
+                <password>sigapmp</password>
+            </security>
+            <validation>
+                <validate-on-match>false</validate-on-match>
+                <background-validation>false</background-validation>
+            </validation>
+            <statement>
+                <share-prepared-statements>false</share-prepared-statements>
+            </statement>
+        </datasource>
+
 1. Finalmente, salve e feche o arquivo **standalone.xml**.
 1. Na aba **Servers**, selecione o **JBoss EAP 6.2.3**;
 1. Então, clique no botão **Start the server**;
@@ -388,9 +400,9 @@ A instalação do repositório do SIGA, por comodidade, corresponde à extraçã
 1. Clique na opção **Validation**;
 1. Na tela **Validation**, selecione a opção **Enable project specific settings**;
 1. Em **The selected validators will run when the validation is performed**, nas coluna **Manual** e **Build**, desmarque as seguintes opções:
-  * **JSF Application Configuration Validator**;
-  * **JSP Content Validator**;
-  * **JSP Syntax Validator**.
+    * **JSF Application Configuration Validator**;
+    * **JSP Content Validator**;
+    * **JSP Syntax Validator**.
 1. Clique no botão **OK**;
 1. Repita os procedimentos das etapas **33**, **45** a **48**, para os projetos **siga-vraptor-module**, **sigaex** e **sigagc**;
 1. Repita os procedimentos das etapas **33** a **41**, para o projeto **sigagc**;
@@ -417,21 +429,24 @@ A instalação do repositório do SIGA, por comodidade, corresponde à extraçã
 1. No Eclipse Luna IDE, abra os respectivos arquivos **pom.xml**, dos projetos **siga-ex-gsa** e **siga-cp-sinc**;
 1. No editor de arquivos POM, clique na aba **pom.xml**;
 1. Remova as marcações de comentário da seguinte dependência:
-  * `<dependency>`
-  * `<groupId>com.sun</groupId>`
-  * `<artifactId>tools</artifactId>`
-  * `<version>1.6.0</version>`
-  * `<scope>system</scope>`
-  * `<systemPath>/usr/java/jdk1.7.0_71/lib/tools.jar</systemPath>`
-  * `</dependency>`
+
+        <dependency>
+            <groupId>com.sun</groupId>
+            <artifactId>tools</artifactId>
+            <version>1.6.0</version>
+            <scope>system</scope>
+            <systemPath>/usr/java/jdk1.7.0_71/lib/tools.jar</systemPath>
+        </dependency>
+
 1. Inclua a seguinte dependência:
-  * `<dependency>`
-  * `<groupId>com.sun</groupId>`
-  * `<artifactId>tools</artifactId>`
-  * `<version>1.6.0</version>`
-  * `<scope>system</scope>`
-  * `<systemPath>/usr/java/jdk1.7.0_71/lib/tools.jar</systemPath>`
-  * `</dependency>`
+
+        <dependency>
+            <groupId>com.sun</groupId>
+            <artifactId>tools</artifactId>
+            <version>1.6.0</version>
+            <scope>system</scope>
+            <systemPath>/usr/java/jdk1.7.0_71/lib/tools.jar</systemPath>
+        </dependency>
 
 ## Atualização do Módulo SIGA-EXT
 
