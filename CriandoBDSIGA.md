@@ -15,43 +15,56 @@ Este documento explica como preparar o banco de dados para executar o SIGA. **É
 - Coloque os seguintes arquivos no diretório CONF do Flyway
 
 	- flyway.corporativo.properties
-    flyway.driver=oracle.jdbc.driver.OracleDriver
-    flyway.url=jdbc:oracle:thin:@localhost:1521:xe
-    flyway.user=system
-    flyway.password=Password1
-    flyway.schemas=corporativo
-    flyway.sqlMigrationPrefix=CORPORATIVO_UTF8_V	
+
+        ```
+        flyway.driver=oracle.jdbc.driver.OracleDriver
+        flyway.url=jdbc:oracle:thin:@localhost:1521:xe
+        flyway.user=system
+        flyway.password=Password1
+        flyway.schemas=corporativo
+        flyway.sqlMigrationPrefix=CORPORATIVO_UTF8_V	
+        ```
+
 	- flyway.siga.properties
-`	
-flyway.driver=oracle.jdbc.driver.OracleDriver
-flyway.url=jdbc:oracle:thin:@localhost:1521:xe
-flyway.user=system
-flyway.password=Password1
-flyway.schemas=siga
-flyway.sqlMigrationPrefix=SIGA_UTF8_V
-`	
+
+        ```
+        flyway.driver=oracle.jdbc.driver.OracleDriver
+        flyway.url=jdbc:oracle:thin:@localhost:1521:xe
+        flyway.user=system
+        flyway.password=Password1
+        flyway.schemas=siga
+        flyway.sqlMigrationPrefix=SIGA_UTF8_V
+        ```
+
 	- flyway.sigawf.properties	
-`	
-flyway.driver=oracle.jdbc.driver.OracleDriver
-flyway.url=jdbc:oracle:thin:@localhost:1521:xe
-flyway.user=system
-flyway.password=Password1
-flyway.schemas=sigawf
-flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
-`
+
+        ```
+        flyway.driver=oracle.jdbc.driver.OracleDriver
+        flyway.url=jdbc:oracle:thin:@localhost:1521:xe
+        flyway.user=system
+        flyway.password=Password1
+        flyway.schemas=sigawf
+        flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
+        ```
 
 - Baixe do repositório os projetos do SIGA que contém os scripts ou atualize-os (com um PULL) caso você já tenha baixado.
 
 - Crie os links simbólicos para o caminho dos scripts
+    - Windows (supondo que o flyway foi extraído em c:\flyway):
 
-	Windows (supondo que o flyway foi extraído em c:\flyway):
-    		mklink /D c:\flyway\sql\corporativo  c:\Trabalhos\Repositorios\_git_google\siga-cp\src
-    		mklink /D c:\flyway\sql\siga c:\Trabalhos\Repositorios\_git_google\siga-ex\src
-    		mklink /D c:\flyway\sql\sigawf  c:\Trabalhos\Repositorios\_git_google\siga-wf\src
-	Linux (supondo que o flyway foi extraído em /opt/flyway):
-    		ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-cp/src /opt/flyway/sql/siga-cp 
-    		ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-ex/src /opt/flyway/sql/siga-ex
-    		ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-wf/src /opt/flyway/sql/siga-wf 		
+        ```shell
+        mklink /D c:\flyway\sql\corporativo  c:\Trabalhos\Repositorios\_git_google\siga-cp\src
+        mklink /D c:\flyway\sql\siga c:\Trabalhos\Repositorios\_git_google\siga-ex\src
+        mklink /D c:\flyway\sql\sigawf  c:\Trabalhos\Repositorios\_git_google\siga-wf\src
+        ```
+
+    - Linux (supondo que o flyway foi extraído em /opt/flyway):
+
+        ```shell
+        ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-cp/src /opt/flyway/sql/siga-cp 
+        ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-ex/src /opt/flyway/sql/siga-ex
+        ln -s /home/user/Trabalhos/Repositorios/_git_google/siga-wf/src /opt/flyway/sql/siga-wf 		
+        ```
 	
 <font color="red" size="5"><b>Atenção!<br> </br></b></font> <font color="red" size="4">Leia todo o texto antes de prosseguir!</font>
 
@@ -61,37 +74,48 @@ flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
 
 - Crie os SCHEMAS:
 
+    ```sql
     CREATE USER corporativo IDENTIFIED BY corporativo default tablespace USERS;
     CREATE USER siga IDENTIFIED BY siga default tablespace USERS;
     CREATE USER sigawf IDENTIFIED BY sigawf default tablespace USERS;
     grant connect,resource to SIGA;
     grant connect,resource to SIGAWF;
     Grant connect,resource to CORPORATIVO;
+    ```
 
 - No diretório do flyway execute:
-    	flyway -configFile=conf/flyway.corporativo.properties init
-    	flyway -configFile=conf/flyway.siga.properties init
-    	flyway -configFile=conf/flyway.sigawf.properties init
+
+    ```shell
+    flyway -configFile=conf/flyway.corporativo.properties init
+    flyway -configFile=conf/flyway.siga.properties init
+    flyway -configFile=conf/flyway.sigawf.properties init
     
-    	flyway -configFile=conf/flyway.corporativo.properties migrate
-    	flyway -configFile=conf/flyway.siga.properties migrate
-    	flyway -configFile=conf/flyway.sigawf.properties migrate
-    	
+    flyway -configFile=conf/flyway.corporativo.properties migrate
+    flyway -configFile=conf/flyway.siga.properties migrate
+    flyway -configFile=conf/flyway.sigawf.properties migrate
+    ```	
 
 ### Se o banco de dados do SIGA JÁ EXISTE no seu ambiente e está na mesma versão da SJRJ
 
 - No diretório do flyway execute:
-    	flyway -configFile=conf/flyway.corporativo.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
-    	flyway -configFile=conf/flyway.siga.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
-    	flyway -configFile=conf/flyway.sigawf.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 	
+
+    ```shell
+    flyway -configFile=conf/flyway.corporativo.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
+    flyway -configFile=conf/flyway.siga.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 
+    flyway -configFile=conf/flyway.sigawf.properties -initialVersion=[NOME_DA_VERSAO_SJRJ] init 	
+    ```
 OBS: o nome da primeira versão da SJRJ é `1.criacao.do.banco`
 
 Mais informações:
-    	flyway -configFile=conf/flyway.[NOME_DO_SCHEMA].properties [COMANDO_FLYWAY]
+    `flyway -configFile=conf/flyway.[NOME_DO_SCHEMA].properties [COMANDO_FLYWAY]`
     	
-    onde:
-    	[NOME_DO_SCHEMA] deve ser corporativo, siga ou sigawf. 
-    	[COMANDO_FLYWAY] deve ser um comando do flyway (init, migrate, etc.)
+onde:
+
+```
+[NOME_DO_SCHEMA] deve ser corporativo, siga ou sigawf. 
+[COMANDO_FLYWAY] deve ser um comando do flyway (init, migrate, etc.)
+```
+
 Exemplos:
     flyway -configFile=conf/flyway.corporativo.properties init - para iniciar o controle do flyway no schema corporativo
     flyway -configFile=conf/flyway.sigawf.properties migrate - para atualizar o schema sigawf para a última versão.
