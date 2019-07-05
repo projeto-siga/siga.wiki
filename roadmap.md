@@ -1,12 +1,7 @@
 Roadmap
 =======
 
-- Otimizações de desempenho (até 10x mais rápido!) 
-- Nova página inicial Novo design responsivo (Bootstrap 4) 
-- Documentos fora do banco (Caringo/Jackrabbit) 
-- Suporte a MySQL 
-- Busca textual com X-Jus 
-- Atualização do workflow (XRP) 
-- Exportação de dados para BI 
-- Simplificação de conceitos e configurações 
-- Barramento de documentos
+A planilha que especifica os próximos desenvolvimentos pode ser vista aqui:
+
+https://docs.google.com/spreadsheets/d/1Pj5aEczX_DrWfn9nzWL2f0Y4H9ojdEXBq-aI1s6FPwM/edit?usp=sharing
+
