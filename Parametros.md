@@ -131,7 +131,7 @@ Para que o Siga possa chamar um webservice do X-jus para realizar a busca textua
 <property name="xjus.jwt.secret" value="***GUID***"/>
 ```
 
-# Parâmetros referentes à Assinatura Digital
+# Assinatura Digital
 
 ### Blue Crystal
 
