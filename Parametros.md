@@ -171,7 +171,7 @@ Para melhorar a confiabilidade da assinatura com senha, é possível obter um "C
 Para ativar o carimbo de tempo é necessário parametrizar a URL e o nome de sistema.
 
 ```XML
-<property name="timestamp.url" value="https://ittrufusion.appspot.com/api/v1/timestamp"/>
+<property name="timestamp.url" value="https://ittrufusion.appspot.com/api/v1"/>
 <property name="timestamp.system" value="br.com.suaempresa.siga"/>
 ```
 
