@@ -1,6 +1,5 @@
 # Informações sobre o projeto siga-cp-sinc-ext-ldap
 
-<p><font size="5" color="red">EXPERIMENTAL: não está em produção</font></p>
 # Introdução
 
 O SIGA contém um módulo de extensão (siga-cp-sinc-ext-ldap) que possibilita a atualização do Active Directory a partir do banco de dados CORPORATIVO.
