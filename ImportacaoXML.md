@@ -162,9 +162,34 @@ O arquivo /ImportarXml/src/application.properties do pacote br.gov.jfrj.importar
 
 # Utilizando o WebService de Importação
 
-Alternativamente, em versões mais recentes do Siga, é possível fazer a importação enviando o XML para uma webservice do próprio sistema, não sendo mais necessária a utilização do ImportarXml.jar.
+Em versões mais recentes do Siga, é possível fazer a importação enviando o XML para uma webservice do próprio sistema, não sendo mais necessária a utilização do ImportarXml.jar.
 
-Para tanto, é necessário definir uma propriedade do JBoss, chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
+Nos exemplos abaixo utilizaremos o seguinte arquivo XML:
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<base orgaoUsuario="TESTE">
+   <cargos>
+      <cargo nome="ANALISTA JUDICIARIO" id="250001" />
+   </cargos>
+   <funcoes>
+      <funcao nome="ASSISTENTE I" id="3" />
+   </funcoes>
+   <lotacoes>
+      <lotacao nome="DESENVOLVIMENTO" id="8631" idPai="8630" sigla="DESENV" />
+      <lotacao nome="SECRETARIA DE INFORMÁTICA" id="8630" idPai="" sigla="INFO" />
+   </lotacoes>
+   <pessoas>
+      <pessoa nome="ANGELICA" id="148238" funcaoConfianca="" email="angelica@teste.com.br" lotacao="8631" situacao="1" 
+         cargo="250001" matricula="32017" grauInstrucao="" tipoSanguineo="A+" naturalidade="SC" nacionalidade="BRASILEIRA" 
+         dtNascimento="17091976" sexo="F" cpf="11111111111" rua="" bairro="" cidade="" uf="" cep="" dtInicioExercicio="" 
+         atoNomeacao="" dtNomeacao="" dtAtoPublicacao="" dtPosse="" padraoReferencia="" rg="12345678-9" rgOrgao="DIC" 
+         rgUf="" rgDtExp="02072008" estCivil="" sigla="AHP" tipo="" />
+   </pessoas>
+</base>
+```
+
+Será necessário definir uma propriedade do JBoss chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
 
 ```PROPERTIES
 siga.sinc.password=***GUID***
@@ -173,10 +198,11 @@ siga.sinc.password=***GUID***
 Depois, envie o XML para o Siga utilizando um comando do tipo:
 
 ```TERMINAL
-$ curl -F file=@./exemplo.xml "http://localhost:8080/siga/public/app/admin/sinc?sigla=TESTE&maxSinc=100&modoLog=true"
+$ curl -H "Authorization: ***GUID***" -F file=@./exemplo.xml \
+    "http://localhost:8080/siga/public/app/admin/sinc?sigla=TESTE&maxSinc=100&modoLog=true"
 ```
 
-Estando tudo correto, será retornado um JSON, que entre outros parâmetros apresentará o log da importação:
+Estando tudo correto, será retornado um JSON que, entre outros parâmetros, apresentará o log da importação:
 
 ```JSON
 {
@@ -205,13 +231,7 @@ Estando tudo correto, será retornado um JSON, que entre outros parâmetros apre
 }
 ```
 
-Quando ```modoLog=true``` o log é apresentado, mas as alterações não são efetivadas porque é feito um rollback no banco de dados. Para efetivá-las, use ```modoLog=false```:
-
-```TERMINAL
-$ curl -F file=@./exemplo.xml "http://localhost:8080/siga/public/app/admin/sinc?sigla=TESTE&maxSinc=100&modoLog=false"
-```
-
-E verá um resultado assim:
+Quando ```modoLog=true```, o log é apresentado, mas as alterações não são efetivadas, porque é feito um rollback no banco de dados. Para efetivá-las, use ```modoLog=false``` e verá um resultado assim:
 
 ```JSON
 {
@@ -239,7 +259,7 @@ E verá um resultado assim:
 }
 ```
 
-Caso ocorra algum tipo de erro, como por exemplo se a sigla informada na URL não for a mesma existente na propriedade orgaoUsuario do XML, será retornado um erro como este:
+Caso ocorra algum tipo de erro, como por exemplo se a sigla informada na URL não for a mesma existente na propriedade ```orgaoUsuario``` do XML, será retornado um erro como este:
 
 ```JSON
 {
