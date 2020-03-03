@@ -159,3 +159,95 @@ O arquivo /ImportarXml/src/application.properties do pacote br.gov.jfrj.importar
 * Se o programa executará em ‘debug’ ou não;
 * Os endereços de e-mail para onde o programa enviará o resultado da execução do mesmo;
 * As URL onde o programa encontrará o arquivo XML que executará para cada órgão usuário. 
+
+# Utilizando o WebService de Importação
+
+Alternativamente, em versões mais recentes do Siga, é possível fazer a importação enviando o XML para uma webservice do próprio sistema, não sendo mais necessária a utilização do ImportarXml.jar.
+
+Para tanto, é necessário definir uma propriedade do JBoss, chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
+
+```PROPERTIES
+siga.sinc.password=***GUID***
+```
+
+Depois, envie o XML para o Siga utilizando um comando do tipo:
+
+```TERMINAL
+$ curl -F file=@./exemplo.xml "http://localhost:8080/siga/public/app/admin/sinc?sigla=TESTE&maxSinc=100&modoLog=true"
+```
+
+Estando tudo correto, será retornado um JSON, que entre outros parâmetros apresentará o log da importação:
+
+```JSON
+{
+    "maxSinc": 100,
+    "modoLog": true,
+    "sigla": "TESTE",
+    "log": [
+        "--- Processando Tue Mar 03 13:37:37 BRT 2020 ---",
+        "*** MODO LOG: use -modoLog=false para sair do modo LOG e escrever as alterações",
+        "MAX SINC = 100",
+        "Importando: XML",
+        "XML confirma órgão usuário: TESTE (2)",
+        "Importando: BD",
+        "Gravando alterações",
+        "Incluindo: ASSISTENTE I (0)",
+        "Incluindo: ANALISTA JUDICIARIO (0)",
+        "Incluindo: SECRETARIA DE INFORMÁTICA (0)",
+        "Incluindo: DESENVOLVIMENTO (1)",
+        "Incluindo: ANGELICA (2)",
+        "*** 32017",
+        "*** MODO LOG: as alterações não serão efetivadas! Executando rollback...",
+        "Total de alterações: 5",
+        "Tempo total de execução: 0 segundos (0 min)",
+        " ---- Fim do Processamento --- "
+    ]
+}
+```
+
+Quando ```modoLog=true``` o log é apresentado, mas as alterações não são efetivadas porque é feito um rollback no banco de dados. Para efetivá-las, use ```modoLog=false```:
+
+```TERMINAL
+$ curl -F file=@./exemplo.xml "http://localhost:8080/siga/public/app/admin/sinc?sigla=TESTE&maxSinc=100&modoLog=false"
+```
+
+E verá um resultado assim:
+
+```JSON
+{
+    "maxSinc": 100,
+    "modoLog": false,
+    "sigla": "TESTE",
+    "log": [
+        "--- Processando Tue Mar 03 13:42:03 BRT 2020 ---",
+        "MAX SINC = 100",
+        "Importando: XML",
+        "XML confirma órgão usuário: TESTE (2)",
+        "Importando: BD",
+        "Gravando alterações",
+        "Incluindo: SECRETARIA DE INFORMÁTICA (0)",
+        "Incluindo: ASSISTENTE I (0)",
+        "Incluindo: ANALISTA JUDICIARIO (0)",
+        "Incluindo: DESENVOLVIMENTO (1)",
+        "Incluindo: ANGELICA (2)",
+        "*** 32017",
+        "Transação confirmada",
+        "Total de alterações: 5",
+        "Tempo total de execução: 0 segundos (0 min)",
+        " ---- Fim do Processamento --- "
+    ]
+}
+```
+
+Caso ocorra algum tipo de erro, como por exemplo se a sigla informada na URL não for a mesma existente na propriedade orgaoUsuario do XML, será retornado um erro como este:
+
+```JSON
+{
+    "errordetails": [{
+        "stacktrace": "java.lang.Exception: Sigla de órgão usuário desconhecida: TESTE2\n\tat br.gov.jfrj.siga.cp.util.SigaCpSinc.importarXml(SigaCpSinc.java:498)\n\tat br.gov.jfrj.siga.cp.util.SigaCpSinc.importxml(SigaCpSinc.java:311)\n\tat br.gov.jfrj.siga.vraptor.SincController.sinc(SincController.java:43)\n",
+        "service": "sigadocsigner",
+        "context": "/siga"
+    }],
+    "errormsg": "Sigla de órgão usuário desconhecida: TESTE2"
+}
+```
