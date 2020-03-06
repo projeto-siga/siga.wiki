@@ -189,10 +189,10 @@ Nos exemplos abaixo utilizaremos o seguinte arquivo XML:
 </base>
 ```
 
-Será necessário definir uma propriedade do JBoss chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
+Será necessário definir uma propriedade do JBoss, no arquivo standalone.xml, chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
 
-```PROPERTIES
-siga.sinc.password=***GUID***
+```XML
+<property name="siga.sinc.password" value="***GUID***"/>
 ```
 
 Depois, envie o XML para o Siga utilizando um comando do tipo:
