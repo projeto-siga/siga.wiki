@@ -13,4 +13,4 @@
         * [[Desenvolvimento - JBoss (com Docker)|[EAP 6] [DEV] Gerenciamento JBoss Modo Standalone (Com Docker)]]
         * [[Produção/Homologação - JBoss (com Docker)|[EAP 6] [Hmg] [Prod] Utilização do ambiente em modo Domain]]
 * Backlog 
-  * [JBoss-7.2]([LJBoss-7.2](JBoss-7.2))
+ * [LDemanda JBoss 7.2](Demanda JBoss 7.2)
