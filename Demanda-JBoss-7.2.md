@@ -4,7 +4,7 @@
 Migrar a aplicação para novo servidor JBoss 7.2.
 
 ## Requesitos técnicos:
-*  	jboss 7.2.3 -> jboss 6.4	 
+*  	jboss 6.5 -> jboss 7.2.3	 
 *  	Openjdk 7 -> Openjdk 8 
 *  	VRaptor 3 -> VRaptor 4
 *  	Hibernate 2.5.10 -> Hibernate 3.5.10
