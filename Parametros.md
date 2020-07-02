@@ -181,7 +181,7 @@ Contém o endereço da página em que um usuário qualquer pode verificar se o d
 Para isso, é necessário informar o código exibido próximo ao qrcode de assinatura  
 
 ```XML
-<property name="siga.ex.enderecoAutenticidadeDocs" value="http://localhost:8080/sigaex/app/externo/autenticar"/>
+<property name="siga.ex.enderecoAutenticidadeDocs" value="http://localhost:8080/sigaex/public/app/autenticar"/>
 ```
 
 ### Página de Autenticação de Documentos
