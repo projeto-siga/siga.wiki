@@ -1,8 +1,5 @@
 # Descrição da importação de arquivos XML para a base corporativa 
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS NO JAVA 7`
-
-
 # Introdução
 
 O SIGA possui uma base de dados de usuários e órgãos que são alimentadas via arquivos XML. Este documento possui informações referentes a essa importação de dados.
@@ -34,6 +31,8 @@ Onde:
     
 
 # O Programa Importador do XML
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS NO JAVA 7`
 
 Faça o donwload do importador de XML na página [Versoes do Siga](https://github.com/projeto-siga/siga/releases). 
 A última versão do importador está na versão [5.4.12.2](https://github.com/projeto-siga/siga/releases/download/5.4.12.2/siga-cp-sinc.one-jar.jar) 
@@ -161,6 +160,8 @@ O arquivo /ImportarXml/src/application.properties do pacote br.gov.jfrj.importar
 * As URL onde o programa encontrará o arquivo XML que executará para cada órgão usuário. 
 
 # Utilizando o WebService de Importação
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS DA VERSÃO 10 EM DIANTE
 
 Em versões mais recentes do Siga, é possível fazer a importação enviando o XML para uma webservice do próprio sistema, não sendo mais necessária a utilização do ImportarXml.jar.
 
