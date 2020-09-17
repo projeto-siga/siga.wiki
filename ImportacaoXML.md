@@ -189,6 +189,12 @@ Nos exemplos abaixo utilizaremos o seguinte arquivo XML:
 </base>
 ```
 
+O XML acima pressupõe a existência de um órgão usuário com o acrônimo 'TESTE' na tabela ```cp_orgao_usuario```. Para criá-lo, conecte-se com o banco de dados e realize o seguinte commando:
+
+```SQL
+INSERT INTO corporativo.cp_orgao_usuario (ID_ORGAO_USU, NM_ORGAO_USU, MUNICIPIO_ORGAO_USU, SIGLA_ORGAO_USU, ACRONIMO_ORGAO_USU) VALUES ('1', 'ORGAO DE TESTE TT', 'Rio de Janeiro', 'TT', 'TESTE');
+```
+
 Será necessário definir uma propriedade do JBoss, no arquivo standalone.xml, chamada siga.sinc.password. Utilize uma senha bem complexa, como por exemplo uma [GUID](https://www.guidgenerator.com/):
 
 ```XML
