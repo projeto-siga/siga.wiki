@@ -41,7 +41,7 @@ com o nome siga-cp-sinc-one.jar
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS NO JAVA 8 ANTES DA VERSÃO 10`
 
 Faça o donwload do importador de XML na página [Versoes do Siga](https://github.com/projeto-siga/siga/releases). 
-A última versão do importador está na versão [9.0.0.5f](https://github.com/projeto-siga/siga/releases/download/9.0.0.5f/siga-cp-sinc.one-jar.jar) 
+A última versão do importador está na versão [9.0.0.5f](https://github.com/projeto-siga/siga/releases/download/V9.0.0.5f/siga-cp-sinc.one-jar.jar) 
 com o nome siga-cp-sinc-one.jar
 
 # Criando um arquivo XML com os dados a serem importados
