@@ -167,7 +167,7 @@ O arquivo /ImportarXml/src/application.properties do pacote br.gov.jfrj.importar
 
 # Utilizando o WebService de Importação
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS DA VERSÃO 10 EM DIANTE
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `FUNCIONA APENAS DA VERSÃO 9.0.17.1 EM DIANTE
 
 Em versões mais recentes do Siga, é possível fazer a importação enviando o XML para uma webservice do próprio sistema, não sendo mais necessária a utilização do ImportarXml.jar.
 
