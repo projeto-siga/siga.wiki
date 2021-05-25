@@ -10,7 +10,11 @@ Migrar a aplicação para novo servidor JBoss 7.2.
 *  	Hibernate 2.5.10 -> Hibernate 3.5.10
 *  	JPa 2.0 -> JPa 2.1
 
-## Projeto migrados até a data 02/03/2020
+## Projeto migrados 
 * SIGA
 * SIGAEX
 * SIGATP
+* SIGAGC
+* SIGASR
+* SIGAWF
+
