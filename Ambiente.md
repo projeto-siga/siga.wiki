@@ -1,9 +1,15 @@
-## Dependências do Projeto atualizado para versões do siga 10. em diante
+O projeto-siga é executado na produção utilizando 👍 
+
+* Red Hat Enterprise Linux Server release 7.8
+* Jboss EAP 7.2.7 configurado em modo domain
+* mysql 8 ou oracle 11 
+
+## Dependências do Projeto atualizado para versões do siga 10 em diante para montagem do ambiente de desenvolvimento.
 
 * [Git](https://windows.github.com/)
 * [Maven 3.6.3 ou maior] (https://dlcdn.apache.org/maven/maven-3/3.8.2/source/apache-maven-3.8.2-src.zip)
 * [Java openJDK 1.8.252 ou maior](https://developers.redhat.com/content-gateway/file/java-1.8.0-openjdk-1.8.0.302-1.b08.dev.redhat.windows.x86_64.zip)
-* [JBoss EAP 7.2.0 e aplicar os patchs até o 7.2.7](https://developers.redhat.com/content-gateway/file/jboss-eap-7.2.0.zip)  
+* [JBoss EAP 7.2.0 e aplicar os patchs até o 7.2.7](https://developers.redhat.com/content-gateway/file/jboss-eap-7.2.0.zip) 
 * [mysql 8] - ver no site do mysql
 * [oracle 11] - Ver no site da oracle
 * [Eclipse 2019 ou Code Ready Studio Version 12 ou superior]
