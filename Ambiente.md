@@ -1,4 +1,5 @@
-## Dependências do Projeto
+## Dependências do Projeto atualizado para versões do siga 10. em diante
+
 * [Git](https://windows.github.com/)
 * [Maven 3.6.3 ou maior] (https://dlcdn.apache.org/maven/maven-3/3.8.2/source/apache-maven-3.8.2-src.zip)
 * [Java openJDK 1.8.252 ou maior](https://developers.redhat.com/content-gateway/file/java-1.8.0-openjdk-1.8.0.302-1.b08.dev.redhat.windows.x86_64.zip)
