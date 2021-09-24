@@ -3,14 +3,16 @@
 * [Maven 3.6.3 ou maior] (https://dlcdn.apache.org/maven/maven-3/3.8.2/source/apache-maven-3.8.2-src.zip)
 * [Java openJDK 1.8.252 ou maior](https://developers.redhat.com/content-gateway/file/java-1.8.0-openjdk-1.8.0.302-1.b08.dev.redhat.windows.x86_64.zip)
 * [JBoss EAP 7.2.0 e aplicar os patchs até o 7.2.7](https://developers.redhat.com/content-gateway/file/jboss-eap-7.2.0.zip)  
-* [mysql 8] -
-* [oracle 11] - 
+* [mysql 8] - ver no site do mysql
+* [oracle 11] - Ver no site da oracle
+* [Eclipse 2019 ou Code Ready Studio Version 12 ou superior]
 
 
-### Variáveis de ambiente
+### Variáveis de ambiente (Recomendamos que todos os softwares acima fiquem em um diretório fixo c:\desenvolvimento para facilitar a portabilidade para outro micro do ambiente se necessário)
+
 * **MAVEN_HOME**=C:\Desenvolvimento\apache-maven-3.2.1  
-* **JAVA_HOME**=C:\Program Files\Java\jdk1.7  
-* **JBOSS_HOME**=C:\Desenvolvimento\jboss-eap-6.2
+* **JAVA_HOME**=C:\Desenvolvimento\openjdk1.7  
+* **JBOSS_HOME**=C:\Desenvolvimento\jboss-eap-7.2
 * O trecho abaixo deverá ser **ACRESCENTADO** no final da variável **PATH**:
 * **PATH**=;%JAVA_HOME%\bin;%MAVEN_HOME%\bin;
 
@@ -31,29 +33,7 @@ PS: (A primeira vez isso pode demorar bastante).
 ```
 
 ## JBoss
-### Configuração
-* Deploy do drive oracle JDBC. Copiar o arquivo ***projeto-siga/configuracao/ojdbc6.jar*** para ***%JBOSS_HOME%/standalone/deployments/***
-* Substituir o arquivo ***%JBOSS_HOME%/standalone/configuracao/standalone.xml*** pelo arquivo ***projeto-siga/configuration/standalone.xml***.
-* Colocar o arquivo ***projeto-siga/configuracao/siga.properties*** em ***%JBOSS_HOME%/standalone/configuration/***
+### Configuração - Recomendamos baixar o ambiente do docker(https://github.com/projeto-siga/siga-docker) que tem um jboss embutido e:
 
-## Play
-* JBoss -> Criar o módulo do Play! Framework, copiando a pasta ***projeto-siga/configuracao/Play/modulo/sigadoc*** em ***%JBOSS_HOME%/modules/***  
-* Maven -> Instalar a biblioteca no repositório local do maven executando o arquivo ***projeto-siga/configuracao/Play/maven/configure.bat***
-
-## Fonte do Play
-* Para compilar: na pasta framework, executar ant package
-### Administração
-[Interface de administração](http://localhost:9990)
-usuário: admin
-password: admin@123
-
-* Start:
-Dentro do diretório ***%JBOSS_HOME%/bin executar:
-```
-standalone.bat
-```
-* Stop:
-```
-Ctrl + C
-```
-
+1) Copiar os módulos contidos na pasta modules
+2) Copiar standalone.xml( No docker esta configurado para uso no mysql)
