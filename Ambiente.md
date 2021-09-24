@@ -1,9 +1,11 @@
 ## Dependências do Projeto
 * [Git](https://windows.github.com/)
-* Maven ftp://mirror.reverse.net/pub/apache/maven/maven-3/3.2.3/binaries/apache-maven-3.2.3-bin.zip
-* [Java JDK 1.7](http://download.oracle.com/otn-pub/java/jdk/7u67-b01/jdk-7u67-windows-x64.exe)
-* [JBoss EAP 6.3](http://www.redhat.com/j/elqNow/elqRedir.htm?ref=https://www.jboss.org/download-manager/content/origin/files/sha256/62/627773f1798623eb599bbf7d39567f60941a706dc971c17f5232ffad028bc6f4/jboss-eap-6.2.0.zip)  
-* [Play! Framework 1.3.x] 
+* [Maven 3.6.3 ou maior] (https://dlcdn.apache.org/maven/maven-3/3.8.2/source/apache-maven-3.8.2-src.zip)
+* [Java openJDK 1.8.252 ou maior](https://developers.redhat.com/content-gateway/file/java-1.8.0-openjdk-1.8.0.302-1.b08.dev.redhat.windows.x86_64.zip)
+* [JBoss EAP 7.2.0 e aplicar os patchs até o 7.2.7](https://developers.redhat.com/content-gateway/file/jboss-eap-7.2.0.zip)  
+* [mysql 8] -
+* [oracle 11] - 
+
 
 ### Variáveis de ambiente
 * **MAVEN_HOME**=C:\Desenvolvimento\apache-maven-3.2.1  
