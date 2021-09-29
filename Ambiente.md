@@ -18,7 +18,7 @@ O projeto-siga é executado na produção utilizando 👍
 ### Variáveis de ambiente (Recomendamos que todos os softwares acima fiquem em um diretório fixo c:\desenvolvimento para facilitar a portabilidade para outro micro do ambiente se necessário)
 
 * **MAVEN_HOME**=C:\Desenvolvimento\apache-maven-3.2.1  
-* **JAVA_HOME**=C:\Desenvolvimento\openjdk1.7  
+* **JAVA_HOME**=C:\Desenvolvimento\openjdk1.8  
 * **JBOSS_HOME**=C:\Desenvolvimento\jboss-eap-7.2
 * O trecho abaixo deverá ser **ACRESCENTADO** no final da variável **PATH**:
 * **PATH**=;%JAVA_HOME%\bin;%MAVEN_HOME%\bin;
