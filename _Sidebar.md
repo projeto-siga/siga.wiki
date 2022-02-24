@@ -14,3 +14,6 @@
         * [[Produção/Homologação - JBoss (com Docker)|[EAP 6] [Hmg] [Prod] Utilização do ambiente em modo Domain]]
 * Backlog 
   * [Demanda-JBoss-7.2](Demanda-JBoss-7.2)
+
+* Índices de Banco de Dados
+  * [Índices Oracle do Banco do Governo de São Paulo](db-oracle-index-govsp) 
