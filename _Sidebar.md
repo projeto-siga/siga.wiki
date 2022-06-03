@@ -1,5 +1,5 @@
 * [[Home]]
-    * [[Release-notes]]
+    * Release-notes
       * [[10.2.6]]
     * [[Roadmap|roadmap]]
     * [[Parâmetros|Parametros]]
