@@ -1,5 +1,5 @@
 
-## Novas funcionalidades
+## Novas funcionalidades - 10.2.6
 
 ### Melhoria na tela de Acompanhamento e Autenticação de Protocolo para possibilitar a visualização informações pertinentes ao documento de forma resumida
 
