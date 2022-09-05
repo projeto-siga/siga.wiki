@@ -36,34 +36,28 @@ FIX: Erro ao publicar com marcação do móbil geral
 - Inclusão da propriedade limite dias na pesquisa 
 Foi incluída a propriedade de limite de dias na pesquisa
 
-15/07/22
 - Melhorias na funcionalidade de envio do Documento para visualização externa
 A funcionalidade de envio de código para acesso externo ao documento estava apresentando erro ao acessar o endereço sigaex/public/app/autenticar sem o parâmetro de número de referência do documento. Além disso não dispunha do recurso de revogação desse acesso caso fosse necessário pelo operador do sistema.
-
 Então um botão “Revogar Visualização Externa” foi adicionado ao Histórico para possibilitar a revogação do acesso ao Documento e foi adicionado o número de referência do Documento no corpo do email.
 
-15/07/22
 - API - GET /pessoas Pesquisa de pessoas
 Criação de nova permissão "Acesso a dados pessoais sensíveis" que caso habilitada irá exibir o e-mail no WS de pessoa.
+
+- Correção serviço anexar arquivo ao documento 
+Serviço de anexar arquivo (DocumentosSiglaAnexarPost) não estava permitindo anexar PDF a um documento.
 
 08/07/22
 - Substituição do JWT pelo CpToken no envio do Documento para visualizacao externa 
 Foi feita a substituição do JWT pelo CpToken no envio do código de acesso para visualização externa do documento, que visa garantir a persistência, rastreabilidade através da movimentação e possibilidade de revogação do código.
 
-08/07/22
 - Link permanente - download assíncrono
 Pemite a concatenação de documentos na tela de link permanente (mesma concatenação já existente no documento completo)
 
-08/07/22
 - Melhorias da funcionalidade para enviar um Documento para visualização externa
 Foi habilitada a funcionalidade "Enviar Para Visualização Externa" através do “Tipo de Configuração”:“Movimentar” e “Tipo de Movimentação”:"Envio para Visualização Externa".
 Houve a melhoria do formato do código de acesso ao documento contido na tela de envio e email.
 Houve a remoção do Código de acesso ao Documento.
 Houve a adição de mensagem de confidencialidade no corpo do e-mail
-
-15/07/22
-- Correção serviço anexar arquivo ao documento 
-Serviço de anexar arquivo (DocumentosSiglaAnexarPost) não estava permitindo anexar PDF a um documento.
  
 01/07/22
 - Funcionalidade para enviar um Documento para visualização externa
@@ -73,17 +67,11 @@ Foi criado o campo “Código de acesso ao documento”.
 O token é validado e expira em 30 dias.
 O evento de envio é registrado.
 
-29/06/22
--  Resolvendo problema de Null PointerException ao assinar/finalizar documento capturado 
-
-01/07/22
 - Correção da Constraint Criada no Script V116 onde não foram tratados dados inativos
 Quando é alterado o nome, o sistema aplica a alteração para registros ativos e inativos. A data fim é copiada para o novo registro quando ele é um registro inativo. Isso fazia com que a constraint fosse violada no formato anterior, onde a data fim compunha o indíce.
-
 Nessa nova constraint, não foi aplicado o NOVALIDATE. Os dados devem ser analisados e tratados para evitar sujeiras e erros em outras funcionalidades onde há mais de um registro ativo com o mesmo conjunto de chave:
 Órgão, Cargo, Função, Unidade e CPF
 
-01/07/22
 - Ajuste na mensagem quando usava o Voltar do Browser 
 Ao autenticar o documento e clicar no botão voltar, o sistema emitia a mensagem que não era permitido e mandava rever as configurações do modelo. O erro estava na regra que não permite autenticar duas vezes.
 Com a correção o sistema passa a exibir a mensagem “Não é permitido autenticar o documento: XXXX-CAP-2022/00001 está autenticado com token ou senha.”
@@ -91,20 +79,16 @@ Com a correção o sistema passa a exibir a mensagem “Não é permitido autent
 24/06/22
 - Configuração de notificação por e-mail 
 Habilitar ou desabilitar um órgão através da página "Configurar Permissões" para que seus usuários tenham ou não acesso a configuração implementada
-
 E-mails do módulo documental que serão enviados caso o usuário opte em receber
-
 •	Notificações de marcadores destinados ao meu usuário ou minha unidade:
 •	Documento foi tramitado para a minha unidade
 •	Documento foi tramitado para o meu usuário
 •	Fui incluído como cossignatário de um documento
 •	Fui incluído como responsável pela assinatura
 
-24/06/22
 - Problema para Redefinir Acesso 
 A redefinição de acesso não estava sendo respeitada quando o documento não estava assinado. Foi corrigida a falha.
 
-24/06/22
 - Funcionalidade para possibilitar restringir a visualização externa de documentos
 Atualmente o sistema possibilita o acesso de um usuário externo (sem autenticação) a um documento através do link de consulta de autenticidade contido no rodapé do mesmo.
 Foi implementava uma nova funcionalidade referente ao protocolo de acompanhamento de
