@@ -1,0 +1,112 @@
+02/09/22
+- Funcionalidade para disponibilizar endpoint para verificar assinatura
+Verifica se a assinatura é válida ou não
+
+- Cálculo de Diárias para a JF
+Precisamos de relatórios a respeito das diárias que foram pagas. Tem um sistema tipo power bi que é d-1, q faz isso. Surgiu a necessidade de criar um web-service para exportar os dados de modelos, na forma de csv, com parâmetros que fazem parte da entrevista. Esse web-service só estará ativo se fornecermos o parâmetro siga.bi.password.
+
+- Tratamento para os caracteres como travessão, euro... nos campos de entrevista
+Nos campos de entrevista é permitido preencher com euro, travessão, mas ao processar, colocava um "?"- foi corrigido
+ 
+- Implementa armazenamento em object storages compatíveis com S3
+Funcionalidade para fazer upload de arquivos grandes
+
+26/08/22
+- Configuração para habilitar ou desabilitar a pesquisa genérica via X-JUS
+Num primeiro momento o X-JUS será desabilitado na caixa de busca e só irão trabalhar com a pesquisa avançada. Quando a tela estiver unificada, com mais filtros e facets, essa pesquisa será desabilitada e passarão a utilizar apenas a interface visual do X-JUS.
+
+19/08/22
+- Pesquisa Avançada com Montador Query Nativo
+O plano de acesso da pesquisa avançada com a query HQL se tornou inviável para órgãos que produzem grandes volumes de documentos. Então, com foco em performance e otimização do uso de CPU do banco, foi implementado um MontadorQueryNative para a pesquisa, com o uso de hints, que são fundamentais para que execute com o melhor plano de acesso.
+
+- Registro de logs de acessos a conteúdo de Documento via API
+Registrar também acessos a API uma vez que atualmente não há registro de logs de requisições de endpoints da API.
+
+12/08/22
+- Funcionalidade de registro de log de visualização de Documentos
+Foi desenvolvida uma função para registrar logs de visualização de documentos por parte dos usuários, em alguns pontos do sistema, após o documento ter sido exibido.
+São armazenadas informações de data, hora e usuário/unidade que visualizou.
+
+05/08/22
+- Refatoramento e correção da funcionalidade de Publicação no Portal da Transparência
+Uma vez que a funcionalidade de Publicação no Portal da Transparência está desatualizada e incompatível com algumas evoluções do sistema, principalmente na lógica dos Marcadores, o que ocasionava erro no momento da seleção dos mesmos antes do envio para a publicação, foram feitos o refatoramento e a correção da funcionalidade.
+FIX: Erro ao publicar com marcação do móbil geral
+
+15/07/22
+- Inclusão da propriedade limite dias na pesquisa 
+Foi incluída a propriedade de limite de dias na pesquisa
+
+15/07/22
+- Melhorias na funcionalidade de envio do Documento para visualização externa
+A funcionalidade de envio de código para acesso externo ao documento estava apresentando erro ao acessar o endereço sigaex/public/app/autenticar sem o parâmetro de número de referência do documento. Além disso não dispunha do recurso de revogação desse acesso caso fosse necessário pelo operador do sistema.
+
+Então um botão “Revogar Visualização Externa” foi adicionado ao Histórico para possibilitar a revogação do acesso ao Documento e foi adicionado o número de referência do Documento no corpo do email.
+
+15/07/22
+- API - GET /pessoas Pesquisa de pessoas
+Criação de nova permissão "Acesso a dados pessoais sensíveis" que caso habilitada irá exibir o e-mail no WS de pessoa.
+
+08/07/22
+- Substituição do JWT pelo CpToken no envio do Documento para visualizacao externa 
+Foi feita a substituição do JWT pelo CpToken no envio do código de acesso para visualização externa do documento, que visa garantir a persistência, rastreabilidade através da movimentação e possibilidade de revogação do código.
+
+08/07/22
+- Link permanente - download assíncrono
+Pemite a concatenação de documentos na tela de link permanente (mesma concatenação já existente no documento completo)
+
+08/07/22
+- Melhorias da funcionalidade para enviar um Documento para visualização externa
+Foi habilitada a funcionalidade "Enviar Para Visualização Externa" através do “Tipo de Configuração”:“Movimentar” e “Tipo de Movimentação”:"Envio para Visualização Externa".
+Houve a melhoria do formato do código de acesso ao documento contido na tela de envio e email.
+Houve a remoção do Código de acesso ao Documento.
+Houve a adição de mensagem de confidencialidade no corpo do e-mail
+
+15/07/22
+- Correção serviço anexar arquivo ao documento 
+Serviço de anexar arquivo (DocumentosSiglaAnexarPost) não estava permitindo anexar PDF a um documento.
+ 
+01/07/22
+- Funcionalidade para enviar um Documento para visualização externa
+Foi adicionado o botão "Enviar para Visualização Externa".
+Token e url passam a ser gerados e enviados no e-mail.
+Foi criado o campo “Código de acesso ao documento”.
+O token é validado e expira em 30 dias.
+O evento de envio é registrado.
+
+29/06/22
+-  Resolvendo problema de Null PointerException ao assinar/finalizar documento capturado 
+
+01/07/22
+- Correção da Constraint Criada no Script V116 onde não foram tratados dados inativos
+Quando é alterado o nome, o sistema aplica a alteração para registros ativos e inativos. A data fim é copiada para o novo registro quando ele é um registro inativo. Isso fazia com que a constraint fosse violada no formato anterior, onde a data fim compunha o indíce.
+
+Nessa nova constraint, não foi aplicado o NOVALIDATE. Os dados devem ser analisados e tratados para evitar sujeiras e erros em outras funcionalidades onde há mais de um registro ativo com o mesmo conjunto de chave:
+Órgão, Cargo, Função, Unidade e CPF
+
+01/07/22
+- Ajuste na mensagem quando usava o Voltar do Browser 
+Ao autenticar o documento e clicar no botão voltar, o sistema emitia a mensagem que não era permitido e mandava rever as configurações do modelo. O erro estava na regra que não permite autenticar duas vezes.
+Com a correção o sistema passa a exibir a mensagem “Não é permitido autenticar o documento: XXXX-CAP-2022/00001 está autenticado com token ou senha.”
+
+24/06/22
+- Configuração de notificação por e-mail 
+Habilitar ou desabilitar um órgão através da página "Configurar Permissões" para que seus usuários tenham ou não acesso a configuração implementada
+
+E-mails do módulo documental que serão enviados caso o usuário opte em receber
+
+•	Notificações de marcadores destinados ao meu usuário ou minha unidade:
+•	Documento foi tramitado para a minha unidade
+•	Documento foi tramitado para o meu usuário
+•	Fui incluído como cossignatário de um documento
+•	Fui incluído como responsável pela assinatura
+
+24/06/22
+- Problema para Redefinir Acesso 
+A redefinição de acesso não estava sendo respeitada quando o documento não estava assinado. Foi corrigida a falha.
+
+24/06/22
+- Funcionalidade para possibilitar restringir a visualização externa de documentos
+Atualmente o sistema possibilita o acesso de um usuário externo (sem autenticação) a um documento através do link de consulta de autenticidade contido no rodapé do mesmo.
+Foi implementava uma nova funcionalidade referente ao protocolo de acompanhamento de
+documentos, cujo o objetivo é garantir que o usuário externo do sistema não visualize os
+conteúdos em sua totalidade.
