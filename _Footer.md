@@ -1,7 +1,7 @@
-# Versão 10.2.6
-
 30/09/22  
 - Funcionalidade para a criação de modelos de documentos capturados para arquivos de vídeo/áudio/cartográficos de tamanho e tipo de arquivo livres. Mais detalhes em https://github.com/projeto-siga/siga/pull/2154
+
+# Versão 10.2.6
 
 02/09/22
 - Funcionalidade para disponibilizar endpoint para verificar assinatura
