@@ -1,3 +1,7 @@
+30/09/22
+- Funcionalidade para disponibilizar endpoint para verificar assinatura
+Verifica se a assinatura é válida ou não
+
 02/09/22
 - Funcionalidade para disponibilizar endpoint para verificar assinatura
 Verifica se a assinatura é válida ou não
