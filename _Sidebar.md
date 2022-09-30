@@ -1,7 +1,5 @@
 * [[Home]]
-    * Release-notes
-      * [[10.2.6]]
-      * [[Release-notes]]
+    * [[Release-notes]]
     * [[Roadmap|roadmap]]
     * [[Parâmetros|Parametros]]
 * Dados de RH
