@@ -20,7 +20,7 @@ Nos campos de entrevista é permitido preencher com euro, travessão, mas ao pro
 - Implementa armazenamento em object storages compatíveis com S3
 Funcionalidade para fazer upload de arquivos grandes
 
-- Ordenação da pesquisa na exportação para CSV. Melhoria da funcionalidade de exportação para CSV dos resultados da pesquisa da Tela de Pesquisa Avançada. Atualmente os resultados exportados estão com uma ordenação diferente do apresentado em tela.
+- Ordenação da pesquisa na exportação para CSV. Melhoria da funcionalidade de exportação para CSV dos resultados da pesquisa da Tela de Pesquisa Avançada. Atualmente os resultados exportados estão com uma ordenação diferente do apresentado em tela. Mais detalhes em https://github.com/projeto-siga/siga/pull/2146
 
 26/08/22
 - Configuração para habilitar ou desabilitar a pesquisa genérica via X-JUS
