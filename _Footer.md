@@ -20,6 +20,8 @@ Nos campos de entrevista é permitido preencher com euro, travessão, mas ao pro
 - Implementa armazenamento em object storages compatíveis com S3
 Funcionalidade para fazer upload de arquivos grandes
 
+- Ordenação da pesquisa na exportação para CSV. Melhoria da funcionalidade de exportação para CSV dos resultados da pesquisa da Tela de Pesquisa Avançada. Atualmente os resultados exportados estão com uma ordenação diferente do apresentado em tela.
+
 26/08/22
 - Configuração para habilitar ou desabilitar a pesquisa genérica via X-JUS
 Num primeiro momento o X-JUS será desabilitado na caixa de busca e só irão trabalhar com a pesquisa avançada. Quando a tela estiver unificada, com mais filtros e facets, essa pesquisa será desabilitada e passarão a utilizar apenas a interface visual do X-JUS.
