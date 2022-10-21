@@ -1,6 +1,8 @@
 21/10/22  
 - Interceptação de todos os requests para Detecção e Bloqueio de XSS. Mais detalhes em https://github.com/projeto-siga/siga/pull/2163
 
+- Padronização da padronização da mensagem que o usuario recebe ao tentar se logar com alguma informação errada para "usuário ou senha incorreto".
+
 # Versão 10.3.0
 
 30/09/22  
