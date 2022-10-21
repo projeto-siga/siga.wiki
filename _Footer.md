@@ -1,3 +1,6 @@
+21/10/22  
+- Interceptação de todos os requests para Detecção e Bloqueio de XSS. Mais detalhes em https://github.com/projeto-siga/siga/pull/2163
+
 # Versão 10.3.0
 
 30/09/22  
