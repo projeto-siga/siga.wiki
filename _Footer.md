@@ -110,3 +110,7 @@ Atualmente o sistema possibilita o acesso de um usuário externo (sem autentica�
 Foi implementava uma nova funcionalidade referente ao protocolo de acompanhamento de
 documentos, cujo o objetivo é garantir que o usuário externo do sistema não visualize os
 conteúdos em sua totalidade.
+
+06/05/22
+
+- Acrescentando vínculos de alteração, revogação e cancelamento para evitar que os usuários usem estes documentos indevidamente. mais detalhes em https://github.com/projeto-siga/siga/pull/2103
