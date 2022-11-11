@@ -2,6 +2,8 @@
 
 11/11/22
 
+- Novo serviço web de sincronização do LDAP com os dados do CORPORATIVO, necessário para estar compativel com mysql. Substitui o antigo siga-cp-sinc-ext.jar
+
 - Implementação de melhoria no código(No ByteCode Enhancement) para otimização de recuperação de dados em tabelas. 
 
 - Correção de problema de NULLPOINTEXCEPTION ao tramitar documento quando módulo de notificação por email era ativado para usuário poder customizar as notificações que ele pode escolher não receber do SigaDOC.
