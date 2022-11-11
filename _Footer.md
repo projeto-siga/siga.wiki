@@ -1,3 +1,11 @@
+# Versão 11.0.0
+
+11/11/22
+
+- Implementação de melhoria no código(No ByteCode Enhancement) para otimização de recuperação de dados em tabelas. 
+
+- Correção de problema de NULLPOINTEXCEPTION ao tramitar documento quando módulo de notificação por email era ativado para usuário poder customizar as notificações que ele pode escolher não receber do SigaDOC.
+
 21/10/22  
 - Interceptação de todos os requests para Detecção e Bloqueio de XSS. Mais detalhes em https://github.com/projeto-siga/siga/pull/2163
 
