@@ -1,8 +1,14 @@
 # Versão 11.0.0
 
+25/11/22
+
+- Novo projeto de unit test(siga-rest-test) que cobre testes automáticos na API do sigaex.
+
+- Novo Tipo de Movimentação que se cadastrada uma configuração permite reordenar assinantes do documentos antes que esse documento tenha sido assinado por qualquer um dos subscritores.
+
 11/11/22
 
-- Novo serviço web de sincronização do LDAP com os dados do CORPORATIVO, necessário para estar compativel com mysql. Substitui o antigo siga-cp-sinc-ext.jar
+- Novo serviço web de sincronização do LDAP com os dados do CORPORATIVO, necessário para estar compatível com mysql. Substitui o antigo siga-cp-sinc-ext.jar
 
 - Implementação de melhoria no código(No ByteCode Enhancement) para otimização de recuperação de dados em tabelas. 
 
