@@ -1,3 +1,9 @@
+13/01/23
+
+- Permissão de inativação de unidades com documentos nos status cancelado ou sem efeito. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
+
+
+
 # Versão 11.0.0
 
 25/11/22
