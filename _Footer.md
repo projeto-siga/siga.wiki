@@ -2,11 +2,11 @@
 
 - Tratamento de duplicidade na inclusão de definição de perfil. maiores detalhes em https://github.com/projeto-siga/siga/pull/2220
 
-- Permissão de inativação de usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2219
+- Permissão de inativação de usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2219 
+
+- Correção na inativação de cargos, funções usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2222 
 
 - Permissão de inativação de unidades em lotes com documentos nos status cancelado ou sem efeito obedecida algumas regras negócio do inativar unidade individual. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
-
-
 
 # Versão 11.0.0
 
