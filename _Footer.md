@@ -1,6 +1,6 @@
 13/01/23
 
-- Permitir mudança de siglas de órgão. maiores detalhes em https://github.com/projeto-siga/siga/pull/2227
+- Permitir mudança de siglas de órgão no mesmo padrão das lotações, usuarios com histórico e também inativação de órgãos(que não tenho lotações com pessoas ativas). maiores detalhes em https://github.com/projeto-siga/siga/pull/2227
 
 - Tratamento de duplicidade na inclusão de definição de perfil. maiores detalhes em https://github.com/projeto-siga/siga/pull/2220
 
