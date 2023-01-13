@@ -1,5 +1,7 @@
 13/01/23
 
+- Melhoria da funcionalidade de Cancelamento de Documento - aumento de situações dos papeis que podem cancelar ou tornar sem efeito os documentos. Mais detalhes em https://github.com/projeto-siga/siga/pull/2233
+
 - Permitir mudança de siglas de órgão no mesmo padrão das lotações, usuarios com histórico e também inativação de órgãos(que não tenho lotações com pessoas ativas). maiores detalhes em https://github.com/projeto-siga/siga/pull/2227
 
 - Tratamento de duplicidade na inclusão de definição de perfil. maiores detalhes em https://github.com/projeto-siga/siga/pull/2220
