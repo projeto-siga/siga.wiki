@@ -1,5 +1,7 @@
 13/01/23
 
+- Correção para evitar inclusão de marcas duplicadas. maiores detalhes em https://github.com/projeto-siga/siga/pull/2237
+
 - Implementação da definição de perfil em lote. maiores detalhes em https://github.com/projeto-siga/siga/pull/2236
 
 - Melhoria da funcionalidade de Cancelamento de Documento - aumento de situações dos papeis que podem cancelar documentos que ainda estão pendentes de assinatura por um dos cosignatários. Mais detalhes em https://github.com/projeto-siga/siga/pull/2233
