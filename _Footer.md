@@ -1,10 +1,10 @@
 13/01/23
 
+- Tratamento de duplicidade na inclusão de definição de perfil. maiores detalhes em https://github.com/projeto-siga/siga/pull/2220
+
 - Permissão de inativação de usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2219
 
-- Permissão de inativação de unidades e lotes com documentos nos status cancelado ou sem efeito. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
-
-
+- Permissão de inativação de unidades em lotes com documentos nos status cancelado ou sem efeito obedecida algumas regras negócio do inativar unidade individual. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
 
 
 
