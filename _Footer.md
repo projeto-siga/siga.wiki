@@ -1,5 +1,7 @@
 13/01/23
 
+- Permitir mudança de siglas de órgão. maiores detalhes em https://github.com/projeto-siga/siga/pull/2227
+
 - Tratamento de duplicidade na inclusão de definição de perfil. maiores detalhes em https://github.com/projeto-siga/siga/pull/2220
 
 - Permissão de inativação de usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2219 
