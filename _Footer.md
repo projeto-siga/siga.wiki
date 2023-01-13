@@ -1,6 +1,10 @@
 13/01/23
 
-- Permissão de inativação de unidades com documentos nos status cancelado ou sem efeito. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
+- Permissão de inativação de usuários em lotes. maiores detalhes em https://github.com/projeto-siga/siga/pull/2219
+
+- Permissão de inativação de unidades e lotes com documentos nos status cancelado ou sem efeito. maiores detalhes em https://github.com/projeto-siga/siga/pull/2217
+
+
 
 
 
