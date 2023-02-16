@@ -1,3 +1,15 @@
+16/02/23
+
+- Aumento quantidade documentos por página na reclassificação em lote. Atualmente o sistema permite somente a seleção de 50 documentos por página. Aumentado para 200. maiores detalhes em https://github.com/projeto-siga/siga/pull/2273
+
+- Expandir máscara de classificação para suportar padrão do CONARQ. maiores detalhes em https://github.com/projeto-siga/siga/pull/2283
+
+- Permitir cancelamento de movimentações no painel administrativo - maiores detalhes em https://github.com/projeto-siga/siga/pull/2276
+
+- Correção Bug da assinatura do cossignatário constando como EM EXERCÍCIO - maiores detalhes em https://github.com/projeto-siga/siga/pull/2284
+
+- Permitindo criar documentos sem cadastrante - maiores detalhes em https://github.com/projeto-siga/siga/pull/2285
+
 13/01/23
 
 - Correção para evitar inclusão de marcas duplicadas. maiores detalhes em https://github.com/projeto-siga/siga/pull/2237
