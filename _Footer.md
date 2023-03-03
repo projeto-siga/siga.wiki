@@ -1,5 +1,7 @@
 03/03/23
 
+- Impossibilitando desfazer juntada quando o documento pai estiver arquivado corrente. maiores detalhes em https://github.com/projeto-siga/siga/pull/2309
+
 - Melhorias na funcionalidade de reclassificação em lote. maiores detalhes em https://github.com/projeto-siga/siga/pull/2305
 
 - Adicionado modal de confirmação para sobrestar documento. maiores detalhes em https://github.com/projeto-siga/siga/pull/2304
