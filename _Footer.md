@@ -1,3 +1,15 @@
+03/03/23
+
+- Melhorias na funcionalidade de reclassificação em lote. maiores detalhes em https://github.com/projeto-siga/siga/pull/2305
+
+- Adicionado modal de confirmação para sobrestar documento. maiores detalhes em https://github.com/projeto-siga/siga/pull/2304
+
+- Correção de erro ao incluir preenchimento automático na reedição de um TMP. maiores detalhes em https://github.com/projeto-siga/siga/pull/2299
+
+- Alterar atendente do documento desentranhado. maiores detalhes em https://github.com/projeto-siga/siga/pull/2301
+
+- Permitir que as marcas sejam aplicadas em documentos com formatos maiores que A4. maiores detalhes em https://github.com/projeto-siga/siga/pull/2302
+
 16/02/23
 
 - Aumento quantidade documentos por página na reclassificação em lote. Atualmente o sistema permite somente a seleção de 50 documentos por página. Aumentado para 200. maiores detalhes em https://github.com/projeto-siga/siga/pull/2273
