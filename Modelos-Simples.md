@@ -1,0 +1,283 @@
+Modelos Simples Utilizando Markdown e JModel
+============================================
+
+### Introdução
+
+Tradicionalmente os modelos do Siga-Doc são desenvolvidos utilizando HTML e a linguagem 
+[FreeMarker](https://en.wikipedia.org/wiki/FreeMarker). Embora esta seja uma opção viável e 
+muito flexível, em muitos casos o desenvolvimento dos modelos se torna demasiado complexo.
+
+Surgiu então a necessidade de simplificar os modelos, na esperança de que os próprios usuários,
+ou pessoas com menos conhecimento de programação, também fossem capazes de produzir modelos.
+Pelo menos os mais simples.
+
+Em vez de HTML, os modelos simples utilizam [Markdown](https://pt.wikipedia.org/wiki/Markdown),
+que é uma liguagem de marcação muito mais simples e concisa, e que é convertida facilmente em
+HTML. Markdown é utilizado por muitas empresas, como a Wikipedia e o GitHub, que precisam gerar
+documentos padronizados, sem dar espaço para muitas "invenções", mas mantendo as principais
+capacidades de formatação que o HTML oferece. Além do link acima, uma lista de comandos e as
+formatações produzidas pode ser vista [aqui](https://xrp.com.br/#!/ajuda).
+
+Em vez do FreeMarker foi desenvolvida uma nova ferramenta de processamento de modelos chamada
+[JModel](https://github.com/crivano/jmodel). O Jmodel tem por objetivo facilitar ao máximo o trabalho
+de marcar onde entram os campos que devem compor a "entrevista".
+
+### Modelos Básicos
+
+O modelo mais simples de todos é composto de um único parágrafo de texto no qual existe a inserção
+de um campo para pergutar, por exemplo, o nome de uma pessoa. Este modelo pode ser visto abaixo:
+
+```
+Olá, {nome}!
+```
+
+Se, na entrevista, for fornecido o nome "Renato" o documento resultante terá um único parágrafo,
+que será assim:
+
+```
+Olá Renato!
+```
+
+Claro que é possível criar mais parágrafos, e para isso basta pular uma linha no texto. Também
+se pode introduzir quantos campos quiser. Só com esse conhecimento, já seria possível criar
+um modelo bem básico, algo do tipo:
+
+```
+Eu, {nome}, portador do CPF número {cpf}, venho pedir {pedido}.
+
+Alego ao meu favor que {alegacao}.
+```
+
+Uma coisa importate a respeito dos campos é que o nome que é utilizado deve sempre começar com
+uma letra minúscula e ser composto por letras não acentuadas, números e o caracter sublinhado (_). 
+Este nome é o identificador de uma variável, por isso tem que respeitar estas limitações.
+
+### Tipos de Campos
+
+O mais comum é utilizar campos que permitem a informação de uma linha de texto. No entanto,
+em muitos casos queremos que o campo aceite apenas um CPF, uma data, ou algum outro tipo de
+dado específico.
+
+Uma tabela com todos os tipos de campos suportados pelo sistema pode ser vista abaixo:
+
+Tipo         |Prefixo|Descrição
+:------------|:-----:|:----------------------------------------------------------------------------------------------------------
+texto        |       |Campo de texto padrão
+selecao      |       |Campo de seleção em lista
+memo         |memo   |Campo de texto de múltiplas linhas
+data         |data   |Campo de texto para entrada de data
+hora         |hora   |Campo de texto para entrada de hora
+numero       |numero |Campo de texto para entrada de número inteiro
+valor        |valor  |Campo de texto para entrada de valor monetário
+checkbox     |chk    |Campo do tipo "checkbox" do HTML
+radio        |rad    |Campo do tipo "radio" do HTML
+editor       |       |Campo de edição de HTML
+cpf          |cpf    |Campo de texto para entrada de CPF
+cnpj         |cnpj   |Campo de texto para entrada de CNPJ
+pessoa       |pessoa |Campo de seleção de pessoa
+lotacao      |lotacao|Campo de seleção de lotação
+cossignatario|       |Campo para seleção de cossignatário (será automaticamente incluído na lista de cossignatários do documento)
+funcao       |funcao |Campo para seleção de função gratificada
+oculto       |       |Campo do tipo "hidden" do HTML
+
+O nome da variável pode ser utilizado para inferir o tipo. Por exemplo, se o nome for "cpf" ou
+"cpf_servidor" ou "cpfServidor" será automaticamente atribuído o tipo "cpf". Isto acontece porque,
+como pode ser visto na tabela acima, para alguns tipos de campo existe um "prefixo". O tipo também
+pode ser especificado diretamente, através do parâmetro "tipo". No exemplo abaixo, todos os campos
+serão do tipo CPF:
+
+```
+{cpf}
+{cpf_servidor}
+{cpfServidor}
+{codigo kind='cpf'}
+```
+
+Existe um tipo de campo chamado "selecao" que contem uma lista de opções dentre as quais o usuário
+deve escolher apenas uma. A lista de opções deve ser informada no parâmetro ```options``` e precisa estar 
+separada por ";", como pode ser visto no exemplo abaixo:
+
+```
+País: {pais options='Brasil;Argentina'}
+```
+
+Quando o tipo não é informado e nenhum prefixo é reconhecido, se for
+informado o parâmetro "options" será assumido o tipo "selecao", caso o
+contrário, será assumido o tipo "texto"
+
+No exemplo abaixo, o campo ```{cpf}``` será automaticamente reconhecido e permitirá apenas a entrada
+de um número válido. E o campo ```{pedido options='férias;licença médica'}``` apresentará apenas estas
+duas opções para o usuário selecionar. Além disso, o campo ```{alegacao kind='memo'}``` permitirá que o
+usuário digite um texto de várias linhas.
+
+```
+Eu, {nome}, portador do CPF número {cpf}, venho pedir {pedido options='férias;licença médica'}.
+
+Alego ao meu favor que {alegacao kind='memo'}.
+```
+
+### Outro Parâmetros de Campos
+
+O título de um campo na entrevista pode ser especificado através do parâmetro ```title```:
+
+```
+Servidor: {nome title='Nome do Servidor'}
+```
+
+O número de linhas e colunas de um campo do tipo ```memo``` pode ser espeficicado conforme o exemplo abaixo:
+
+```
+{memo columns=80 lines=3}
+```
+
+Por padrão o preenchimento dos campos é opcional, mas se for obrigatório, basta incluir o parâmetro ```required=true```:
+
+```
+Nome: {nome required=true}
+```
+
+Caso deseje informar um valor default para o campo, isso pode ser obtido conforme o exemplo abaixo:
+
+```
+País: {pais default='Brasil'}
+```
+
+### Trechos Opcionais com o Comando IF
+
+Quando precisamos que trechos do modelo sejam apresentados, ou não, dependendo do preenchimento de
+algum campo anterior, podemos utilizar o comando IF. No exemplo abaixo, a Unidade Federativa será perguntada
+apenas se a esfera for "Estadual". Se a esfera for "Federal", nenhuma pergunta posterior será feita:
+
+```
+Esfera: {esfera options='Federal;Estadual' refresh='esf'}
+
+{if esfera=='Estadual' depend='esf'}
+Estado: {uf options='RJ;SP'}
+{/if}
+```
+
+Este exemplo introduz uma série de novidades. Vamos estudá-las uma a uma.
+
+##### Os Parâmetros Refresh e Depend
+
+Temos dois novos parâmetros que são o ```refresh``` e o ```depend```. Eles são utilizados para indicar
+ao sistema que quando é feita uma alteração no campo que tem o parâmetro ```refresh``` o comando
+que tem o ```depend``` deve ser atualizado. E, para isso, é importante que o valor informado para o
+```refresh``` seja o mesmo que foi informado para o ```depend```, no exemplo acima foi utilizado o valor 
+```'esf'```, que são as 3 primeiras letras de "esfera". Em vez disso, poderia ser qualquer outra coisa como,
+por exemplo, ```'esfera-alterada'```.
+
+Se não utilizarmos o ```refresh``` e o ```depend``` a entrevista não será automaticamente alterada para
+apresentar o campo "Estado" quando o usuário selecionar a esfera "Estadual". Neste caso, seria necessário
+dar um OK na edição do documento e depois voltar a editá-lo para que o campo de "Estado" fosse apresentado.
+
+O comando ```refresh``` sempre aceita um único valor. Já o ```depend``` pode receber uma lista de valores
+separados por ponto-e-vírgula para indicar que qualquer alteração em um dos campos marcados com ```refresh```
+causará a atualização do comando. Por exemplo, poderíamos ter um comando assim: 
+```{if pais=='Brasil' && esfera=='Estadual' depend='pais;esf'}```.
+
+##### Os Comandos {if} e {/if}
+
+O commando ```{if esfera=='Estadual' depend='esf'}``` marca o início do trecho que é opcional, e o comando
+```{/if}``` marca o final. Tudo que está entre estes dois comando será suprimido caso a expressão 
+```esfera=='Estadual'``` não seja verdadeira.
+
+No exemplo acima estamos comparando o valor da variável ```esfera``` com a constante ```'Estadual'```. Observe
+que o último está entre áspas simples. Isso é necessário para que o valor da constante não se confunda
+com o nome de outra variável.
+
+Estamos usando o operador de igualdade, ```==```, mas muitos outros operadores poderiam ser utilizados como,
+por exemlo, o de desigualdade: ```!=```. Todas as [expressões](https://freemarker.apache.org/docs/dgui_template_exp.html)
+do FreeMarker estão disponível para uso e, inclusive, podem conter operadores lógicos como "e" (```&&```), 
+"ou" (```||```) e "não" (```!```).
+
+### Repetição com o Comando FOR
+
+Em algumas situações é necessário repetir um trecho do documento ou da entrevista diversas vezes, por exemplo, se
+desejarmos colher o nome de várias pessoas. Uma maneira comum de fazer isso é perguntando primeiro quantas pessoas
+são e depois usando o comando ```for``` para repetir várias vezes o trecho do documento que contém o campo que
+pergunta o nome. Um exemplo deste tipo de modelo pode ser visto abaixo:
+
+```
+Número de Pessoas: {num options='1;2;3;4;5' refresh='num'}
+
+{for num depend='num'}
+Nome: {nome}
+{/for}
+```
+
+A primeira coisa que percebemos no exemplo acima é que precisamos usar a mesma lógica de ```refresh``` e ```depend```
+que usamos no caso do ```if```. Ela é necessária para que os campos sejam criados dinamicamente na entrevista,
+conforme o usuário escolhe o número de pessoas.
+
+O comando ```for``` recebe como parâmetro uma variável que deve conter um número inteiro. O trecho entre o ```for```
+e o ```/for``` será repetido o número de vezes indicado por esse parâmetro.
+
+Os campos que estiverem dentro de um ```for``` terão seus nomes acrescidos de um sufixo que varia de 1 até o
+número final da repetição. Por exemplo, se o usuário selecionar o número 3, em um ```{for 3}`` os 3 campos de nome
+gerados ganhariam o nomes ```nome1```, ```nome2``` e ```nome3```.
+
+Se houver a necessidade de utilizar esse contador em algum expressão do FreeMarker, ou simplesmente imprimi-lo
+no documento final, o contador fica disponível na variável automática ```_index```.
+
+Por exemplo, se desejarmos incluir o número do contador no título do campo que aparece na entrevista, podemos
+fazer assim: ```{nome title='Nome '+_index}```
+
+### Executando Operações em Momentos do Ciclo de Vida com o Comando HOOK
+
+É comum acrescentarmos trechos de código FreeMarker que são executados em determinados momentos do ciclo de vida
+de um documento. Por exemplo, podemos querer iniciar um procedimento de Workflow quando o documento é assinado,
+ou validar o preenchimento de algum perfil antes da assinatura. Para isso existe o comando ```hook```. No exemplo
+abaixo, temos o ```hook``` sendo utilizado exatamente para esse fim:
+
+```
+{hook 'BEFORE_SIGN'}
+  [#if !doc.getResponsaveisPorPapel("gestor")??]
+    ${exbl.appException("Não é permitido assinar este documento antes de definir uma pessoa ou lotação com o papel de Gestor para representar o proponente da solicitação de deslocamento")}
+  [/#if]
+{/hook}
+
+{hook 'AFTER_SIGN'}
+  [#assign criado = func.criarWorkflow('TRF2: Solicitação de Deslocamento', doc, cadastrante, titular, lotaCadastrante, lotaTitular) /]
+{/hook}
+```
+
+As etapas do ciclo de vida que são interceptadas pelo ```hook``` são as seguintes:
+
+Identificador | Etapa
+--------------|------
+AFTER_DRAFT   | Quando o documento em elaboração é finalizado
+BEFORE_SAVE   | Imediatamente antes de gravar o documento
+BEFORE_SIGN   | Imediatamente antes de gravar a assinatura
+AFTER_SIGN    | Imetiatamente depois de gravar a assinatura
+
+### Organizando os Campos na Entrevista com o Comando GROUP
+
+Se desejarmos agrupar alguns campos da entrevista, ou se quisermos acrescentar um aviso ao usuário que vai minutar 
+o documento, podemos utilizar o comando ```group```:
+
+```
+{group title='Identificação' warning='Seus dados serão mantidos em sigilo'}
+Nome: {nome}
+CPF: {cpf}
+{/group}
+```
+
+##### Organizando os Campos da Entrevista em Colunas
+
+Por padrão cada campo ocupará uma linha inteira na página de entrevista. Muitas vezes este tamanho todo é desnecessário.
+Para criar campos menores, podemos utilizar o parâmetro ```col```. Para o sistema, uma linha da entrevista contém o 
+equivalente a 12 colunas. Sendo assim, poderíamos criar 2 campos, cada um com a largura de 6 colunas para que eles
+dividissem a linha meio-a-meio:
+
+```
+Nome: {nome col=6}
+CPF: {cpf col=6}
+```
+
+Outras opções pode ser exploradas, por exemplo, o nome poderia ocupar 2/3 da linha e o CPF o terço restante:
+
+```
+Nome: {nome col=8}
+CPF: {cpf col=4}
+```
