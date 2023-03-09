@@ -65,10 +65,10 @@ Tipo         |Prefixo|Descrição
 texto        |       |Campo de texto padrão
 selecao      |       |Campo de seleção em lista
 memo         |memo   |Campo de texto de múltiplas linhas
-data         |data   |Campo de texto para entrada de data
-hora         |hora   |Campo de texto para entrada de hora
-numero       |numero |Campo de texto para entrada de número inteiro
-valor        |valor  |Campo de texto para entrada de valor monetário
+data         |dt     |Campo de texto para entrada de data
+hora         |hm     |Campo de texto para entrada de hora
+numero       |num    |Campo de texto para entrada de número inteiro
+valor        |val    |Campo de texto para entrada de valor monetário
 checkbox     |chk    |Campo do tipo "checkbox" do HTML
 radio        |rad    |Campo do tipo "radio" do HTML
 editor       |       |Campo de edição de HTML
@@ -223,6 +223,71 @@ no documento final, o contador fica disponível na variável automática ```_ind
 Por exemplo, se desejarmos incluir o número do contador no título do campo que aparece na entrevista, podemos
 fazer assim: ```{nome title='Nome '+_index}```
 
+### Selecionando o Estilo do Documento
+
+Até agora vimos como se faz para criar o texto do documento e não consideramos outros aspectos como brasão,
+cabeçalho, assinatura, rodapé, etc.
+
+Existem alguns estilos pré-definidos para os documentos e para inserirmos nosso texto dentro de um deles
+utilizaremos o comando ```set```. O que este comando faz é atribuir valores para algumas variáveis que controlarão
+a seleção do estilo e alguns parâmetros para configurar detalhes de formatação.
+
+Existem algumas variáveis que são padrão do JModel e é fácil identificá-las pois os nomes são em inglês e elas
+são escritas em letras todas maiúsculas. A principal variável que precisa ser definida se chama ```STYLE``` e é 
+utilizada para escolher o estilo do documento. A tabela completa pode ser vista abaixo:
+
+Variável|Objetivo
+---|---
+STYLE|Define o estilo do documento e aceita as seguintes opções, todas entre áspas simples: memorando, assentamentoFuncional, requerimento, processo, provimento, portaria, oficio e solicitacao. Se nenhum valor for informado será criado um documento do estilo default apenas com brasão centralizado e assinatura.
+PAGE_SIZE|Define o formato da página, o valor default é 'A4'
+PAGE_ORIENTATION|Define a orientação da página que por padrão é 'portrait' mas pode também ser 'landscape'
+MARGIN_LEFT|Margem esquerda que por padrão é '3cm'
+MARGIN_RIGHT|Margem direita que por padrão é '2cm'
+MARGIN_TOP|Margem superior que por padrão é '1cm'
+MARGIN_BOTTOM|Margem inferior que por padrão é '2cm'
+
+Também existem parâmetros complementares que são específicos do Siga-Doc e podem ser vistos na tabela abaixo:
+
+Variável|Objetivo
+---|---
+_fecho  |Indica o fecho de um memorando, requerimento ou ofício, o valor default é 'Atenciosamente,' para memorando e requerimento
+_tamanhoLetra|Permite aumentar ou diminuir o tamanho do fonte, as oções são Pequena, Normal e Grande, o valor default é 'Normal'
+_tipo|Sobrescreve o tipo do documento que é apresentado logo antes do número
+_formatarOrgao|Apresenta o nome do órgão junto aos dados da assinatura
+_ementa|Texto da ementa, apenas para provimento
+_titulo|Título, apenas para provimento
+_subtitulo|Subtítulo, apenas para provimento
+_dispoeSobre|Texto informado sobre o que dispôe a portaria
+_abertura|Texto de abertura da portaria
+_tipoAutoridade|Tipo de autoridade do ofício
+_genero|Gênero da autoridade do ofício
+_vocativo|Vocativo da autoridade do ofício
+_enderecamentoDest|Endereçamento do destinatário do ofício
+_nomeDest|Nome do destinatário do ofício
+_cargoDest|Cargo do destinatário do ofício
+_orgaoDest|Órgão destinatário do ofício
+_enderecoDest|Endereço do destinatário do ofício
+_assunto|Assunto da solicitação
+_exibeAssinatura|Indica se o estilo default deve exibir assinatura, o default é true
+_orgaoCabecalho|Indica se o estilo default deve apresentar o nome do órgão no cabeçalho, o valor default e true
+_numeracaoCentralizada|Indica se a numeração do estilo default deve ser centralizada, o valor default é false
+_dataAntesDaAssinatura|Indica se a data deve ser exibida logo antes da assinatura no estilo default, o valor default é false
+_incluirMioloDJE|Indica se o "miolo" do documento deve ser exportado para o Diário no estilo default, o valor default é false
+_omitirCodigo|Indica se o código do documento deve ser omitido no estilo default, o valor default é false
+_omitirData|Indica se a data do documento deve ser omitido no estilo default, o valor default é false
+_topoPrimeiraPagina|Texto a ser incluído no topo da primeira página do documento no estilo default
+_incluirAssinaturaBIE|Indica se a assinatura deve ser incluída no Boletim Interno no estilo default, o valor default é true
+_exibeClassificacaoDocumental|Indica se o código da classificação documental deve ser incluída no documento no estilo default, o valor default é true
+_exibeRodapeEnderecamento|Indica se o rodapé de endereçamento deve ser incluída no documento no estilo default, o valor default é false
+
+Um memorando bem simples poderia ser gerado da seguinte forma:
+
+```
+{set STYLE='memorando' _fecho='Cordialmente,'}
+
+Eu, {nome}, estou de acordo.
+```
+
 ### Executando Operações em Momentos do Ciclo de Vida com o Comando HOOK
 
 É comum acrescentarmos trechos de código FreeMarker que são executados em determinados momentos do ciclo de vida
@@ -246,8 +311,8 @@ As etapas do ciclo de vida que são interceptadas pelo ```hook``` são as seguin
 
 Identificador | Etapa
 --------------|------
-AFTER_DRAFT   | Quando o documento em elaboração é finalizado
 BEFORE_SAVE   | Imediatamente antes de gravar o documento
+AFTER_DRAFT   | Quando o documento em elaboração é finalizado
 BEFORE_SIGN   | Imediatamente antes de gravar a assinatura
 AFTER_SIGN    | Imetiatamente depois de gravar a assinatura
 
