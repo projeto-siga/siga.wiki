@@ -116,7 +116,7 @@ Eu, {nome}, portador do CPF número {cpf}, venho pedir {pedido options='férias;
 Alego ao meu favor que {alegacao kind='memo'}.
 ```
 
-### Outro Parâmetros de Campos
+### Outros Parâmetros de Campos
 
 O título de um campo na entrevista pode ser especificado através do parâmetro ```title```:
 
@@ -214,14 +214,18 @@ O comando ```for``` recebe como parâmetro uma variável que deve conter um núm
 e o ```/for``` será repetido o número de vezes indicado por esse parâmetro.
 
 Os campos que estiverem dentro de um ```for``` terão seus nomes acrescidos de um sufixo que varia de 1 até o
-número final da repetição. Por exemplo, se o usuário selecionar o número 3, em um ```{for 3}`` os 3 campos de nome
+número final da repetição. Por exemplo, se o usuário selecionar o número 3, em um ```{for 3}``` os 3 campos de nome
 gerados ganhariam o nomes ```nome1```, ```nome2``` e ```nome3```.
 
 Se houver a necessidade de utilizar esse contador em algum expressão do FreeMarker, ou simplesmente imprimi-lo
 no documento final, o contador fica disponível na variável automática ```_index```.
 
 Por exemplo, se desejarmos incluir o número do contador no título do campo que aparece na entrevista, podemos
-fazer assim: ```{nome title='Nome '+_index}```
+fazer assim: 
+
+```
+{nome title='Nome '+_index}
+```
 
 ### Selecionando o Estilo do Documento
 
@@ -328,19 +332,19 @@ CPF: {cpf}
 {/group}
 ```
 
-##### Organizando os Campos da Entrevista em Colunas
+### Organizando os Campos da Entrevista em Colunas
 
 Por padrão cada campo ocupará uma linha inteira na página de entrevista. Muitas vezes este tamanho todo é desnecessário.
 Para criar campos menores, podemos utilizar o parâmetro ```col```. Para o sistema, uma linha da entrevista contém o 
 equivalente a 12 colunas. Sendo assim, poderíamos criar 2 campos, cada um com a largura de 6 colunas para que eles
-dividissem a linha meio-a-meio:
+dividam a linha meio-a-meio:
 
 ```
 Nome: {nome col=6}
 CPF: {cpf col=6}
 ```
 
-Outras opções pode ser exploradas, por exemplo, o nome poderia ocupar 2/3 da linha e o CPF o terço restante:
+Outras opções podem ser exploradas, por exemplo, o nome poderia ocupar 2/3 da linha e o CPF o terço restante:
 
 ```
 Nome: {nome col=8}
