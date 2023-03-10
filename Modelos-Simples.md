@@ -350,3 +350,62 @@ Outras opções podem ser exploradas, por exemplo, o nome poderia ocupar 2/3 da 
 Nome: {nome col=8}
 CPF: {cpf col=4}
 ```
+
+### Inserindo os Modelos no Siga-Doc
+
+Existem duas maneiras para inserir Modelos Simples no Siga-Doc.
+
+A primeira consiste em selecionar a opção "FreeMarker" e incluir o modelo diretamente. O Siga-Doc faz uma 
+avaliação do modelo e concluirá que se trata de um modelo simples desde que ele não encontre nenhuma das
+macros ```@entrevista```, ```@documento```, ```@descricao```, ```@markdown``` ou ```@dadosComplementares```.
+
+Por outro lado, pode ser interessante misturar o Modelo Simples com outras definições feitas diretamente em
+FreeMarker, do jeito antigo. A segunda opção, portanto, consiste em incluir o Modelo Simples entre as
+_pseudo macros_ ```[@markdown]``` e ```[/@markdown]```. Dizemos que são _pseudo macros_ porque elas não 
+são processadas pelo FreeMarker com as macros comuns, elas são detectadas pelo Siga-Doc e o conteúdo é
+convertido em FreeMarker e Markdown pelo JModel. Um exemplo de uso desta segunda opção seria:
+
+```
+[@entrevista]
+  [@campo var="nome" /]
+[/@entrevista]
+
+[@markdown]
+  Olá {print nome}!
+[/@markdown]
+```
+
+### Limitações do Markdown e do JModel
+
+Em determinadas situações pode ser necessário criar algum tipo de diagramação não suportada pelo Markdown.
+
+De maneira geral, isso provavelmente significa que estamos querendo criar um documento digital como se
+ele fosse um daqueles antigos formulários para serem preenchidos a mão. Por favor, não façam isso. A
+estética desses documento é coisa de outra época. Mesmo assim, ainda existem pessoas que acreditam que
+é assim que fica bonito. Fazer documentos digitais com caixinhas como se eles fossem ser preenchidos 
+manualmente dificulta, complica e é muito contraproducente.
+
+Se, mesmo assim, for detectada a necessidade de usar algum tipo de diagramação não suportada pelo Markdown,
+a boa notícia é que código HTML pode ser escrito junto com o Markdown, sem problema algum:
+
+```
+<p style="color: red">Olá, {nome}</p>
+```
+
+Por outro lado, pode ser necessário usar IFs ou FORs ou expressões mais complexa. Neste caso, é possível
+aplicar código FreeMarker diretamente no Modelo Simples, conforme pode ser visto abaixo:
+
+```
+País: {pais options='Brasil;Argentina' refresh='pais'}
+
+{group depend='pais'}
+  [#if pais=='Brasil']
+    {cidade options='Rio de Janeiro;São Paulo'}
+  [#else]
+    {cidade options='Buenos Aires;Mar del Plata'}
+  [/#if]
+{/group}
+```
+
+Note que no exemplo acima precisamos usar o comando ```group``` para implementar a atualização automática
+da entrevista conforme o campo ```pais``` é alterado.
