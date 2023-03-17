@@ -4,7 +4,7 @@
 
 - Implementação de uma nova alternativa, mais simples, para a criação de modelos de documentos simples baseado em Markdown no Siga-Doc. maiores detalhes em https://github.com/projeto-siga/siga/pull/2315. Documentação em https://github.com/projeto-siga/siga/wiki/Modelos-Simples
 
-
+# Versão 11.0.2
 
 03/03/23
 
