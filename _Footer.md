@@ -1,3 +1,11 @@
+10/03/23
+
+- Adicionar tela de protocolo de reclassificação. maiores detalhes em https://github.com/projeto-siga/siga/pull/2313
+
+- Implementação de uma nova alternativa, mais simples, para a criação de modelos de documentos simples baseado em Markdown no Siga-Doc. maiores detalhes em https://github.com/projeto-siga/siga/pull/2315. Documentação em https://github.com/projeto-siga/siga/wiki/Modelos-Simples
+
+
+
 03/03/23
 
 - Impossibilitando desfazer juntada quando o documento pai estiver arquivado corrente. maiores detalhes em https://github.com/projeto-siga/siga/pull/2309
