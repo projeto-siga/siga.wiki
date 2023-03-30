@@ -12,7 +12,7 @@ ou pessoas com menos conhecimento de programação, também fossem capazes de pr
 Pelo menos os mais simples.
 
 Em vez de HTML, os modelos simples utilizam [Markdown](https://pt.wikipedia.org/wiki/Markdown),
-que é uma liguagem de marcação muito mais simples e concisa, e que é convertida facilmente em
+que é uma linguagem de marcação muito mais simples e concisa, e que é convertida facilmente em
 HTML. Markdown é utilizado por muitas empresas, como a Wikipedia e o GitHub, que precisam gerar
 documentos padronizados, sem dar espaço para muitas "invenções", mas mantendo as principais
 capacidades de formatação que o HTML oferece. Além do link acima, uma lista de comandos e as
@@ -25,7 +25,7 @@ de marcar onde entram os campos que devem compor a "entrevista".
 ### Modelos Básicos
 
 O modelo mais simples de todos é composto de um único parágrafo de texto no qual existe a inserção
-de um campo para pergutar, por exemplo, o nome de uma pessoa. Este modelo pode ser visto abaixo:
+de um campo para perguntar, por exemplo, o nome de uma pessoa. Este modelo pode ser visto abaixo:
 
 ```
 Olá, {nome}!
@@ -48,7 +48,7 @@ Eu, {nome}, portador do CPF número {cpf}, venho pedir {pedido}.
 Alego ao meu favor que {alegacao}.
 ```
 
-Uma coisa importate a respeito dos campos é que o nome que é utilizado deve sempre começar com
+Uma coisa importante a respeito dos campos é que o nome que é utilizado deve sempre começar com
 uma letra minúscula e ser composto por letras não acentuadas, números e o caracter sublinhado (_). 
 Este nome é o identificador de uma variável, por isso tem que respeitar estas limitações.
 
