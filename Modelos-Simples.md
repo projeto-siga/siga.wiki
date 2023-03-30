@@ -178,16 +178,16 @@ causará a atualização do comando. Por exemplo, poderíamos ter um comando ass
 
 ##### Os Comandos {if} e {/if}
 
-O commando ```{if esfera=='Estadual' depend='esf'}``` marca o início do trecho que é opcional, e o comando
+O comando ```{if esfera=='Estadual' depend='esf'}``` marca o início do trecho que é opcional, e o comando
 ```{/if}``` marca o final. Tudo que está entre estes dois comando será suprimido caso a expressão 
 ```esfera=='Estadual'``` não seja verdadeira.
 
 No exemplo acima estamos comparando o valor da variável ```esfera``` com a constante ```'Estadual'```. Observe
-que o último está entre áspas simples. Isso é necessário para que o valor da constante não se confunda
+que o último está entre aspas simples. Isso é necessário para que o valor da constante não se confunda
 com o nome de outra variável.
 
 Estamos usando o operador de igualdade, ```==```, mas muitos outros operadores poderiam ser utilizados como,
-por exemlo, o de desigualdade: ```!=```. Todas as [expressões](https://freemarker.apache.org/docs/dgui_template_exp.html)
+por exemplo, o de desigualdade: ```!=```. Todas as [expressões](https://freemarker.apache.org/docs/dgui_template_exp.html)
 do FreeMarker estão disponível para uso e, inclusive, podem conter operadores lógicos como "e" (```&&```), 
 "ou" (```||```) e "não" (```!```).
 
@@ -242,7 +242,7 @@ utilizada para escolher o estilo do documento. A tabela completa pode ser vista 
 
 Variável|Objetivo
 ---|---
-STYLE|Define o estilo do documento e aceita as seguintes opções, todas entre áspas simples: memorando, assentamentoFuncional, requerimento, processo, provimento, portaria, oficio e solicitacao. Se nenhum valor for informado será criado um documento do estilo default apenas com brasão centralizado e assinatura.
+STYLE|Define o estilo do documento e aceita as seguintes opções, todas entre aspas simples: memorando, assentamentoFuncional, requerimento, processo, provimento, portaria, oficio e solicitacao. Se nenhum valor for informado será criado um documento do estilo default apenas com brasão centralizado e assinatura.
 PAGE_SIZE|Define o formato da página, o valor default é 'A4'
 PAGE_ORIENTATION|Define a orientação da página que por padrão é 'portrait' mas pode também ser 'landscape'
 MARGIN_LEFT|Margem esquerda que por padrão é '3cm'
@@ -255,13 +255,13 @@ Também existem parâmetros complementares que são específicos do Siga-Doc e p
 Variável|Objetivo
 ---|---
 _fecho  |Indica o fecho de um memorando, requerimento ou ofício, o valor default é 'Atenciosamente,' para memorando e requerimento
-_tamanhoLetra|Permite aumentar ou diminuir o tamanho do fonte, as oções são Pequena, Normal e Grande, o valor default é 'Normal'
+_tamanhoLetra|Permite aumentar ou diminuir o tamanho do fonte, as opções são Pequena, Normal e Grande, o valor default é 'Normal'
 _tipo|Sobrescreve o tipo do documento que é apresentado logo antes do número
 _formatarOrgao|Apresenta o nome do órgão junto aos dados da assinatura
 _ementa|Texto da ementa, apenas para provimento
 _titulo|Título, apenas para provimento
 _subtitulo|Subtítulo, apenas para provimento
-_dispoeSobre|Texto informado sobre o que dispôe a portaria
+_dispoeSobre|Texto informado sobre o que dispõe a portaria
 _abertura|Texto de abertura da portaria
 _tipoAutoridade|Tipo de autoridade do ofício
 _genero|Gênero da autoridade do ofício
@@ -318,7 +318,7 @@ Identificador | Etapa
 BEFORE_SAVE   | Imediatamente antes de gravar o documento
 AFTER_DRAFT   | Quando o documento em elaboração é finalizado
 BEFORE_SIGN   | Imediatamente antes de gravar a assinatura
-AFTER_SIGN    | Imetiatamente depois de gravar a assinatura
+AFTER_SIGN    | Imediatamente depois de gravar a assinatura
 
 ### Organizando os Campos na Entrevista com o Comando GROUP
 
