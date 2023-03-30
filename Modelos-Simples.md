@@ -217,7 +217,7 @@ Os campos que estiverem dentro de um ```for``` terão seus nomes acrescidos de u
 número final da repetição. Por exemplo, se o usuário selecionar o número 3, em um ```{for 3}``` os 3 campos de nome
 gerados ganhariam o nomes ```nome1```, ```nome2``` e ```nome3```.
 
-Se houver a necessidade de utilizar esse contador em algum expressão do FreeMarker, ou simplesmente imprimi-lo
+Se houver a necessidade de utilizar esse contador em alguma expressão do FreeMarker, ou simplesmente imprimi-lo
 no documento final, o contador fica disponível na variável automática ```_index```.
 
 Por exemplo, se desejarmos incluir o número do contador no título do campo que aparece na entrevista, podemos
