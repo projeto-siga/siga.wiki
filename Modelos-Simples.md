@@ -396,16 +396,9 @@ Por outro lado, pode ser necessário usar IFs ou FORs ou expressões mais comple
 aplicar código FreeMarker diretamente no Modelo Simples, conforme pode ser visto abaixo:
 
 ```
-País: {pais options='Brasil;Argentina' refresh='pais'}
+País: {pais options='Brasil;Argentina'}
 
-{group depend='pais'}
-  [#if pais=='Brasil']
-    {cidade options='Rio de Janeiro;São Paulo'}
-  [#else]
-    {cidade options='Buenos Aires;Mar del Plata'}
-  [/#if]
-{/group}
+[#if pais=='Brasil']
+  Ótimo lugar para se morar!
+[/#if]
 ```
-
-Note que no exemplo acima precisamos usar o comando ```group``` para implementar a atualização automática
-da entrevista conforme o campo ```pais``` é alterado.
