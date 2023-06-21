@@ -104,7 +104,7 @@ Num primeiro momento o X-JUS será desabilitado na caixa de busca e só irão tr
 O plano de acesso da pesquisa avançada com a query HQL se tornou inviável para órgãos que produzem grandes volumes de documentos. Então, com foco em performance e otimização do uso de CPU do banco, foi implementado um MontadorQueryNative para a pesquisa, com o uso de hints, que são fundamentais para que execute com o melhor plano de acesso.
 
 - Registro de logs de acessos a conteúdo de Documento via API
-Registrar também acessos a API uma vez que atualmente não há registro de logs de requisições de endpoints da API.
+Registrar também acessos a API uma vez que atualmente não há registro de logs de requisições de endpoints da API. Mais detalhes em https://github.com/projeto-siga/siga/pull/2139
 
 12/08/22
 - Funcionalidade de registro de log de visualização de Documentos
